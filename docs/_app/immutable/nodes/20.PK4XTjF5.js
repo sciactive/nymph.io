@@ -1,11 +1,11 @@
-import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,m as l,ot as u,w as d,x as f}from"../chunks/H09IMVH7.js";import{o as p}from"../chunks/CfC_FZJX.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as m}from"../chunks/D_gJAAal.js";import{t as h}from"../chunks/BF3MJUBc.js";import{t as g}from"../chunks/Ciszbs-_.js";var _=t(`<section><header class="major"><h1 style="font-size: 3em;">Entity Class</h1></header> <p>Entities in Nymph work pretty much like regular objects, and this is due to
+import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,m as l,ot as u,w as d,x as f}from"../chunks/H09IMVH7.js";import{o as p}from"../chunks/BG5AxbVS.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as m}from"../chunks/D_gJAAal.js";import{t as h}from"../chunks/BF3MJUBc.js";import{t as g}from"../chunks/Ciszbs-_.js";var _=t(`<section><header class="major"><h1 style="font-size: 3em;">Entity Class</h1></header> <p>Entities in Nymph work pretty much like regular objects, and this is due to
     the Entity class. The Entity class constructor returns a proxy to allow
     accessing data on it just like a regular object while keeping track of
     changes and only unserializing data from the DB when it's first accessed.
     Instance methods and properties begin with "$" to differentiate them from
     data.</p> <p>In the client, assigning a property internally marks that property as
-    "dirty", and calling <code>$patch</code> will push just the changed
-    properties up to the server, whereas <code>$save</code> would push all properties.</p> <p>Entities can be organized using tags. To add, remove, and check tags, the
+    "dirty", and calling <code>$patch</code> will send just the changed
+    properties up to the server, whereas <code>$save</code> will send all properties.</p> <p>Entities can be organized using tags. To add, remove, and check tags, the
     methods <code>$addTag</code>, <code>$removeTag</code>, and <code>$hasTag</code> are used, respectively. Each takes any number of tags as
     arguments.</p> <!> <p>Entities that have been saved inside another entity's property are loaded as
     "sleeping references". This means their data is not actually pulled from the
@@ -27,16 +27,19 @@ import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,m as l,ot 
       function uses <code>$is</code> to compare, and if it's true, the function uses <code>$equals</code>. This
       method may return 0, which evaluates to false, so you should use <code>$inArray</code> if you are only checking whether the entity is in the
       array.</li></ul> <!> <p>Client side Nymph entities can use the <code>$serverCall</code> method to
-    call methods on a server side instance of the entity. <code>$serverCall</code> expects three parameters.</p> <ul><li><code>method</code> - the name of the method to call on the server side object.</li> <li><code>params</code> - an array of the parameters to pass to the method.</li> <li><code>stateless</code> - if set to true, the method won't update the entity
-      with the returned server side representation.</li></ul> <p>Normally, when you use this method, just before the promise is fulfilled,
-    the entity's data will be replaced with that of the entity on the server
-    side after the method was run. This will cause any awoken entities in the
-    data of your entity to be replaced with sleeping entities, so you will have
-    to run <code>$wakeAll</code> again. If you know that the server side method
-    will not change any of the data on the entity, you can set <code>stateless</code> to true.</p> <p>You can also call static methods on the server with <code>serverCallStatic</code>.</p> <p>In order to be called from the client side, the method must be listed in the <code>$clientEnabledMethods</code> or <code>clientEnabledStaticMethods</code> property in the Node.js class. This
+    call methods on a server side instance of the entity. <code>$serverCall</code> expects three parameters.</p> <ul><li><code>method</code> - the name of the method to call on the server side object.</li> <li><code>params</code> - an array of the parameters to pass to the method.</li> <li><code>options</code> - an object with state transfer options, "pullState" and
+      "pushState".</li></ul> <p>If you use the <code>pushState</code> option, the state of the entity will be
+    sent to the server, so that the function can operate on the same state the client
+    has.</p> <p>If you use the <code>pullState</code> option, just before the promise is
+    fulfilled, the entity's data will be replaced with that of the entity on the
+    server side after the method was run. This will cause any awoken entities in
+    the data of your entity to be replaced with sleeping entities, so you will
+    have to run <code>$wakeAll</code> again. If you know that the server side method will not change any of the data
+    on the entity, you don't need <code>pullState</code>.</p> <p>Note that both of these options require that a decorator (<code>acceptStateFromClient</code> and <code>sendStateToClient</code>, respectively) is added to the server
+    side method in order to function. Without it, the server will return a <code>403 Forbidden</code> error.</p> <p>You can also call server side static methods with <code>serverCallStatic</code> and static generator methods with <code>serverCallStaticIterator</code>.</p> <p>In order to be called from the client side, the method must be listed in the <code>$clientEnabledMethods</code> or <code>clientEnabledStaticMethods</code> property in the Node.js class. This
     guards against a user submitting tailored requests to perform potentially
-    dangerous tasks on the server side. If the method is not listed, the request
-    will fail with a <code>403 Forbidden</code> status.</p> <!></section> <section class="page-steps"><a class="button" style="margin: .5em;">Previous: Subscribing to Queries</a> <a class="button" style="margin: .5em;">Next: Defining Entities</a></section>`,1);function v(t){var v=_();c(`1jwzn9u`,e=>{var t=o(),n=i(t);f(n,()=>g),a(()=>{s.title=`Entity Class - User Guide - Nymph.js`}),d(e,t)});var y=i(v),b=r(n(y),8);m(b,{get language(){return h},code:`const entity = await MyEntity.factory();
+    dangerous tasks on the server side. If the method is not listed, the server
+    will return a <code>403 Forbidden</code> error.</p> <!></section> <section class="page-steps"><a class="button" style="margin: .5em;">Previous: Subscribing to Queries</a> <a class="button" style="margin: .5em;">Next: Defining Entities</a></section>`,1);function v(t){var v=_();c(`1jwzn9u`,e=>{var t=o(),n=i(t);f(n,()=>g),a(()=>{s.title=`Entity Class - User Guide - Nymph.js`}),d(e,t)});var y=i(v),b=r(n(y),8);m(b,{get language(){return h},code:`const entity = await MyEntity.factory();
 
 entity.$addTag('foo', 'bar');
 entity.$hasTag('foo'); // True
@@ -118,9 +121,11 @@ const arr = [null, null, entity2];
 entity.$arraySearch(arr); // 2
 entity.$inArray(arr); // True
 entity.$arraySearch(arr, true); // -1
-entity.$inArray(arr, true); // false`});var T=r(w,12);m(T,{get language(){return h},code:`// You can use $serverCall and serverCallStatic directly.
+entity.$inArray(arr, true); // false`});var T=r(w,16);m(T,{get language(){return h},code:`// You can use $serverCall and serverCallStatic directly.
 try {
-  const success: boolean = await todo.$serverCall('$archive', []);
+  const success: boolean = await todo.$serverCall('$archive', [], {
+    pullState: true,
+  });
   if (!success) {
     alert("Couldn't archive " + todo.name);
   }
@@ -138,7 +143,7 @@ class Todo extends Entity<TodoData> {
   }
 
   async $archive(): Promise<boolean> {
-    return await this.$serverCall('archive', []);
+    return await this.$serverCall('archive', [], { pullState: true });
   }
 }
 

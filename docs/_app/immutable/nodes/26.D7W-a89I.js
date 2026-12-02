@@ -1,13 +1,13 @@
-import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,m as u,ot as d,w as f,x as p}from"../chunks/H09IMVH7.js";import{o as m}from"../chunks/CfC_FZJX.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as h}from"../chunks/D_gJAAal.js";import{t as g}from"../chunks/BF3MJUBc.js";import{t as _}from"../chunks/Ciszbs-_.js";var v=t(`<section><header class="major"><h1 style="font-size: 3em;">Transactions</h1></header> <p>In Node.js, Nymph supports nested transactions. Nothing will be permanently
+import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,m as u,ot as d,w as f,x as p}from"../chunks/H09IMVH7.js";import{o as m}from"../chunks/BG5AxbVS.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as h}from"../chunks/D_gJAAal.js";import{t as g}from"../chunks/BF3MJUBc.js";import{t as _}from"../chunks/Ciszbs-_.js";var v=t(`<section><header class="major"><h1 style="font-size: 3em;">Transactions</h1></header> <p>In Node.js, Nymph supports nested transactions. Nothing will be permanently
     written to the database's storage, and no PubSub subscribers will be
     notified, until the highest level transaction is committed. When a nested
     transaction is rolled back, the database will be in the state where the
     transaction above it started that nested transaction.</p> <p>When you start a transaction, you give it a name, then you can commit or
     roll back that transaction, by name. This means if you're doing transactions
-    recursively, you should use a counter in your name. Nymph uses internal
-    transactions that start with the "nymph-" prefix, so don't use that. You
-    should be sure to commit or rollback transactions in the reverse order that
-    they were started, or you might run into trouble.</p> <header class="major"><h2>Manually Creating Transactions</h2></header> <p><code>Nymph</code> has the following instance methods for manually managing transactions.</p> <ul><li><code>startTransaction</code> - Start a named transaction.</li> <li><code>commit</code> - Commit a named transaction.</li> <li><code>rollback</code> - Rollback a named transaction.</li> <li><code>inTransaction</code> - Check if Nymph is currently running within a transaction.</li></ul> <p><code>startTransaction</code> will return a new, transactional instance of Nymph.
+    recursively, you should use a counter or random ID in your name. Nymph uses
+    internal transactions that start with the "nymph-" prefix, so don't use
+    that. You should be sure to commit or rollback transactions in the reverse
+    order that they were started, or you will run into errors.</p> <header class="major"><h2>Manually Creating Transactions</h2></header> <p><code>Nymph</code> has the following instance methods for manually managing transactions.</p> <ul><li><code>startTransaction</code> - Start a named transaction.</li> <li><code>commit</code> - Commit a named transaction.</li> <li><code>rollback</code> - Rollback a named transaction.</li> <li><code>inTransaction</code> - Check if Nymph is currently running within a transaction.</li></ul> <p><code>startTransaction</code> will return a new, transactional instance of Nymph.
     For the rest of the transaction, until it is committed or rolled back, you should
     use this instance. It will be tied to a specific connection to the database.</p> <header class="major"><h2>The <code>transactional</code> Decorator</h2></header> <p>Nymph also exports a decorator, <code>transactional</code>, that can be used
     on an async entity instance method to run the entire method in a
@@ -34,7 +34,7 @@ import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,m 
     you can call the <code>$setNymph</code> method again, with the original
     Nymph instance. The <code>transactional</code> decorator will do this for
     you, but you need to do it yourself if you are using the manual transaction
-    functions or the <code>transaction</code> helper function.</p> <header class="major"><h2>Transaction Support</h2></header> <p>Not all databases that Nymph supports (specifically, MySQL with an engine
+    functions or the <code>transaction</code> helper function.</p> <header class="major"><h2>Transaction Support</h2></header> <p>Not all databases that Nymph.js supports (specifically, MySQL with an engine
     that doesn't support transactions, like the MyISAM engine) can use
     transactions. To ensure data consistency, it's highly recommended to use a
     configuration that supports transactions.</p> <header class="major"><h2>Examples</h2></header> <p>Here is an example of a class that uses a transaction to delete all of its
@@ -45,21 +45,44 @@ import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,m 
     need to worry about which instance you pass to <code>getEntities</code>,
     because it will always retrieve and use the correct instance. Factory
     methods will not, however.</p></section> <section class="page-steps"><a class="button" style="margin: .5em;">Previous: UIDs</a> <a class="button" style="margin: .5em;">Next: Full Text Search</a></section>`,1);function y(t){var y=v();c(`12sv9mp`,e=>{var t=o(),n=i(t);p(n,()=>_),a(()=>{s.title=`Transactions - User Guide - Nymph.js`}),f(e,t)});var b=i(y),x=r(n(b),38);h(x,{get language(){return g},code:`import {
-  EntityUniqueConstraintError,
   type Nymph,
+  Entity,
+  EntityUniqueConstraintError,
+  HttpError,
+  nymphValibotProps,
   transactional,
   transaction,
-} from "@nymphjs/nymph";
-import { Entity, nymphJoiProps } from '@nymphjs/nymph';
-import type { AccessControlData } from '@nymphjs/tilmeld';
-import { enforceTilmeld, tilmeldJoiProps } from '@nymphjs/tilmeld';
-import Joi from 'joi';
+  type EntityConstructor,
+} from '@nymphjs/nymph';
+import { enforceTilmeld, tilmeldValibotProps } from '@nymphjs/tilmeld';
+import * as v from 'valibot';
 
-export interface TodoData extends AccessControlData {
-  name: string;
-  done: boolean;
-  parent?: Todo;
-}
+const TodoSchema = v.strictObject({
+  ...nymphValibotProps,
+  ...tilmeldValibotProps,
+
+  name: v.pipe(
+    v.string(),
+    v.nonEmpty(),
+    v.regex(
+      /^(?!.*[\\x00-\\x1F\\x7F]).*$/,
+      'String must not contain control characters.',
+    ),
+    v.check(
+      (input) => input === input.trim(),
+      'String must not contain leading or trailing whitespace.',
+    ),
+  ),
+
+  done: v.boolean(),
+
+  parent: v.exactOptional(v.lazy(() => v.instance(Todo))),
+});
+
+type TodoData = Omit<
+  v.InferInput<typeof TodoSchema>,
+  keyof typeof nymphValibotProps
+>;
 
 export interface Todo extends TodoData {}
 
@@ -80,37 +103,41 @@ export class Todo extends Entity<TodoData> {
   }
 
   async $getUniques() {
-    return [
-      \`\${this.user?.guid}:\${this.parent?.guid}:\${this.name}\`,
-    ];
+    return [\`\${this.user?.guid}:\${this.parent?.guid}:\${this.name}\`];
+  }
+
+  public async $validate() {
+    const obj = this.$getValidatable();
+    try {
+      v.parse(TodoSchema, obj);
+    } catch (e: any) {
+      throw new HttpError(
+        \`Invalid \${(this.constructor as EntityConstructor).class}: \` +
+          (e instanceof v.ValiError
+            ? Object.entries(v.flatten(e.issues).nested || {})
+                .map(([field, messages]) => \`"\${field}": \${messages}\`)
+                .join(', ')
+            : e?.message),
+        400,
+      );
+    }
   }
 
   async $save() {
     const tilmeld = enforceTilmeld(this);
     if (!tilmeld.gatekeeper()) {
       // Only allow logged in users to save.
-      throw new Error("You are not logged in.");
+      throw new Error('You are not logged in.');
     }
 
     // Validate the entity's data.
-    Joi.attempt(
-      this.$getValidatable(),
-      Joi.object().keys({
-        ...nymphJoiProps,
-        ...tilmeldJoiProps,
-
-        name: Joi.string().trim(false).max(500, "utf8").required(),
-        done: Joi.boolean().required(),
-        parent: Joi.object().instance(Todo),
-      }),
-      "Invalid Todo: ",
-    );
+    await this.$validate();
 
     try {
       await super.$save();
     } catch (e: any) {
       if (e instanceof EntityUniqueConstraintError) {
-        throw new Error("There is already a todo for that.");
+        throw new Error('There is already a todo for that.');
       }
       throw e;
     }
@@ -122,7 +149,7 @@ export class Todo extends Entity<TodoData> {
     // Delete this todo's children.
     const children = await this.$nymph.getEntities(
       { class: Todo, skipAc: true },
-      { type: "&", ref: ["parent", this] },
+      { type: '&', ref: ['parent', this] },
     );
 
     for (let child of children) {
@@ -137,7 +164,7 @@ export class Todo extends Entity<TodoData> {
   async $delete() {
     return await transaction(
       this.$nymph,
-      "todo-delete-" + this.guid,
+      'todo-delete-' + this.guid,
       async (nymph: Nymph) => {
         // Set the instance nymph to the transactional nymph.
         this.$setNymph(nymph);
@@ -145,7 +172,7 @@ export class Todo extends Entity<TodoData> {
         // Delete this todo's children.
         const children = await this.$nymph.getEntities(
           { class: Todo, skipAc: true },
-          { type: "&", ref: ["parent", this] },
+          { type: '&', ref: ['parent', this] },
         );
 
         for (let child of children) {
@@ -164,7 +191,7 @@ export class Todo extends Entity<TodoData> {
 
   // Manually handling a transaction.
   async $delete() {
-    const transaction = "todo-delete-" + this.guid;
+    const transaction = 'todo-delete-' + this.guid;
     const nymph = this.$nymph;
     const tnymph = await nymph.startTransaction(transaction);
     this.$setNymph(tnymph);
@@ -173,7 +200,7 @@ export class Todo extends Entity<TodoData> {
       // Delete this todo's children.
       const children = await tnymph.getEntities(
         { class: Todo, skipAc: true },
-        { type: "&", ref: ["parent", this] },
+        { type: '&', ref: ['parent', this] },
       );
 
       for (let child of children) {

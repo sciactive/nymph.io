@@ -1,11 +1,17 @@
-import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,m as u,ot as d,w as f,x as p}from"../chunks/H09IMVH7.js";import{o as m}from"../chunks/CfC_FZJX.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as h}from"../chunks/D_gJAAal.js";import{t as g}from"../chunks/BF3MJUBc.js";import{t as _}from"../chunks/Ciszbs-_.js";var v=t(`<section><header class="major"><h1 style="font-size: 3em;">Creating Entities</h1></header> <p>To create or retrieve an entity, you can call the <code>factory</code> static method of an entity's class and pass in an optional GUID. You can also
-    use the <code>factorySync</code> method if you need to create a new entity
-    synchronously. The benefit of using the factory methods is that they can
-    return the correct type in TypeScript. To check that an entity hasn't been
-    saved yet, check that the GUID is null (<code>entity.guid == null</code>).</p> <!> <p>Much like entries in many blogging systems, entities can be organized using
+import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,m as u,ot as d,w as f,x as p}from"../chunks/H09IMVH7.js";import{o as m}from"../chunks/BG5AxbVS.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as h}from"../chunks/D_gJAAal.js";import{t as g}from"../chunks/BF3MJUBc.js";import{t as _}from"../chunks/Ciszbs-_.js";var v=t(`<section><header class="major"><h1 style="font-size: 3em;">Creating Entities</h1></header> <p>To create or retrieve an entity, you can call the <code>factory</code> async static method of an entity's class and pass in an optional GUID. You can
+    also use the <code>factorySync</code> method if you need to create a new
+    entity synchronously (or you can just use the <code>new</code> keyword to
+    instantiate it normally). To check that an entity hasn't been saved yet,
+    check that the GUID is null (<code>entity.guid == null</code>).</p> <!> <p>Much like entries in many blogging systems, entities can be organized using
     tags. The tags provide a fast way to query entities.</p> <!> <p>Be cautious when saving an entity in another entity's property. If the
-    referenced entity is newly created and does not have a GUID, Nymph will not
-    be able to retrieve it later. Always save the referenced entity first.</p> <div><div style="text-align: end;">Saving a Referenced Entity the <strong>Right</strong> Way</div> <!></div> <div><div style="text-align: end;">Saving a Referenced Entity the <strong>Wrong</strong> Way</div> <!></div> <p>Caution: Since the referenced entity's class name is stored in the reference
+    referenced entity is newly created and does not have a GUID, Nymph might not
+    be able to retrieve it later. Always save the referenced entity first, so
+    any errors can be caught. (If you're in a transaction, this is less of a
+    concern, because you can roll back the transaction, but it's still better to
+    be cautious. Technically, as long as both entities are saved successfully,
+    doing it the wrong way will work, because the referenced entity is given a
+    guaranteed GUID when the parent entity is saved, but also don't rely on
+    that.)</p> <div><div style="text-align: end;">Saving a Referenced Entity the <strong>Right</strong> Way</div> <!></div> <div><div style="text-align: end;">Saving a Referenced Entity the <strong>Wrong</strong> Way</div> <!></div> <p>Caution: Since the referenced entity's class name is stored in the reference
     on the parent entity, if you change the class name in an update, you need to
     reassign all referenced entities of that class and resave.</p> <p>When an entity is loaded, it does not request its referenced entities from
     Nymph. Instead, it creates instances without data called "sleeping
