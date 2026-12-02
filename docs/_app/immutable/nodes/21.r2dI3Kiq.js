@@ -1,4 +1,4 @@
-import{B as ee,E as e,G as t,J as n,K as r,L as te,T as ne,U as re,_ as ie,m as i,ot as a,w as o,x as ae}from"../chunks/H09IMVH7.js";import{o as oe}from"../chunks/BG5AxbVS.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as s}from"../chunks/D_gJAAal.js";import{t as c}from"../chunks/BF3MJUBc.js";import{t as se}from"../chunks/Ciszbs-_.js";var ce=e(`<section><header class="major"><h1 style="font-size: 3em;">Entity Querying</h1></header> <p>The real power of Nymph is the entity querying system.</p> <header class="major"><h2>Factory Method</h2></header> <p>The <code>Entity</code> class' factory method can take a GUID as an
+import{B as e,E as t,G as n,J as r,K as ee,L as te,T as ne,U as re,_ as ie,l as ae,m as oe,nt as se,ot as i,tt as ce,w as le,x as ue}from"../chunks/H09IMVH7.js";import{o as de}from"../chunks/Bc5cpown.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as a}from"../chunks/D_gJAAal.js";import{t as o}from"../chunks/BF3MJUBc.js";import{t as fe}from"../chunks/Ciszbs-_.js";var pe=t(`<section><header class="major"><h1 style="font-size: 3em;">Entity Querying</h1></header> <p>The real power of Nymph is the entity querying system.</p> <header class="major"><h2>Factory Method</h2></header> <p>The <code>Entity</code> class' factory method can take a GUID as an
     argument. You can provide other factory functions that can take things as
     well. For example, the <code>User</code> class in Tilmeld has a <code>factoryUsername</code> method that takes a username. The method will return
     a new entity if the queried entity is not found. You can determine if it was found
@@ -34,7 +34,7 @@ import{B as ee,E as e,G as t,J as n,K as r,L as te,T as ne,U as re,_ as ie,m as 
     find the exact entities you want.</p> <p>Get the first FoobarBaz entity.</p> <!> <p>Get the latest FoobarBaz entity.</p> <!> <p>Get all baz tagged entities, using the FoobarBaz class.</p> <!> <p>Get the five last created bar and baz tagged entities.</p> <!> <p>Get the five last modified bar and baz tagged entities.</p> <!> <p>Get the third page of sorted by name, baz tagged entities (if pages are 5
     entities long).</p> <!> <p>Get baz tagged entities with names.</p> <!> <p>Get baz tagged entities without names.</p> <!> <p>Get baz tagged entities without names or bar tagged entities with names.</p> <!> <p>Get baz tagged entities with either first names or last names.</p> <!> <p>Get baz tagged entities created in the last day.</p> <!> <p>Get baz tagged entities with names, who either make only up to 8 dollars pay
     or are under 22.</p> <!> <p>Get baz tagged entities named Clark, James, Chris, Christopher, Jake, or
-    Jacob.</p> <!> <p>Get baz tagged entities that belong to any user named "John" or "James".</p> <!></section> <section class="page-steps"><a class="button" style="margin: .5em;">Previous: Creating Entities</a> <a class="button" style="margin: .5em;">Next: Subscribing to Queries</a></section>`,1);function l(e){var l=ce();ie(`1ab5vvc`,ee=>{var e=ne(),t=r(e);ae(t,()=>se),te(()=>{re.title=`Entity Querying - User Guide - Nymph.js`}),o(ee,e)});var u=r(l),le=n(t(u),8);s(le,{get language(){return c},code:`const baz = await FoobarBaz.factory(guid);
+    Jacob.</p> <!> <p>Get baz tagged entities that belong to any user named "John" or "James".</p> <!></section> <section class="page-steps"><a class="button" style="margin: .5em;">Previous: Creating Entities</a> <a class="button" style="margin: .5em;">Next: Subscribing to Queries</a></section>`,1);function s(t,s){se(s,!1),ae();var c=pe();ie(`1ab5vvc`,e=>{var t=ne(),n=ee(t);ue(n,()=>fe),te(()=>{re.title=`Entity Querying - User Guide - Nymph.js`}),le(e,t)});var l=ee(c),u=r(n(l),8);a(u,{get language(){return o},code:`const baz = await FoobarBaz.factory(guid);
 if (baz.guid == null) {
   console.error("Can't find the Foobar Baz!");
 }
@@ -43,16 +43,16 @@ if (baz.guid == null) {
 const cronUser = await User.factoryUsername('cron');
 if (cronUser.guid == null) {
   console.error("Can't find the cron user!");
-}`});var d=n(le,14),f=t(d),p=n(t(f)),m=t(p),h=n(t(m),2),ue=t(h);ue.textContent=`{type: '&', guid: '790229ae527f1511b3120b71'}`,a(h);var de=n(h),fe=t(de);fe.textContent=`entity.guid = '790229ae527f1511b3120b71'`,a(de),a(m);var g=n(m),_=n(t(g),2),pe=t(_);pe.textContent=`{type: '&', tag: 'foobar'}`,a(_);var me=n(_),he=t(me);he.textContent=`entity.$addTag('foobar')`,a(me),a(g);var v=n(g),y=n(t(v),2),ge=t(y);ge.textContent=`{type: '&', defined: 'foo'}`,a(y);var _e=n(y),ve=t(_e);ve.textContent=`entity.foo = null`,a(_e),a(v);var b=n(v),x=n(t(b),2),ye=t(x);ye.textContent=`{type: '&', truthy: 'foo'}`,a(x);var be=n(x),xe=t(be);xe.textContent=`entity.foo = 1`,a(be),a(b);var S=n(b),C=n(t(S),2),Se=t(C);Se.textContent=`{type: '&', equal: ['foo', 0]}`,a(C);var w=n(C),Ce=t(w);Ce.textContent=`entity.foo = 0`,a(w),a(S);var T=n(S),E=n(t(T),2),we=t(E);we.textContent=`{type: '&', contain: ['foo', 'bar']}`,a(E);var D=n(E),Te=t(D);Te.textContent=`entity.foo = ['bar', 'baz']`,a(D),a(T);var O=n(T),k=n(t(O),2),Ee=t(k);Ee.textContent=`{type: '&', search: ['foo', 'bar']}`,a(k);var A=n(k),De=t(A);De.textContent=`entity.foo = 'A string with the word bar.'`,a(A),a(O);var j=n(O),M=n(t(j),2),Oe=t(M);Oe.textContent=`{type: '&', match: ['foo', 'bar.*z']}`,a(M);var ke=n(M),Ae=t(ke);Ae.textContent=`entity.foo = 'foobarbaz'`,a(ke),a(j);var N=n(j),P=n(t(N),2),je=t(P);je.textContent=`{type: '&', imatch: ['foo', 'BaR.*Z']}`,a(P);var Me=n(P),Ne=t(Me);Ne.textContent=`entity.foo = 'foobarbaz'`,a(Me),a(N);var F=n(N),I=n(t(F),2),Pe=t(I);Pe.textContent=`{type: '&', like: ['foo', 'f%bar_az']}`,a(I);var L=n(I),Fe=t(L);Fe.textContent=`entity.foo = 'foobarbaz'`,a(L),a(F);var R=n(F),z=n(t(R),2),Ie=t(z);Ie.textContent=`{type: '&', ilike: ['foo', 'F%bAr_aZ']}`,a(z);var Le=n(z),Re=t(Le);Re.textContent=`entity.foo = 'foobarbaz'`,a(Le),a(R);var B=n(R),V=n(t(B),2),ze=t(V);ze.textContent=`{type: '&', gt: ['foo', 5]}`,a(V);var Be=n(V),Ve=t(Be);Ve.textContent=`entity.foo = 6`,a(Be),a(B);var H=n(B),U=n(t(H),2),He=t(U);He.textContent=`{type: '&', gte: ['foo', 6]}`,a(U);var Ue=n(U),We=t(Ue);We.textContent=`entity.foo = 6`,a(Ue),a(H);var W=n(H),G=n(t(W),2),Ge=t(G);Ge.textContent=`{type: '&', lt: ['foo', 7]}`,a(G);var Ke=n(G),qe=t(Ke);qe.textContent=`entity.foo = 6`,a(Ke),a(W);var K=n(W),q=n(t(K),2),Je=t(q);Je.textContent=`{type: '&', lte: ['foo', 6]}`,a(q);var Ye=n(q),Xe=t(Ye);Xe.textContent=`entity.foo = 6`,a(Ye),a(K);var J=n(K),Y=n(t(J),2),Ze=t(Y);Ze.textContent=`{
+}`});var d=r(u,14),f=n(d),me=r(n(f)),p=n(me),m=r(n(p),2),he=n(m);he.textContent=`{type: '&', guid: '790229ae527f1511b3120b71'}`,i(m);var ge=r(m),_e=n(ge);_e.textContent=`entity.guid = '790229ae527f1511b3120b71'`,i(ge),i(p);var h=r(p),g=r(n(h),2),ve=n(g);ve.textContent=`{type: '&', tag: 'foobar'}`,i(g);var ye=r(g),be=n(ye);be.textContent=`entity.$addTag('foobar')`,i(ye),i(h);var _=r(h),v=r(n(_),2),xe=n(v);xe.textContent=`{type: '&', defined: 'foo'}`,i(v);var Se=r(v),Ce=n(Se);Ce.textContent=`entity.foo = null`,i(Se),i(_);var y=r(_),b=r(n(y),2),we=n(b);we.textContent=`{type: '&', truthy: 'foo'}`,i(b);var x=r(b),Te=n(x);Te.textContent=`entity.foo = 1`,i(x),i(y);var S=r(y),C=r(n(S),2),Ee=n(C);Ee.textContent=`{type: '&', equal: ['foo', 0]}`,i(C);var w=r(C),De=n(w);De.textContent=`entity.foo = 0`,i(w),i(S);var T=r(S),E=r(n(T),2),Oe=n(E);Oe.textContent=`{type: '&', contain: ['foo', 'bar']}`,i(E);var D=r(E),ke=n(D);ke.textContent=`entity.foo = ['bar', 'baz']`,i(D),i(T);var O=r(T),k=r(n(O),2),Ae=n(k);Ae.textContent=`{type: '&', search: ['foo', 'bar']}`,i(k);var A=r(k),je=n(A);je.textContent=`entity.foo = 'A string with the word bar.'`,i(A),i(O);var j=r(O),M=r(n(j),2),Me=n(M);Me.textContent=`{type: '&', match: ['foo', 'bar.*z']}`,i(M);var N=r(M),Ne=n(N);Ne.textContent=`entity.foo = 'foobarbaz'`,i(N),i(j);var P=r(j),F=r(n(P),2),Pe=n(F);Pe.textContent=`{type: '&', imatch: ['foo', 'BaR.*Z']}`,i(F);var Fe=r(F),Ie=n(Fe);Ie.textContent=`entity.foo = 'foobarbaz'`,i(Fe),i(P);var I=r(P),L=r(n(I),2),Le=n(L);Le.textContent=`{type: '&', like: ['foo', 'f%bar_az']}`,i(L);var R=r(L),Re=n(R);Re.textContent=`entity.foo = 'foobarbaz'`,i(R),i(I);var z=r(I),B=r(n(z),2),ze=n(B);ze.textContent=`{type: '&', ilike: ['foo', 'F%bAr_aZ']}`,i(B);var Be=r(B),Ve=n(Be);Ve.textContent=`entity.foo = 'foobarbaz'`,i(Be),i(z);var V=r(z),H=r(n(V),2),He=n(H);He.textContent=`{type: '&', gt: ['foo', 5]}`,i(H);var Ue=r(H),We=n(Ue);We.textContent=`entity.foo = 6`,i(Ue),i(V);var U=r(V),W=r(n(U),2),Ge=n(W);Ge.textContent=`{type: '&', gte: ['foo', 6]}`,i(W);var Ke=r(W),qe=n(Ke);qe.textContent=`entity.foo = 6`,i(Ke),i(U);var G=r(U),K=r(n(G),2),Je=n(K);Je.textContent=`{type: '&', lt: ['foo', 7]}`,i(K);var Ye=r(K),Xe=n(Ye);Xe.textContent=`entity.foo = 6`,i(Ye),i(G);var q=r(G),J=r(n(q),2),Ze=n(J);Ze.textContent=`{type: '&', lte: ['foo', 6]}`,i(J);var Qe=r(J),$e=n(Qe);$e.textContent=`entity.foo = 6`,i(Qe),i(q);var Y=r(q),X=r(n(Y),2),et=n(X);et.textContent=`{
   type: '&',
   ref: [
     'foo',
     '790229ae527f1511b3120b71'
   ]
-}`,a(Y);var Qe=n(Y),$e=t(Qe);$e.textContent=`entity.foo =
+}`,i(X);var tt=r(X),nt=n(tt);nt.textContent=`entity.foo =
   await Entity.factory(
     '790229ae527f1511b3120b71'
-  )`,a(Qe),a(J);var X=n(J),Z=n(t(X),2),et=t(Z);et.textContent=`{
+  )`,i(tt),i(Y);var Z=r(Y),Q=r(n(Z),2),rt=n(Q);rt.textContent=`{
   type: '&',
   qref: [
     'foo',
@@ -64,26 +64,26 @@ if (cronUser.guid == null) {
       }
     ]
   ]
-}`,a(Z);var tt=n(Z),nt=t(tt);nt.textContent=`entity.foo =
+}`,i(Q);var it=r(Q),at=n(it);at.textContent=`entity.foo =
   await nymph.getEntity(
     {class: Entity},
     {
       type: '&',
       equal: ['name', 'Foobar']
     }
-  )`,a(tt),a(X);var rt=n(X),Q=n(t(rt),2),it=t(Q);it.textContent=`{
+  )`,i(it),i(Z);var ot=r(Z),$=r(n(ot),2),st=n($);st.textContent=`{
   type: '&',
   selector: {
     type: '|',
     tag: ['foo', 'bar']
   }
-}`,a(Q);var at=n(Q),ot=t(at);ot.textContent=`entity.$addTag('bar')`,a(at),a(rt),a(p),a(f),a(d);var st=n(d,4);s(st,{get language(){return c},code:`{
+}`,i($);var ct=r($),lt=n(ct);lt.textContent=`entity.$addTag('bar')`,i(ct),i(ot),i(me),i(f),i(d);var ut=r(d,4);a(ut,{get language(){return o},code:`{
   type: '&',
   gte: ['cdate', null, '-1 day']
-}`});var ct=n(st,8);s(ct,{get language(){return c},code:`const entity = await nymph.getEntity({ class: FoobarBaz });`});var lt=n(ct,4);s(lt,{get language(){return c},code:`const entity = await nymph.getEntity({
+}`});var dt=r(ut,8);a(dt,{get language(){return o},code:`const entity = await nymph.getEntity({ class: FoobarBaz });`});var ft=r(dt,4);a(ft,{get language(){return o},code:`const entity = await nymph.getEntity({
   class: FoobarBaz,
   reverse: true
-});`});var ut=n(lt,4);s(ut,{get language(){return c},code:`const entities = await nymph.getEntities(
+});`});var pt=r(ft,4);a(pt,{get language(){return o},code:`const entities = await nymph.getEntities(
   {
     class: FoobarBaz
   },
@@ -91,7 +91,7 @@ if (cronUser.guid == null) {
     type: '&',
     tag: 'baz'
   }
-);`});var dt=n(ut,4);s(dt,{get language(){return c},code:`const entities = await nymph.getEntities(
+);`});var mt=r(pt,4);a(mt,{get language(){return o},code:`const entities = await nymph.getEntities(
   {
     class: FoobarBaz,
     reverse: true,
@@ -101,7 +101,7 @@ if (cronUser.guid == null) {
     type: '&',
     tag: ['bar', 'baz']
   }
-);`});var ft=n(dt,4);s(ft,{get language(){return c},code:`const entities = await nymph.getEntities(
+);`});var ht=r(mt,4);a(ht,{get language(){return o},code:`const entities = await nymph.getEntities(
   {
     class: FoobarBaz,
     reverse: true,
@@ -112,7 +112,7 @@ if (cronUser.guid == null) {
     type: '&',
     tag: ['bar', 'baz']
   }
-);`});var pt=n(ft,4);s(pt,{get language(){return c},code:`const entities = await nymph.getEntities(
+);`});var gt=r(ht,4);a(gt,{get language(){return o},code:`const entities = await nymph.getEntities(
   {
     class: FoobarBaz,
     limit: 5,
@@ -123,7 +123,7 @@ if (cronUser.guid == null) {
     type: '&',
     tag: ['baz']
   }
-);`});var mt=n(pt,4);s(mt,{get language(){return c},code:`const entities = await nymph.getEntities(
+);`});var _t=r(gt,4);a(_t,{get language(){return o},code:`const entities = await nymph.getEntities(
   {
     class: FoobarBaz
   },
@@ -132,7 +132,7 @@ if (cronUser.guid == null) {
     tag: 'baz',
     defined: 'name'
   }
-);`});var ht=n(mt,4);s(ht,{get language(){return c},code:`const entities = await nymph.getEntities(
+);`});var vt=r(_t,4);a(vt,{get language(){return o},code:`const entities = await nymph.getEntities(
   {
     class: FoobarBaz
   },
@@ -141,7 +141,7 @@ if (cronUser.guid == null) {
     tag: 'baz',
     '!defined': 'name'
   }
-);`});var gt=n(ht,4);s(gt,{get language(){return c},code:`const entities = await nymph.getEntities(
+);`});var yt=r(vt,4);a(yt,{get language(){return o},code:`const entities = await nymph.getEntities(
   {
     class: FoobarBaz
   },
@@ -160,7 +160,7 @@ if (cronUser.guid == null) {
       }
     ]
   }
-);`});var _t=n(gt,4);s(_t,{get language(){return c},code:`const entities = await nymph.getEntities(
+);`});var bt=r(yt,4);a(bt,{get language(){return o},code:`const entities = await nymph.getEntities(
   {
     class: FoobarBaz
   },
@@ -172,7 +172,7 @@ if (cronUser.guid == null) {
     type: '|',
     defined: ['firstName', 'lastName']
   }
-);`});var vt=n(_t,4);s(vt,{get language(){return c},code:`const entities = await nymph.getEntities(
+);`});var xt=r(bt,4);a(xt,{get language(){return o},code:`const entities = await nymph.getEntities(
   {
     class: FoobarBaz
   },
@@ -181,7 +181,7 @@ if (cronUser.guid == null) {
     tag: 'baz',
     gt: ['cdate', null, '-1 day']
   }
-);`});var yt=n(vt,4);s(yt,{get language(){return c},code:`const entities = await nymph.getEntities(
+);`});var St=r(xt,4);a(St,{get language(){return o},code:`const entities = await nymph.getEntities(
   {
     class: FoobarBaz
   },
@@ -191,7 +191,7 @@ if (cronUser.guid == null) {
     gte: ['age', 22],
     gt: ['pay', 8]
   }
-);`});var bt=n(yt,4);s(bt,{get language(){return c},code:`const entities = await nymph.getEntities(
+);`});var Ct=r(St,4);a(Ct,{get language(){return o},code:`const entities = await nymph.getEntities(
   { class: FoobarBaz },
   { type: '&', tag: 'baz' },
   {
@@ -205,7 +205,7 @@ if (cronUser.guid == null) {
       ['firstName', '^Ja(ke|cob)$']
     ]
   }
-);`});var xt=n(bt,4);s(xt,{get language(){return c},code:`const entities = await nymph.getEntities(
+);`});var wt=r(Ct,4);a(wt,{get language(){return o},code:`const entities = await nymph.getEntities(
   { class: FoobarBaz },
   {
     type: '&',
@@ -224,4 +224,4 @@ if (cronUser.guid == null) {
       ]
     ]
   }
-);`}),a(u);var St=n(u,2),$=t(St),Ct=n($,2);a(St),ee(()=>{i($,`href`,`${oe??``}/user-guide/creating-entities`),i(Ct,`href`,`${oe??``}/user-guide/subscribing-to-queries`)}),o(e,l)}export{l as component};
+);`}),i(l);var Tt=r(l,2),Et=n(Tt),Dt=r(Et,2);i(Tt),e((e,t)=>{oe(Et,`href`,e),oe(Dt,`href`,t)},[()=>de(`/user-guide/creating-entities`),()=>de(`/user-guide/subscribing-to-queries`)]),le(t,c),ce()}export{s as component};

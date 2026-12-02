@@ -1,7 +1,7 @@
-import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,m as u,ot as d,w as f,x as p}from"../chunks/H09IMVH7.js";import{o as m}from"../chunks/BG5AxbVS.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as h}from"../chunks/D_gJAAal.js";import{t as g}from"../chunks/BF3MJUBc.js";import{t as _}from"../chunks/DDTgMnDM.js";import{t as v}from"../chunks/Ciszbs-_.js";var y=t(`<section><header class="major"><h1 style="font-size: 3em;">Client</h1></header> <p>The Nymph Client allows you to query and push data to a Nymph REST server,
+import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,l as u,m as d,nt as f,ot as p,tt as m,w as h,x as g}from"../chunks/H09IMVH7.js";import{o as _}from"../chunks/Bc5cpown.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as v}from"../chunks/D_gJAAal.js";import{t as y}from"../chunks/BF3MJUBc.js";import{t as b}from"../chunks/DDTgMnDM.js";import{t as x}from"../chunks/Ciszbs-_.js";var S=t(`<section><header class="major"><h1 style="font-size: 3em;">Client</h1></header> <p>The Nymph Client allows you to query and push data to a Nymph REST server,
     and subscribe to entities and queries on a Nymph PubSub server and be
     notified of changes, from the browser or Node.js.</p> <p>For Tilmeld user authentication, be sure to load the <a>Tilmeld Client</a> entities as well.</p> <header class="major"><h2>Installation</h2></header> <!> <p>This package is the Nymph client for browsers and Node.js, but requires at
-    least Node.js 22 to be used in Node. You can find ES modules in <code>dist</code>, or TS source in <code>src</code>.</p> <header class="major"><h2>Usage</h2></header> <p>Here's an overview:</p> <!></section>`);function b(t){var b=y();c(`17ufcse`,e=>{var t=o(),n=i(t);p(n,()=>v),a(()=>{s.title=`Client - Packages - Nymph.js`}),f(e,t)});var x=r(n(b),4),S=r(n(x));l(),d(x);var C=r(x,4);h(C,{get language(){return _},code:`npm install --save @nymphjs/client`});var w=r(C,8);h(w,{get language(){return g},code:`import { Nymph, PubSub } from '@nymphjs/client';
+    least Node.js 22 to be used in Node. You can find ES modules in <code>dist</code>, or TS source in <code>src</code>.</p> <header class="major"><h2>Usage</h2></header> <p>Here's an overview:</p> <!></section>`);function C(t,C){f(C,!1),u();var w=S();c(`17ufcse`,e=>{var t=o(),n=i(t);g(n,()=>x),a(()=>{s.title=`Client - Packages - Nymph.js`}),h(e,t)});var T=r(n(w),4),E=r(n(T));l(),p(T);var D=r(T,4);v(D,{get language(){return b},code:`npm install --save @nymphjs/client`});var O=r(D,8);v(O,{get language(){return y},code:`import { Nymph, PubSub } from '@nymphjs/client';
 import TodoClass from './Todo.js';
 
 const nymphOptions = {
@@ -67,4 +67,4 @@ let subscription = pubsub.subscribeEntities(
 // ...
 
 // Remember to clean up your subscriptions when you no longer need them.
-subscription.unsubscribe();`}),d(b),e(()=>u(S,`href`,`${m??``}/packages/tilmeld-client`)),f(t,b)}export{b as component};
+subscription.unsubscribe();`}),p(w),e(e=>d(E,`href`,e),[()=>_(`/packages/tilmeld-client`)]),h(t,w),m()}export{C as component};

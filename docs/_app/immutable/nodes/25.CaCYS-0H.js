@@ -1,4 +1,4 @@
-import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,m as u,ot as d,w as f,x as p}from"../chunks/H09IMVH7.js";import{o as m}from"../chunks/BG5AxbVS.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as h}from"../chunks/D_gJAAal.js";import{t as g}from"../chunks/BF3MJUBc.js";import{t as _}from"../chunks/Ciszbs-_.js";var v=t(`<section><header class="major"><h1 style="font-size: 3em;">Subscribing to Queries</h1></header> <p>Subscribing to a query lets you receive updates to that query. This is a
+import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,l as u,m as d,nt as f,ot as p,tt as m,w as h,x as g}from"../chunks/H09IMVH7.js";import{o as _}from"../chunks/Bc5cpown.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as v}from"../chunks/D_gJAAal.js";import{t as y}from"../chunks/BF3MJUBc.js";import{t as b}from"../chunks/Ciszbs-_.js";var x=t(`<section><header class="major"><h1 style="font-size: 3em;">Subscribing to Queries</h1></header> <p>Subscribing to a query lets you receive updates to that query. This is a
     powerful tool for collaborative apps. It's also just as easy as making a
     regular entity query.</p> <p>Before we get started, you can follow the <a>PubSub Server Package</a> page to set up a PubSub server.</p> <p>You can use the <code>subscribeEntities</code> method on PubSub to subscribe
     to a query. It will return a function you can call to subscribe to the
@@ -16,7 +16,7 @@ import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,m 
     no longer match a query, but there are some queries that can have changes in their
     matching entities without any change to their data (like relative time queries).
     These queries won't necessarily be updated correctly in due time by the PubSub
-    server.</p></section> <section class="page-steps"><a class="button" style="margin: .5em;">Previous: Entity Querying</a> <a class="button" style="margin: .5em;">Next: Entity Class</a></section>`,1);function y(t){var y=v();c(`jfcefu`,e=>{var t=o(),n=i(t);p(n,()=>_),a(()=>{s.title=`Subscribing to Queries - User Guide - Nymph.js`}),f(e,t)});var b=i(y),x=r(n(b),4),S=r(n(x));l(),d(x);var C=r(x,4);h(C,{get language(){return g},code:`let smiths: User[] = [];
+    server.</p></section> <section class="page-steps"><a class="button" style="margin: .5em;">Previous: Entity Querying</a> <a class="button" style="margin: .5em;">Next: Entity Class</a></section>`,1);function S(t,S){f(S,!1),u();var C=x();c(`jfcefu`,e=>{var t=o(),n=i(t);g(n,()=>b),a(()=>{s.title=`Subscribing to Queries - User Guide - Nymph.js`}),h(e,t)});var w=i(C),T=r(n(w),4),E=r(n(T));l(),p(T);var D=r(T,4);v(D,{get language(){return y},code:`let smiths: User[] = [];
 pubsub.subscribeEntities(
   {
     class: User
@@ -38,7 +38,7 @@ pubsub.subscribeEntities(
   (e) => {
     alert('Error: ' + e.textStatus);
   }
-);`});var w=r(C,4);h(w,{get language(){return g},code:`let smiths: User[] = [];
+);`});var O=r(D,4);v(O,{get language(){return y},code:`let smiths: User[] = [];
 pubsub.subscribeEntities(
   {
     class: User
@@ -59,7 +59,7 @@ pubsub.subscribeEntities(
     // subscribers to this query changes.
     console.log(\`There are now \${count} users watching the Smiths.\`);
   }
-);`});var T=r(w,4);h(T,{get language(){return g},code:`let smiths: User[] = [];
+);`});var k=r(O,4);v(k,{get language(){return y},code:`let smiths: User[] = [];
 let subscription = pubsub.subscribeEntities(
   {
     class: User
@@ -74,7 +74,7 @@ let subscription = pubsub.subscribeEntities(
 
 onDestroy(() => {
   subscription.unsubscribe();
-});`});var E=r(T,4);h(E,{get language(){return g},code:`let subscription = pubsub.subscribeWith(
+});`});var A=r(k,4);v(A,{get language(){return y},code:`let subscription = pubsub.subscribeWith(
   smithEntity,
   () => {
     if (smithEntity.guid == null) {
@@ -95,4 +95,4 @@ onDestroy(() => {
 
 onDestroy(() => {
   subscription.unsubscribe();
-});`}),l(4),d(b);var D=r(b,2),O=n(D),k=r(O,2);d(D),e(()=>{u(S,`href`,`${m??``}/packages/pubsub/`),u(O,`href`,`${m??``}/user-guide/entity-querying`),u(k,`href`,`${m??``}/user-guide/entity-class`)}),f(t,y)}export{y as component};
+});`}),l(4),p(w);var j=r(w,2),M=n(j),N=r(M,2);p(j),e((e,t,n)=>{d(E,`href`,e),d(M,`href`,t),d(N,`href`,n)},[()=>_(`/packages/pubsub/`),()=>_(`/user-guide/entity-querying`),()=>_(`/user-guide/entity-class`)]),h(t,C),m()}export{S as component};

@@ -1,4 +1,4 @@
-import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,m as l,ot as u,w as d,x as f}from"../chunks/H09IMVH7.js";import{o as p}from"../chunks/BG5AxbVS.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as m}from"../chunks/D_gJAAal.js";import{t as h}from"../chunks/BF3MJUBc.js";import{t as g}from"../chunks/Ciszbs-_.js";var _=t(`<section><header class="major"><h1 style="font-size: 3em;">Entity Class</h1></header> <p>Entities in Nymph work pretty much like regular objects, and this is due to
+import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,l,m as u,nt as d,ot as f,tt as p,w as m,x as h}from"../chunks/H09IMVH7.js";import{o as g}from"../chunks/Bc5cpown.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as _}from"../chunks/D_gJAAal.js";import{t as v}from"../chunks/BF3MJUBc.js";import{t as y}from"../chunks/Ciszbs-_.js";var b=t(`<section><header class="major"><h1 style="font-size: 3em;">Entity Class</h1></header> <p>Entities in Nymph work pretty much like regular objects, and this is due to
     the Entity class. The Entity class constructor returns a proxy to allow
     accessing data on it just like a regular object while keeping track of
     changes and only unserializing data from the DB when it's first accessed.
@@ -39,13 +39,13 @@ import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,m as l,ot 
     side method in order to function. Without it, the server will return a <code>403 Forbidden</code> error.</p> <p>You can also call server side static methods with <code>serverCallStatic</code> and static generator methods with <code>serverCallStaticIterator</code>.</p> <p>In order to be called from the client side, the method must be listed in the <code>$clientEnabledMethods</code> or <code>clientEnabledStaticMethods</code> property in the Node.js class. This
     guards against a user submitting tailored requests to perform potentially
     dangerous tasks on the server side. If the method is not listed, the server
-    will return a <code>403 Forbidden</code> error.</p> <!></section> <section class="page-steps"><a class="button" style="margin: .5em;">Previous: Subscribing to Queries</a> <a class="button" style="margin: .5em;">Next: Defining Entities</a></section>`,1);function v(t){var v=_();c(`1jwzn9u`,e=>{var t=o(),n=i(t);f(n,()=>g),a(()=>{s.title=`Entity Class - User Guide - Nymph.js`}),d(e,t)});var y=i(v),b=r(n(y),8);m(b,{get language(){return h},code:`const entity = await MyEntity.factory();
+    will return a <code>403 Forbidden</code> error.</p> <!></section> <section class="page-steps"><a class="button" style="margin: .5em;">Previous: Subscribing to Queries</a> <a class="button" style="margin: .5em;">Next: Defining Entities</a></section>`,1);function x(t,x){d(x,!1),l();var S=b();c(`1jwzn9u`,e=>{var t=o(),n=i(t);h(n,()=>y),a(()=>{s.title=`Entity Class - User Guide - Nymph.js`}),m(e,t)});var C=i(S),w=r(n(C),8);_(w,{get language(){return v},code:`const entity = await MyEntity.factory();
 
 entity.$addTag('foo', 'bar');
 entity.$hasTag('foo'); // True
 
 entity.$removeTag('foo', 'bar');
-entity.$hasTag('foo'); // False`});var x=r(b,6);m(x,{get language(){return h},code:`// Create some entities.
+entity.$hasTag('foo'); // False`});var T=r(w,6);_(T,{get language(){return v},code:`// Create some entities.
 let entity = await MyEntity.factory();
 entity.foo = await MyEntity.factory();
 entity.foo.bar = 'Old value.';
@@ -69,7 +69,7 @@ await entity.foo.$wake();
 await entity.$refresh();
 await entity.foo.$wake();
 // End if
-console.log(entity.foo.bar); // Outputs 'New value.'`});var S=r(x,4);m(S,{get language(){return h},code:`// Create an entity.
+console.log(entity.foo.bar); // Outputs 'New value.'`});var E=r(T,4);_(E,{get language(){return v},code:`// Create an entity.
 const entity = await MyEntity.factory();
 entity.foo = 'Old value.';
 await entity.$save();
@@ -85,7 +85,7 @@ await instOfEnt.$save();
 
 console.log(entity.foo); // Outputs 'Old value.'
 await entity.$refresh();
-console.log(entity.foo); // Outputs 'New value.'`});var C=r(S,4);m(C,{get language(){return h},code:`const entity = await MyEntity.factory();
+console.log(entity.foo); // Outputs 'New value.'`});var D=r(E,4);_(D,{get language(){return v},code:`const entity = await MyEntity.factory();
 
 // Save the entity.
 await entity.$save();
@@ -106,7 +106,7 @@ await entity.$delete();
 // or
 await nymph.deleteEntity(entity);
 // or
-await nymph.deleteEntities([entity]);`});var w=r(C,6);m(w,{get language(){return h},code:`// Assuming the entity with GUID 'a4c1591d6ea91c8450d2d360' exists.
+await nymph.deleteEntities([entity]);`});var O=r(D,6);_(O,{get language(){return v},code:`// Assuming the entity with GUID 'a4c1591d6ea91c8450d2d360' exists.
 let entity = await MyEntity.factory('a4c1591d6ea91c8450d2d360');
 let entity2 = await MyEntity.factory('a4c1591d6ea91c8450d2d360');
 
@@ -121,7 +121,7 @@ const arr = [null, null, entity2];
 entity.$arraySearch(arr); // 2
 entity.$inArray(arr); // True
 entity.$arraySearch(arr, true); // -1
-entity.$inArray(arr, true); // false`});var T=r(w,16);m(T,{get language(){return h},code:`// You can use $serverCall and serverCallStatic directly.
+entity.$inArray(arr, true); // false`});var k=r(O,16);_(k,{get language(){return v},code:`// You can use $serverCall and serverCallStatic directly.
 try {
   const success: boolean = await todo.$serverCall('$archive', [], {
     pullState: true,
@@ -152,4 +152,4 @@ const success = await Todo.archiveAllDone(true);
 
 // And
 const todo = await Todo.factory(someGuid);
-const success = await todo.$archive();`}),u(y);var E=r(y,2),D=n(E),O=r(D,2);u(E),e(()=>{l(D,`href`,`${p??``}/user-guide/subscribing-to-queries`),l(O,`href`,`${p??``}/user-guide/defining-entities`)}),d(t,v)}export{v as component};
+const success = await todo.$archive();`}),f(C);var A=r(C,2),j=n(A),M=r(j,2);f(A),e((e,t)=>{u(j,`href`,e),u(M,`href`,t)},[()=>g(`/user-guide/subscribing-to-queries`),()=>g(`/user-guide/defining-entities`)]),m(t,S),p()}export{x as component};

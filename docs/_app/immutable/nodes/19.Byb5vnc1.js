@@ -1,4 +1,4 @@
-import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,m as u,ot as d,w as f,x as p}from"../chunks/H09IMVH7.js";import{o as m}from"../chunks/BG5AxbVS.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as h}from"../chunks/D_gJAAal.js";import{t as g}from"../chunks/BF3MJUBc.js";import{t as _}from"../chunks/Ciszbs-_.js";var v=t(`<section><header class="major"><h1 style="font-size: 3em;">Defining Entities</h1></header> <p>To create a new type of data object in Nymph, you extend the <code>Entity</code> class. This is equivalent to creating a new table in a relational database.
+import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,l as u,m as d,nt as f,ot as p,tt as m,w as h,x as g}from"../chunks/H09IMVH7.js";import{o as _}from"../chunks/Bc5cpown.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as v}from"../chunks/D_gJAAal.js";import{t as y}from"../chunks/BF3MJUBc.js";import{t as b}from"../chunks/Ciszbs-_.js";var x=t(`<section><header class="major"><h1 style="font-size: 3em;">Defining Entities</h1></header> <p>To create a new type of data object in Nymph, you extend the <code>Entity</code> class. This is equivalent to creating a new table in a relational database.
     If you are going to use the class on the client side, you also need to create
     a corresponding client class. Below are two examples, one for Node.js, and one
     for the client. A more in depth explanation follows the examples.</p> <div><div style="text-align: end;">Extending Entity in Node.js</div> <!></div> <div><div style="text-align: end;">Extending Entity in the Client</div> <!></div> <p>In both cases, defaults are set in the constructor (the <code>done</code> property is set to false and the <code>name</code> property is set to an
@@ -32,7 +32,7 @@ import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,m 
     even megabytes worth of data in an entity. Any validation library should
     support validation in Nymph using the <code>$getValidatable</code> method,
     but Nymph and Tilmeld provide Valibot properties for common entity data. The <code>$allowlistData</code> property will ensure no extra properties are set.</p> <p style="font-size: smaller;"><strong>Caution:</strong> When changing an entity's class name, any entities referencing
-    it must be resaved after setting the reference again using the new class name.</p></section> <section class="page-steps"><a class="button" style="margin: .5em;">Previous: Entity Class</a> <a class="button" style="margin: .5em;">Next: UIDs</a></section>`,1);function y(t){var y=v();c(`h9rasy`,e=>{var t=o(),n=i(t);p(n,()=>_),a(()=>{s.title=`Defining Entities - User Guide - Nymph.js`}),f(e,t)});var b=i(y),x=r(n(b),4),S=r(n(x),2);h(S,{get language(){return g},code:`import {
+    it must be resaved after setting the reference again using the new class name.</p></section> <section class="page-steps"><a class="button" style="margin: .5em;">Previous: Entity Class</a> <a class="button" style="margin: .5em;">Next: UIDs</a></section>`,1);function S(t,S){f(S,!1),u();var C=x();c(`h9rasy`,e=>{var t=o(),n=i(t);g(n,()=>b),a(()=>{s.title=`Defining Entities - User Guide - Nymph.js`}),h(e,t)});var w=i(C),T=r(n(w),4),E=r(n(T),2);v(E,{get language(){return y},code:`import {
   Entity,
   EntityUniqueConstraintError,
   HttpError,
@@ -141,7 +141,7 @@ export class Todo extends Entity<TodoData> {
 import { Todo as TodoClass } from './Todo.js';
 // It is important to use the Todo class returned by addEntityClass (or
 // getEntityClass) because it has a reference to the instance of Nymph.
-const Todo = nymph.addEntityClass(TodoClass);`}),d(x);var C=r(x,2),w=r(n(C),2);h(w,{get language(){return g},code:`import { Entity } from '@nymphjs/client';
+const Todo = nymph.addEntityClass(TodoClass);`}),p(T);var D=r(T,2),O=r(n(D),2);v(O,{get language(){return y},code:`import { Entity } from '@nymphjs/client';
 
 export interface TodoData {
   name: string;
@@ -171,4 +171,4 @@ export class Todo extends Entity<TodoData> {
 import { Todo as TodoClass } from './Todo.js';
 // It is important to use the Todo class returned by addEntityClass (or
 // getEntityClass) because it has a reference to the instance of Nymph.
-const Todo = nymph.addEntityClass(TodoClass);`}),d(C),l(20),d(b);var T=r(b,2),E=n(T),D=r(E,2);d(T),e(()=>{u(E,`href`,`${m??``}/user-guide/entity-class`),u(D,`href`,`${m??``}/user-guide/uids`)}),f(t,y)}export{y as component};
+const Todo = nymph.addEntityClass(TodoClass);`}),p(D),l(20),p(w);var k=r(w,2),A=n(k),j=r(A,2);p(k),e((e,t)=>{d(A,`href`,e),d(j,`href`,t)},[()=>_(`/user-guide/entity-class`),()=>_(`/user-guide/uids`)]),h(t,C),m()}export{S as component};

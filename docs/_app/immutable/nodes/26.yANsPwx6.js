@@ -1,4 +1,4 @@
-import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,m as u,ot as d,w as f,x as p}from"../chunks/H09IMVH7.js";import{o as m}from"../chunks/BG5AxbVS.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as h}from"../chunks/D_gJAAal.js";import{t as g}from"../chunks/BF3MJUBc.js";import{t as _}from"../chunks/Ciszbs-_.js";var v=t(`<section><header class="major"><h1 style="font-size: 3em;">Transactions</h1></header> <p>In Node.js, Nymph supports nested transactions. Nothing will be permanently
+import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,l as u,m as d,nt as f,ot as p,tt as m,w as h,x as g}from"../chunks/H09IMVH7.js";import{o as _}from"../chunks/Bc5cpown.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as v}from"../chunks/D_gJAAal.js";import{t as y}from"../chunks/BF3MJUBc.js";import{t as b}from"../chunks/Ciszbs-_.js";var x=t(`<section><header class="major"><h1 style="font-size: 3em;">Transactions</h1></header> <p>In Node.js, Nymph supports nested transactions. Nothing will be permanently
     written to the database's storage, and no PubSub subscribers will be
     notified, until the highest level transaction is committed. When a nested
     transaction is rolled back, the database will be in the state where the
@@ -44,7 +44,7 @@ import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,m 
     referenced entities use the transactional Nymph instance. The <code>tnymph</code> Nymph instance is used during the transaction. You don't
     need to worry about which instance you pass to <code>getEntities</code>,
     because it will always retrieve and use the correct instance. Factory
-    methods will not, however.</p></section> <section class="page-steps"><a class="button" style="margin: .5em;">Previous: UIDs</a> <a class="button" style="margin: .5em;">Next: Full Text Search</a></section>`,1);function y(t){var y=v();c(`12sv9mp`,e=>{var t=o(),n=i(t);p(n,()=>_),a(()=>{s.title=`Transactions - User Guide - Nymph.js`}),f(e,t)});var b=i(y),x=r(n(b),38);h(x,{get language(){return g},code:`import {
+    methods will not, however.</p></section> <section class="page-steps"><a class="button" style="margin: .5em;">Previous: UIDs</a> <a class="button" style="margin: .5em;">Next: Full Text Search</a></section>`,1);function S(t,S){f(S,!1),u();var C=x();c(`12sv9mp`,e=>{var t=o(),n=i(t);g(n,()=>b),a(()=>{s.title=`Transactions - User Guide - Nymph.js`}),h(e,t)});var w=i(C),T=r(n(w),38);v(T,{get language(){return y},code:`import {
   type Nymph,
   Entity,
   EntityUniqueConstraintError,
@@ -221,4 +221,4 @@ export class Todo extends Entity<TodoData> {
     }
   }
 }
-`}),l(2),d(b);var S=r(b,2),C=n(S),w=r(C,2);d(S),e(()=>{u(C,`href`,`${m??``}/user-guide/uids`),u(w,`href`,`${m??``}/user-guide/full-text-search`)}),f(t,y)}export{y as component};
+`}),l(2),p(w);var E=r(w,2),D=n(E),O=r(D,2);p(E),e((e,t)=>{d(D,`href`,e),d(O,`href`,t)},[()=>_(`/user-guide/uids`),()=>_(`/user-guide/full-text-search`)]),h(t,C),m()}export{S as component};
