@@ -19,10 +19,10 @@
   <p>
     When you start a transaction, you give it a name, then you can commit or
     roll back that transaction, by name. This means if you're doing transactions
-    recursively, you should use a counter in your name. Nymph uses internal
-    transactions that start with the "nymph-" prefix, so don't use that. You
-    should be sure to commit or rollback transactions in the reverse order that
-    they were started, or you might run into trouble.
+    recursively, you should use a counter or random ID in your name. Nymph uses
+    internal transactions that start with the "nymph-" prefix, so don't use
+    that. You should be sure to commit or rollback transactions in the reverse
+    order that they were started, or you will run into errors.
   </p>
 
   <header class="major">
@@ -137,21 +137,44 @@
   <Highlight
     language={typescript}
     code={`import {
-  EntityUniqueConstraintError,
   type Nymph,
+  Entity,
+  EntityUniqueConstraintError,
+  HttpError,
+  nymphValibotProps,
   transactional,
   transaction,
-} from "@nymphjs/nymph";
-import { Entity, nymphJoiProps } from '@nymphjs/nymph';
-import type { AccessControlData } from '@nymphjs/tilmeld';
-import { enforceTilmeld, tilmeldJoiProps } from '@nymphjs/tilmeld';
-import Joi from 'joi';
+  type EntityConstructor,
+} from '@nymphjs/nymph';
+import { enforceTilmeld, tilmeldValibotProps } from '@nymphjs/tilmeld';
+import * as v from 'valibot';
 
-export interface TodoData extends AccessControlData {
-  name: string;
-  done: boolean;
-  parent?: Todo;
-}
+const TodoSchema = v.strictObject({
+  ...nymphValibotProps,
+  ...tilmeldValibotProps,
+
+  name: v.pipe(
+    v.string(),
+    v.nonEmpty(),
+    v.regex(
+      /^(?!.*[\\x00-\\x1F\\x7F]).*$/,
+      'String must not contain control characters.',
+    ),
+    v.check(
+      (input) => input === input.trim(),
+      'String must not contain leading or trailing whitespace.',
+    ),
+  ),
+
+  done: v.boolean(),
+
+  parent: v.exactOptional(v.lazy(() => v.instance(Todo))),
+});
+
+type TodoData = Omit<
+  v.InferInput<typeof TodoSchema>,
+  keyof typeof nymphValibotProps
+>;
 
 export interface Todo extends TodoData {}
 
@@ -172,37 +195,41 @@ export class Todo extends Entity<TodoData> {
   }
 
   async $getUniques() {
-    return [
-      \`\${this.user?.guid}:\${this.parent?.guid}:\${this.name}\`,
-    ];
+    return [\`\${this.user?.guid}:\${this.parent?.guid}:\${this.name}\`];
+  }
+
+  public async $validate() {
+    const obj = this.$getValidatable();
+    try {
+      v.parse(TodoSchema, obj);
+    } catch (e: any) {
+      throw new HttpError(
+        \`Invalid \${(this.constructor as EntityConstructor).class}: \` +
+          (e instanceof v.ValiError
+            ? Object.entries(v.flatten(e.issues).nested || {})
+                .map(([field, messages]) => \`"\${field}": \${messages}\`)
+                .join(', ')
+            : e?.message),
+        400,
+      );
+    }
   }
 
   async $save() {
     const tilmeld = enforceTilmeld(this);
     if (!tilmeld.gatekeeper()) {
       // Only allow logged in users to save.
-      throw new Error("You are not logged in.");
+      throw new Error('You are not logged in.');
     }
 
     // Validate the entity's data.
-    Joi.attempt(
-      this.$getValidatable(),
-      Joi.object().keys({
-        ...nymphJoiProps,
-        ...tilmeldJoiProps,
-
-        name: Joi.string().trim(false).max(500, "utf8").required(),
-        done: Joi.boolean().required(),
-        parent: Joi.object().instance(Todo),
-      }),
-      "Invalid Todo: ",
-    );
+    await this.$validate();
 
     try {
       await super.$save();
     } catch (e: any) {
       if (e instanceof EntityUniqueConstraintError) {
-        throw new Error("There is already a todo for that.");
+        throw new Error('There is already a todo for that.');
       }
       throw e;
     }
@@ -214,7 +241,7 @@ export class Todo extends Entity<TodoData> {
     // Delete this todo's children.
     const children = await this.$nymph.getEntities(
       { class: Todo, skipAc: true },
-      { type: "&", ref: ["parent", this] },
+      { type: '&', ref: ['parent', this] },
     );
 
     for (let child of children) {
@@ -229,7 +256,7 @@ export class Todo extends Entity<TodoData> {
   async $delete() {
     return await transaction(
       this.$nymph,
-      "todo-delete-" + this.guid,
+      'todo-delete-' + this.guid,
       async (nymph: Nymph) => {
         // Set the instance nymph to the transactional nymph.
         this.$setNymph(nymph);
@@ -237,7 +264,7 @@ export class Todo extends Entity<TodoData> {
         // Delete this todo's children.
         const children = await this.$nymph.getEntities(
           { class: Todo, skipAc: true },
-          { type: "&", ref: ["parent", this] },
+          { type: '&', ref: ['parent', this] },
         );
 
         for (let child of children) {
@@ -256,7 +283,7 @@ export class Todo extends Entity<TodoData> {
 
   // Manually handling a transaction.
   async $delete() {
-    const transaction = "todo-delete-" + this.guid;
+    const transaction = 'todo-delete-' + this.guid;
     const nymph = this.$nymph;
     const tnymph = await nymph.startTransaction(transaction);
     this.$setNymph(tnymph);
@@ -265,7 +292,7 @@ export class Todo extends Entity<TodoData> {
       // Delete this todo's children.
       const children = await tnymph.getEntities(
         { class: Todo, skipAc: true },
-        { type: "&", ref: ["parent", this] },
+        { type: '&', ref: ['parent', this] },
       );
 
       for (let child of children) {

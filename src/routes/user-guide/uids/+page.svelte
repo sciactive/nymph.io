@@ -48,9 +48,10 @@ await entity.$save();`}
   </p>
 
   <p>
-    Caution: If a UID is incremented, and the entity you're using it on can't be
-    saved, there is no safe way to decrement the UID back to its previous value.
-    It's much better to just throw away that UID.
+    <strong>Caution:</strong> If a UID is incremented, and the entity you're using
+    it on can't be saved, there is no safe way to decrement the UID back to its previous
+    value. It's much better to just throw away that UID and live with the gap in your
+    IDs.
   </p>
 </section>
 

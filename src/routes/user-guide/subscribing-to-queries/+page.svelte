@@ -17,7 +17,7 @@
   <p>
     Before we get started, you can follow the <a href="{base}/packages/pubsub/"
       >PubSub Server Package</a
-    > page to set up a Nymph PubSub server.
+    > page to set up a PubSub server.
   </p>
 
   <p>
@@ -26,7 +26,10 @@
     query. That function accepts a resolve and reject callback, similar to a
     promise. The resolve function will receive an update, which will at first be
     an array of entities, then will be an update object with instructions that
-    <code>updateArray</code> uses to update the original array.
+    <code>updateArray</code> uses to update the original array. One thing to
+    note is that this is <strong>not</strong> the same as a promise, because the
+    resolve callback will be called multiple times, and you cannot use it with
+    the <code>await</code> keyword.
   </p>
 
   <Highlight
@@ -58,7 +61,9 @@ pubsub.subscribeEntities(
 
   <p>
     You can also receive a count of how many subscribers there are to that query
-    (unless that has been disabled). The count is given to a third callback.
+    (if the option has been enabled on the server). The count is given to a
+    third callback. It's probably a bad idea to enable this option for most
+    applications, which is why it is disabled by default.
   </p>
 
   <Highlight
@@ -148,16 +153,16 @@ onDestroy(() => {
   />
 
   <p>
-    Warning: Subscriptions can lead to resource leaks if left open. Take care to
-    unsubscribe to every query you are no longer watching.
+    <strong>Warning:</strong> Subscriptions can lead to resource leaks if left open.
+    Take care to unsubscribe to every query you are no longer watching.
   </p>
 
   <p>
-    Warning: The PubSub server is smart about removing entities that no longer
-    match when a new entity matches, but there are some queries that can have
-    changes in their matching entities without any change to the server (like
-    relative time queries). These queries won't necessarily be updated correctly
-    in due time by the PubSub server.
+    <strong>Warning:</strong> The PubSub server is smart about removing entities that
+    no longer match a query, but there are some queries that can have changes in their
+    matching entities without any change to their data (like relative time queries).
+    These queries won't necessarily be updated correctly in due time by the PubSub
+    server.
   </p>
 </section>
 

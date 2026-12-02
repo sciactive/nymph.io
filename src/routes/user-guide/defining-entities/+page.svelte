@@ -24,15 +24,38 @@
       code={`import {
   Entity,
   EntityUniqueConstraintError,
-  nymphJoiProps,
+  HttpError,
+  nymphValibotProps,
+  sendStateToClient,
+  type EntityConstructor,
 } from '@nymphjs/nymph';
-import { tilmeldJoiProps } from '@nymphjs/tilmeld';
-import Joi from 'joi';
+import { tilmeldValibotProps } from '@nymphjs/tilmeld';
+import * as v from 'valibot';
 
-export interface TodoData {
-  name?: string;
-  done?: boolean;
-}
+const TodoSchema = v.strictObject({
+  ...nymphValibotProps,
+  ...tilmeldValibotProps,
+
+  name: v.pipe(
+    v.string(),
+    v.nonEmpty(),
+    v.regex(
+      /^(?!.*[\\x00-\\x1F\\x7F]).*$/,
+      'String must not contain control characters.',
+    ),
+    v.check(
+      (input) => input === input.trim(),
+      'String must not contain leading or trailing whitespace.',
+    ),
+  ),
+
+  done: v.boolean(),
+});
+
+type TodoData = Omit<
+  v.InferInput<typeof TodoSchema>,
+  keyof typeof nymphValibotProps
+>;
 
 export interface Todo extends TodoData {}
 
@@ -54,15 +77,33 @@ export class Todo extends Entity<TodoData> {
 
   async $getUniques() {
     // Make sure this isn't a duplicate Todo for this user.
-    return [\`\${this.user.guid}:\${this.name}\`];
+    return [\`\${this.user?.guid}:\${this.name}\`];
   }
 
+  @sendStateToClient
   async $archive() {
     if (this.$hasTag('archived')) {
       return;
     }
     this.$addTag('archived');
     await this.$save();
+  }
+
+  public async $validate() {
+    const obj = this.$getValidatable();
+    try {
+      v.parse(TodoSchema, obj);
+    } catch (e: any) {
+      throw new HttpError(
+        \`Invalid \${(this.constructor as EntityConstructor).class}: \` +
+          (e instanceof v.ValiError
+            ? Object.entries(v.flatten(e.issues).nested || {})
+                .map(([field, messages]) => \`"\${field}": \${messages}\`)
+                .join(', ')
+            : e?.message),
+        400,
+      );
+    }
   }
 
   async $save() {
@@ -72,17 +113,7 @@ export class Todo extends Entity<TodoData> {
     }
 
     // Validate the entity's data.
-    Joi.attempt(
-      this.$getValidatable(),
-      Joi.object().keys({
-        ...nymphJoiProps,
-        ...tilmeldJoiProps,
-
-        name: Joi.string().trim(false).max(500, 'utf8').required(),
-        done: Joi.boolean().required(),
-      }),
-      'Invalid Todo: '
-    );
+    await this.$validate();
 
     try {
       await super.$save();
@@ -110,8 +141,8 @@ const Todo = nymph.addEntityClass(TodoClass);`}
       code={`import { Entity } from '@nymphjs/client';
 
 export interface TodoData {
-  name?: string;
-  done?: boolean;
+  name: string;
+  done: boolean;
 }
 
 export interface Todo extends TodoData {}
@@ -125,10 +156,11 @@ export class Todo extends Entity<TodoData> {
 
     this.name = '';
     this.done = false;
+    this.$markClean();
   }
 
   async $archive(): Promise<void> {
-    return await this.$serverCall('$archive', []);
+    return await this.$serverCall('$archive', [], { pullState: true });
   }
 }
 
@@ -142,8 +174,10 @@ const Todo = nymph.addEntityClass(TodoClass);`}
 
   <p>
     In both cases, defaults are set in the constructor (the <code>done</code>
-    property is set to false and the <code>name</code> property is set to an empty
-    string).
+    property is set to false and the <code>name</code> property is set to an
+    empty string). In the client, after you do this, you can mark the entity as
+    clean using <code>$markClean</code> to prevent <code>$isDirty</code> from returning
+    true on brand new entities with default data.
   </p>
 
   <p>
@@ -163,7 +197,7 @@ const Todo = nymph.addEntityClass(TodoClass);`}
     In Node.js, the etype is set to <code>"todo"</code>. The etype of an entity
     determines which table(s) the entity will be placed in. When you search for
     an entity, you give Nymph a class. Nymph will use that class' etype to
-    determine where to search for entities. If you don't provide a class, the
+    determine where to perform the search. If you don't provide a class, the
     <code>Entity</code> class and the "entity" etype will be used.
   </p>
 
@@ -173,8 +207,10 @@ const Todo = nymph.addEntityClass(TodoClass);`}
     static property in Node.js determine which methods and static methods can be called
     from the client using <code>$serverCall</code> and
     <code>serverCallStatic</code>. In the client class, the
-    <code>return await this.$serverCall('$archive', []);</code> statement takes advantage
-    of this feature.
+    <code>$serverCall('$archive', ...</code> statement takes advantage of this feature.
+    You can optionally push state to the server and pull state to the client by using
+    the decorators and options for the method. Remember that when you accept state
+    from the client, it could be malicious.
   </p>
 
   <p>
@@ -220,11 +256,17 @@ const Todo = nymph.addEntityClass(TodoClass);`}
   <p>
     Finally, in Node.js, the <code>Todo</code> class validates all of its data
     in the <code>$save</code> method using
-    <a href="https://joi.dev/" target="_blank" rel="noreferrer">Joi</a>. Without
-    this validation, a malicious user could send invalid data types or even
-    megabytes worth of data in an entity. Any validation library should support
-    validation in Nymph using the <code>$getValidatable</code> method. The
+    <a href="https://valibot.dev/" target="_blank" rel="noreferrer">Valibot</a>.
+    Without this validation, a malicious user could send invalid data types or
+    even megabytes worth of data in an entity. Any validation library should
+    support validation in Nymph using the <code>$getValidatable</code> method,
+    but Nymph and Tilmeld provide Valibot properties for common entity data. The
     <code>$allowlistData</code> property will ensure no extra properties are set.
+  </p>
+
+  <p style="font-size: smaller;">
+    <strong>Caution:</strong> When changing an entity's class name, any entities referencing
+    it must be resaved after setting the reference again using the new class name.
   </p>
 </section>
 

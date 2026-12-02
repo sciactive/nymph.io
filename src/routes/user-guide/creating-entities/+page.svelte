@@ -10,11 +10,11 @@
 
   <p>
     To create or retrieve an entity, you can call the <code>factory</code>
-    static method of an entity's class and pass in an optional GUID. You can also
-    use the <code>factorySync</code> method if you need to create a new entity
-    synchronously. The benefit of using the factory methods is that they can
-    return the correct type in TypeScript. To check that an entity hasn't been
-    saved yet, check that the GUID is null (<code>entity.guid == null</code>).
+    async static method of an entity's class and pass in an optional GUID. You can
+    also use the <code>factorySync</code> method if you need to create a new
+    entity synchronously (or you can just use the <code>new</code> keyword to
+    instantiate it normally). To check that an entity hasn't been saved yet,
+    check that the GUID is null (<code>entity.guid == null</code>).
   </p>
 
   <Highlight
@@ -48,8 +48,14 @@ blogPost.$inArray(superPosts); // true`}
 
   <p>
     Be cautious when saving an entity in another entity's property. If the
-    referenced entity is newly created and does not have a GUID, Nymph will not
-    be able to retrieve it later. Always save the referenced entity first.
+    referenced entity is newly created and does not have a GUID, Nymph might not
+    be able to retrieve it later. Always save the referenced entity first, so
+    any errors can be caught. (If you're in a transaction, this is less of a
+    concern, because you can roll back the transaction, but it's still better to
+    be cautious. Technically, as long as both entities are saved successfully,
+    doing it the wrong way will work, because the referenced entity is given a
+    guaranteed GUID when the parent entity is saved, but also don't rely on
+    that.)
   </p>
 
   <div>

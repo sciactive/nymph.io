@@ -18,11 +18,19 @@
   <p>Nymph has the following methods for exporting and importing entities.</p>
 
   <ul>
-    <li><code>export</code> - Export entities to a file.</li>
+    <li><code>export</code> - Export entities and UIDs to a file.</li>
     <li>
-      <code>exportPrint</code> - Export entities to the console.
+      <code>exportPrint</code> - Export entities and UIDs to the console.
     </li>
+    <li><code>exportEntity</code> - Return the export of a single entity.</li>
     <li><code>import</code> - Import entities from a file.</li>
+    <li><code>importEntity</code> - Import a single entity.</li>
+    <li>
+      <code>importEntityTokens</code> - Import just the FTS tokens for an entity.
+    </li>
+    <li>
+      <code>importEntityTilmeldAC</code> - Import an entity's access control properties.
+    </li>
   </ul>
 
   <Highlight

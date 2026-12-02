@@ -63,6 +63,7 @@
 </div>
 
 <!-- Sidebar -->
+<!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
 <div
   id="sidebar"
   class:inactive={sidebarInactive}
@@ -124,7 +125,7 @@
         <li>
           <span class="opener static">Packages</span>
           <ul>
-            <li><a href="{base}/packages/nymph">Nymph Core</a></li>
+            <li><a href="{base}/packages/nymph">Nymph</a></li>
             <li><a href="{base}/packages/driver-mysql">MySQL Driver</a></li>
             <li>
               <a href="{base}/packages/driver-postgresql">PostgreSQL Driver</a>
@@ -215,14 +216,16 @@
   }
   let { children }: Props = $props();
 
-  let email: HTMLAnchorElement = $state();
+  let email: HTMLAnchorElement | undefined = $state();
   let sidebarInactive = $state(false);
   let smallWindow = $state(false);
 
   onMount(() => {
     const contactEmail = ['port87.com', 'hperrin'].reverse().join('@');
-    email.href = 'mailto:' + contactEmail;
-    email.textContent = contactEmail;
+    if (email) {
+      email.href = 'mailto:' + contactEmail;
+      email.textContent = contactEmail;
+    }
 
     document.body.classList.remove('is-preload');
     setSidebarInactive();
@@ -254,7 +257,7 @@
   }
 
   function handleSidebarLinkActivate(event: MouseEvent | KeyboardEvent) {
-    if ('href' in event.target) {
+    if ('href' in (event.target ?? {})) {
       setSidebarInactive();
     }
   }

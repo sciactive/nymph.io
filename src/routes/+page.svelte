@@ -9,19 +9,20 @@
       <p>Application Data and Access Framework for Node.js and the browser.</p>
     </header>
     <p>
-      Nymph.js includes an object relational mapper with nested, atomic
-      transactions, a powerful query language, a user and group manager with
-      granular access controls, a REST server, a publish/subscribe server for
-      real time collaboration, and a client for Node.js and the browser. It
-      allows rapid prototyping and production ready speed and features.
+      Nymph.js includes an object relational mapper (Nymph) with nested, atomic
+      transactions, a powerful query language, a user and group manager
+      (Tilmeld) with granular access controls, a REST server, a
+      publish/subscribe server (PubSub) for real time collaboration, and a
+      client for Node.js and the browser. It allows rapid prototyping and
+      production ready speed and features.
     </p>
     <p>
-      Nymph can use SQLite3, MySQL, or PostgreSQL as its database backend. You
-      can use SQLite in development, and MySQL or Postgres in production. You
-      can even use Nymph with SQLite in an Electron app.
+      Nymph.js can use SQLite3, MySQL, or PostgreSQL as its database backend.
+      You can use SQLite in development, and MySQL or Postgres in production.
+      You can even use Nymph.js with SQLite in an Electron app.
     </p>
     <p>
-      Nymph is the framework that powers the <a
+      Nymph.js is the framework that powers the <a
         href="https://port87.com"
         target="_blank">Port87</a
       >
@@ -32,8 +33,8 @@
       framework called
       <a href="https://sourceforge.net/projects/pines/" target="_blank">Pines</a
       >. In 2012, it was spun off into its own project, and in 2021, it was
-      migrated to Node.js. As part of Pines, it powered TECHsmart's entire ERP
-      system for over a decade.
+      migrated to Node.js and renamed Nymph.js. As part of Pines, it powered
+      TECHsmart's entire ERP system for over a decade.
     </p>
     <ul class="actions">
       <li>
@@ -54,9 +55,8 @@
   </header>
   <p>
     Write simple JSON search queries, with automatic access control built right
-    in, and get updated on the client automatically with any changes. You can
-    have all your logic on the frontend, or the backend if you prefer, because
-    you work with the data all the same.
+    in, and get updated on the client automatically with any changes. You work
+    with the data the same way on both the server and the client.
   </p>
   <div class="features">
     <article>
@@ -64,8 +64,8 @@
       <div class="content">
         <h3>Speedy</h3>
         <p>
-          Nymph is fast. Not just in processing, but Nymph can be used for rapid
-          prototyping.
+          Nymph.js is fast. Not just in processing, but Nymph.js can be used for
+          rapid prototyping.
         </p>
       </div>
     </article>
@@ -74,8 +74,8 @@
       <div class="content">
         <h3>Secure</h3>
         <p>
-          Nymph provides an optional user and group manager called Tilmeld that
-          secures your app based on granular permission controls.
+          Nymph.js provides an optional user and group manager called Tilmeld
+          that secures your app based on granular permission controls.
         </p>
       </div>
     </article>
@@ -84,7 +84,7 @@
       <div class="content">
         <h3>Reactive</h3>
         <p>
-          Nymph's publish/subscribe server makes it easy to build <strong
+          Nymph.js' publish/subscribe server makes it easy to build <strong
             >collaborative</strong
           > apps. Subscribe to queries from the client and be updated when the queries'
           results have changed.
@@ -96,9 +96,9 @@
       <div class="content">
         <h3>Atomic Transactions</h3>
         <p>
-          Nymph supports atomic, nested transactions to ensure data integrity.
-          Nothing is actually written to the database until the top level
-          transaction is committed.
+          Nymph.js supports atomic, nested transactions to ensure data
+          integrity. Nothing is actually written to the database until the top
+          level transaction is committed.
         </p>
       </div>
     </article>
@@ -107,8 +107,8 @@
       <div class="content">
         <h3>Full Text Search</h3>
         <p>
-          Nymph provides a full text search engine to provide fast results when
-          searching through millions of entities.
+          Nymph.js provides a full text search engine to provide fast results
+          when searching through millions of entities.
         </p>
       </div>
     </article>
@@ -117,9 +117,9 @@
       <div class="content">
         <h3>Open Source</h3>
         <p>
-          Nymph is licensed under the Apache-2 license. It provides all you need
-          to build a backend for your app and the frontend tools you'll need as
-          well.
+          Nymph.js is licensed under the Apache-2 license. It provides all you
+          need to build the data layer in your app on both the server and the
+          client.
         </p>
       </div>
     </article>
@@ -130,29 +130,28 @@
   <header class="major">
     <h2>Framework Agnostic</h2>
     <p>
-      Nymph is very easy to integrate into React, Svelte, Angular, Vue, and
+      Nymph.js is very easy to integrate into React, Svelte, Angular, Vue, and
       more.
     </p>
   </header>
 
   <p>
-    Nymph's easy querying on the server and client makes it perfect for building
-    complex apps with any frontend framework. Because you don't have to write
-    SQL, almost all of your logic can be on the client side, if you prefer. You
-    can also use backend logic in the client as if it were written on the
-    front-end with automatic asynchronous server calls. You can even use
+    Nymph.js' easy querying on the server and client makes it perfect for
+    building complex apps with any frontend framework. Because you don't have to
+    write SQL, almost all of your logic can be on the client side, if you
+    prefer. You can also use backend logic in the client as if it were written
+    on the frontend with asynchronous server method calls. You can even use
     generator functions for streamed communication on long running tasks.
   </p>
   <p>
     Nymph's REST server package makes it easy to integrate anywhere in your app.
-    It provides an Express middleware that you can place on any arbitrary
+    It provides an Express middleware that you can place on any convenient
     endpoint.
   </p>
   <p>
-    Nymph's PubSub server package makes synchronizing your client with pushed
-    changes from the server super easy. With a reactive framework on the
-    frontend, your UI will update in near real time to changes to any entities
-    that match your subscribed queries.
+    Nymph's PubSub server package makes synchronizing your client with changes
+    on the server super easy. With a reactive framework on the frontend, your UI
+    will update in near real-time to changes to your data.
   </p>
 </section>
 
@@ -182,6 +181,10 @@
   </p>
 </section>
 
+<section class="page-steps">
+  <a href="{base}/user-guide/introduction" class="button">Next: User Guide</a>
+</section>
+
 <script lang="ts">
   import Icon from '$lib/Icon.svelte';
   import {
@@ -192,4 +195,6 @@
     mdiSpeedometer,
     mdiTextSearch
   } from '@mdi/js';
+
+  import { base } from '$app/paths';
 </script>

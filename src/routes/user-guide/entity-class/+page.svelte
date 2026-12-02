@@ -19,8 +19,8 @@
 
   <p>
     In the client, assigning a property internally marks that property as
-    "dirty", and calling <code>$patch</code> will push just the changed
-    properties up to the server, whereas <code>$save</code> would push all properties.
+    "dirty", and calling <code>$patch</code> will send just the changed
+    properties up to the server, whereas <code>$save</code> will send all properties.
   </p>
 
   <p>
@@ -226,25 +226,42 @@ entity.$inArray(arr, true); // false`}
       <code>params</code> - an array of the parameters to pass to the method.
     </li>
     <li>
-      <code>stateless</code> - if set to true, the method won't update the entity
-      with the returned server side representation.
+      <code>options</code> - an object with state transfer options, "pullState" and
+      "pushState".
     </li>
   </ul>
 
   <p>
-    Normally, when you use this method, just before the promise is fulfilled,
-    the entity's data will be replaced with that of the entity on the server
-    side after the method was run. This will cause any awoken entities in the
-    data of your entity to be replaced with sleeping entities, so you will have
-    to run <code>$wakeAll</code> again. If you know that the server side method
-    will not change any of the data on the entity, you can set
-    <code>stateless</code> to true.
+    If you use the <code>pushState</code> option, the state of the entity will be
+    sent to the server, so that the function can operate on the same state the client
+    has.
   </p>
 
   <p>
-    You can also call static methods on the server with <code
+    If you use the <code>pullState</code> option, just before the promise is
+    fulfilled, the entity's data will be replaced with that of the entity on the
+    server side after the method was run. This will cause any awoken entities in
+    the data of your entity to be replaced with sleeping entities, so you will
+    have to run <code>$wakeAll</code>
+    again. If you know that the server side method will not change any of the data
+    on the entity, you don't need
+    <code>pullState</code>.
+  </p>
+
+  <p>
+    Note that both of these options require that a decorator (<code
+      >acceptStateFromClient</code
+    >
+    and <code>sendStateToClient</code>, respectively) is added to the server
+    side method in order to function. Without it, the server will return a
+    <code>403 Forbidden</code> error.
+  </p>
+
+  <p>
+    You can also call server side static methods with <code
       >serverCallStatic</code
-    >.
+    >
+    and static generator methods with <code>serverCallStaticIterator</code>.
   </p>
 
   <p>
@@ -252,15 +269,17 @@ entity.$inArray(arr, true); // false`}
     <code>$clientEnabledMethods</code> or
     <code>clientEnabledStaticMethods</code> property in the Node.js class. This
     guards against a user submitting tailored requests to perform potentially
-    dangerous tasks on the server side. If the method is not listed, the request
-    will fail with a <code>403 Forbidden</code> status.
+    dangerous tasks on the server side. If the method is not listed, the server
+    will return a <code>403 Forbidden</code> error.
   </p>
 
   <Highlight
     language={typescript}
     code={`// You can use $serverCall and serverCallStatic directly.
 try {
-  const success: boolean = await todo.$serverCall('$archive', []);
+  const success: boolean = await todo.$serverCall('$archive', [], {
+    pullState: true,
+  });
   if (!success) {
     alert("Couldn't archive " + todo.name);
   }
@@ -277,7 +296,7 @@ class Todo extends Entity<TodoData> {
   }
 
   async $archive(): Promise<boolean> {
-    return await this.$serverCall('archive', []);
+    return await this.$serverCall('archive', [], { pullState: true });
   }
 }
 

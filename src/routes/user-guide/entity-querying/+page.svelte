@@ -8,7 +8,7 @@
     <h1 style="font-size: 3em;">Entity Querying</h1>
   </header>
 
-  <p>The real power behind Nymph is the entity querying system.</p>
+  <p>The real power of Nymph is the entity querying system.</p>
 
   <header class="major">
     <h2>Factory Method</h2>
