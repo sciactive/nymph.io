@@ -29,12 +29,7 @@
       email service. It also powers
       <a href="https://forge.sciactive.com/sciactive/nephele" target="_blank"
         >Nephele</a
-      >'s deduplication adapter. Nymph was started in 2009 as part of a
-      framework called
-      <a href="https://sourceforge.net/projects/pines/" target="_blank">Pines</a
-      >. In 2012, it was spun off into its own project, and in 2021, it was
-      migrated to Node.js and renamed Nymph.js. As part of Pines, it powered
-      TECHsmart's entire ERP system for over a decade.
+      >'s deduplication adapter.
     </p>
     <ul class="actions">
       <li>
@@ -161,10 +156,10 @@
   </header>
 
   <p>
-    If you want to really dive deep into Nymph, you can also browse the <a
+    If you want to really dive deep into Nymph.js, you can also browse the <a
       href="/api/latest/"
       rel="external">API docs</a
-    >, which covers every part of Nymph's API.
+    >, which covers every part of Nymph.js' API.
   </p>
 </section>
 
@@ -174,10 +169,12 @@
   </header>
 
   <p>
-    In 2021, Nymph was migrated from PHP to Node.js. You can also visit <a
-      href="/legacy/"
-      rel="external">the site for the legacy version</a
-    >.
+    Nymph was started in 2009 as part of a framework called
+    <a href="https://sourceforge.net/projects/pines/" target="_blank">Pines</a>.
+    In 2012, it was spun off into its own project, and in 2021, it was migrated
+    to Node.js and renamed Nymph.js. As part of Pines, it powered TECHsmart's
+    entire ERP system for over a decade. You can also visit
+    <a href="/legacy/" rel="external">the site for the legacy version</a>.
   </p>
 </section>
 

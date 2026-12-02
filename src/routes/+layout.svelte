@@ -2,20 +2,15 @@
 <svelte:head>
   <meta
     name="description"
-    content="Object relational mapper for Node.js and the browser"
+    content="Application Data and Access Framework for Node.js and the browser."
   />
-  <meta property="og:title" content="Nymph" />
+  <meta property="og:title" content="Nymph.js" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="http://nymph.io/" />
-  <meta
-    property="og:image"
-    content="https://forge.sciactive.com/sciactive/nymph/raw/branch/master/assets/nymph-logo-500.png"
-  />
-  <meta property="og:site_name" content="Nymph" />
-  <meta property="fb:admins" content="508999194" />
+  <meta property="og:site_name" content="Nymph.js" />
   <meta
     property="og:description"
-    content="Object relational mapper for Node.js and the browser"
+    content="Application Data and Access Framework for Node.js and the browser."
   />
 
   <link
@@ -158,8 +153,8 @@
         <h2>Get in touch</h2>
       </header>
       <p>
-        Nymph is a product of SciActive Inc. You can contact SciActive by email
-        or post, or follow on Mastodon.
+        Nymph.js is a product of SciActive Inc. You can contact SciActive by
+        email or post, or follow on Mastodon.
       </p>
       <ul class="contact">
         <li class="icon">
