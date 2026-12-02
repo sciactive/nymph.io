@@ -16,7 +16,7 @@
 
   <p>
     For Tilmeld user authentication, be sure to load the <a
-      href="{base}/packages/tilmeld-client">Tilmeld Client</a
+      href={resolve('/packages/tilmeld-client')}>Tilmeld Client</a
     > entities as well.
   </p>
 
@@ -117,5 +117,5 @@ subscription.unsubscribe();`}
   import typescript from 'svelte-highlight/languages/typescript';
   import github from 'svelte-highlight/styles/github';
 
-  import { base } from '$app/paths';
+  import { resolve } from '$app/paths';
 </script>

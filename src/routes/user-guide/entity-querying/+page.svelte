@@ -751,12 +751,12 @@ if (cronUser.guid == null) {
 
 <section class="page-steps">
   <a
-    href="{base}/user-guide/creating-entities"
+    href={resolve('/user-guide/creating-entities')}
     class="button"
     style="margin: .5em;">Previous: Creating Entities</a
   >
   <a
-    href="{base}/user-guide/subscribing-to-queries"
+    href={resolve('/user-guide/subscribing-to-queries')}
     class="button"
     style="margin: .5em;">Next: Subscribing to Queries</a
   >
@@ -767,5 +767,5 @@ if (cronUser.guid == null) {
   import typescript from 'svelte-highlight/languages/typescript';
   import github from 'svelte-highlight/styles/github';
 
-  import { base } from '$app/paths';
+  import { resolve } from '$app/paths';
 </script>

@@ -327,11 +327,11 @@ export class Todo extends Entity<TodoData> {
 </section>
 
 <section class="page-steps">
-  <a href="{base}/user-guide/uids" class="button" style="margin: .5em;"
+  <a href={resolve('/user-guide/uids')} class="button" style="margin: .5em;"
     >Previous: UIDs</a
   >
   <a
-    href="{base}/user-guide/full-text-search"
+    href={resolve('/user-guide/full-text-search')}
     class="button"
     style="margin: .5em;">Next: Full Text Search</a
   >
@@ -342,5 +342,5 @@ export class Todo extends Entity<TodoData> {
   import typescript from 'svelte-highlight/languages/typescript';
   import github from 'svelte-highlight/styles/github';
 
-  import { base } from '$app/paths';
+  import { resolve } from '$app/paths';
 </script>

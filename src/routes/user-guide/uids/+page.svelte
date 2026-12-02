@@ -57,12 +57,14 @@ await entity.$save();`}
 
 <section class="page-steps">
   <a
-    href="{base}/user-guide/defining-entities"
+    href={resolve('/user-guide/defining-entities')}
     class="button"
     style="margin: .5em;">Previous: Defining Entities</a
   >
-  <a href="{base}/user-guide/transactions" class="button" style="margin: .5em;"
-    >Next: Transactions</a
+  <a
+    href={resolve('/user-guide/transactions')}
+    class="button"
+    style="margin: .5em;">Next: Transactions</a
   >
 </section>
 
@@ -71,5 +73,5 @@ await entity.$save();`}
   import typescript from 'svelte-highlight/languages/typescript';
   import github from 'svelte-highlight/styles/github';
 
-  import { base } from '$app/paths';
+  import { resolve } from '$app/paths';
 </script>

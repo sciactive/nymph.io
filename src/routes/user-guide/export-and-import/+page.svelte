@@ -82,7 +82,7 @@ nymph.import(filename);`}
 
 <section class="page-steps">
   <a
-    href="{base}/user-guide/full-text-search"
+    href={resolve('/user-guide/full-text-search')}
     class="button"
     style="margin: .5em;">Previous: Full Text Search</a
   >
@@ -95,5 +95,5 @@ nymph.import(filename);`}
   import plaintext from 'svelte-highlight/languages/plaintext';
   import github from 'svelte-highlight/styles/github';
 
-  import { base } from '$app/paths';
+  import { resolve } from '$app/paths';
 </script>

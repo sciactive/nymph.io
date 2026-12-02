@@ -271,10 +271,12 @@ const Todo = nymph.addEntityClass(TodoClass);`}
 </section>
 
 <section class="page-steps">
-  <a href="{base}/user-guide/entity-class" class="button" style="margin: .5em;"
-    >Previous: Entity Class</a
+  <a
+    href={resolve('/user-guide/entity-class')}
+    class="button"
+    style="margin: .5em;">Previous: Entity Class</a
   >
-  <a href="{base}/user-guide/uids" class="button" style="margin: .5em;"
+  <a href={resolve('/user-guide/uids')} class="button" style="margin: .5em;"
     >Next: UIDs</a
   >
 </section>
@@ -284,5 +286,5 @@ const Todo = nymph.addEntityClass(TodoClass);`}
   import typescript from 'svelte-highlight/languages/typescript';
   import github from 'svelte-highlight/styles/github';
 
-  import { base } from '$app/paths';
+  import { resolve } from '$app/paths';
 </script>

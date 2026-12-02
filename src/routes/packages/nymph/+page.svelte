@@ -25,11 +25,11 @@
 
   <p>
     To use Nymph, you need a database driver. Nymph.js provides a <a
-      href="{base}/packages/driver-mysql">MySQL driver</a
-    >, a <a href="{base}/packages/driver-postgresql">PostgreSQL driver</a>, and
-    a <a href="{base}/packages/driver-sqlite3">SQLite3 driver</a>. They all
-    provide the exact same functionality (with the exception of alphanumerical
-    sort order, which is dependent on database collation).
+      href={resolve('/packages/driver-mysql')}>MySQL driver</a
+    >, a <a href={resolve('/packages/driver-postgresql')}>PostgreSQL driver</a>,
+    and a <a href={resolve('/packages/driver-sqlite3')}>SQLite3 driver</a>. They
+    all provide the exact same functionality (with the exception of
+    alphanumerical sort order, which is dependent on database collation).
   </p>
 
   <header class="major">
@@ -173,5 +173,5 @@ export class Todo extends Entity<TodoData> {
   import typescript from 'svelte-highlight/languages/typescript';
   import github from 'svelte-highlight/styles/github';
 
-  import { base } from '$app/paths';
+  import { resolve } from '$app/paths';
 </script>

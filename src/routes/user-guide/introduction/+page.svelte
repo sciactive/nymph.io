@@ -192,12 +192,12 @@
 <section class="page-steps">
   <span></span>
   <a
-    href="{base}/user-guide/creating-entities"
+    href={resolve('/user-guide/creating-entities')}
     class="button"
     style="margin: .5em;">Next: Creating Entities</a
   >
 </section>
 
 <script lang="ts">
-  import { base } from '$app/paths';
+  import { resolve } from '$app/paths';
 </script>

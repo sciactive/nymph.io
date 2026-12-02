@@ -104,11 +104,13 @@
 </section>
 
 <section class="page-steps">
-  <a href="{base}/user-guide/transactions" class="button" style="margin: .5em;"
-    >Previous: Transactions</a
+  <a
+    href={resolve('/user-guide/transactions')}
+    class="button"
+    style="margin: .5em;">Previous: Transactions</a
   >
   <a
-    href="{base}/user-guide/export-and-import"
+    href={resolve('/user-guide/export-and-import')}
     class="button"
     style="margin: .5em;">Next: Export and Import</a
   >
@@ -119,5 +121,5 @@
   import typescript from 'svelte-highlight/languages/typescript';
   import github from 'svelte-highlight/styles/github';
 
-  import { base } from '$app/paths';
+  import { resolve } from '$app/paths';
 </script>

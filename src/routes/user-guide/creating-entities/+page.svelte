@@ -120,10 +120,10 @@ console.log(entity.foo.bar); // Outputs undefined.`}
 </section>
 
 <section class="page-steps">
-  <a href="{base}/user-guide/introduction" class="button"
+  <a href={resolve('/user-guide/introduction')} class="button"
     >Previous: Introduction</a
   >
-  <a href="{base}/user-guide/entity-querying" class="button"
+  <a href={resolve('/user-guide/entity-querying')} class="button"
     >Next: Entity Querying</a
   >
 </section>
@@ -133,5 +133,5 @@ console.log(entity.foo.bar); // Outputs undefined.`}
   import typescript from 'svelte-highlight/languages/typescript';
   import github from 'svelte-highlight/styles/github';
 
-  import { base } from '$app/paths';
+  import { resolve } from '$app/paths';
 </script>

@@ -179,7 +179,9 @@
 </section>
 
 <section class="page-steps">
-  <a href="{base}/user-guide/introduction" class="button">Next: User Guide</a>
+  <a href={resolve('/user-guide/introduction')} class="button"
+    >Next: User Guide</a
+  >
 </section>
 
 <script lang="ts">
@@ -193,5 +195,5 @@
     mdiTextSearch
   } from '@mdi/js';
 
-  import { base } from '$app/paths';
+  import { resolve } from '$app/paths';
 </script>

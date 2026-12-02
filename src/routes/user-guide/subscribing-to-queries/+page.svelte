@@ -15,8 +15,8 @@
   </p>
 
   <p>
-    Before we get started, you can follow the <a href="{base}/packages/pubsub/"
-      >PubSub Server Package</a
+    Before we get started, you can follow the <a
+      href={resolve('/packages/pubsub/')}>PubSub Server Package</a
     > page to set up a PubSub server.
   </p>
 
@@ -168,12 +168,14 @@ onDestroy(() => {
 
 <section class="page-steps">
   <a
-    href="{base}/user-guide/entity-querying"
+    href={resolve('/user-guide/entity-querying')}
     class="button"
     style="margin: .5em;">Previous: Entity Querying</a
   >
-  <a href="{base}/user-guide/entity-class" class="button" style="margin: .5em;"
-    >Next: Entity Class</a
+  <a
+    href={resolve('/user-guide/entity-class')}
+    class="button"
+    style="margin: .5em;">Next: Entity Class</a
   >
 </section>
 
@@ -182,5 +184,5 @@ onDestroy(() => {
   import typescript from 'svelte-highlight/languages/typescript';
   import github from 'svelte-highlight/styles/github';
 
-  import { base } from '$app/paths';
+  import { resolve } from '$app/paths';
 </script>

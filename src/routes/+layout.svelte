@@ -15,23 +15,23 @@
 
   <link
     rel="icon"
-    href="{assets}/images/cropped-logo-32x32.png"
+    href={asset('/images/cropped-logo-32x32.png')}
     sizes="32x32"
   />
   <link
     rel="icon"
-    href="{assets}/images/cropped-logo-192x192.png"
+    href={asset('/images/cropped-logo-192x192.png')}
     sizes="192x192"
   />
   <link
     rel="apple-touch-icon"
-    href="{assets}/images/cropped-logo-180x180.png"
+    href={asset('/images/cropped-logo-180x180.png')}
   />
   <meta
     name="msapplication-TileImage"
-    content="{assets}/images/cropped-logo-270x270.png"
+    content={asset('/images/cropped-logo-270x270.png')}
   />
-  <link rel="stylesheet" href="{assets}/css/main.css" />
+  <link rel="stylesheet" href={asset('/css/main.css')} />
 </svelte:head>
 
 <!-- Main -->
@@ -70,7 +70,7 @@
     <!-- Logo -->
     <section id="top-panel" class="alt">
       <div class="title">
-        <img class="logo" src="{assets}/images/web-logo.png" alt="SciActive" />
+        <img class="logo" src={asset('/images/web-logo.png')} alt="SciActive" />
         <span class="name">SciActive</span>
       </div>
     </section>
@@ -78,41 +78,50 @@
     <!-- Menu -->
     <nav id="menu">
       <ul>
-        <li><a href="{base}/">Homepage</a></li>
+        <li><a href={resolve('/')}>Homepage</a></li>
         <li>
           <span class="opener static">User Guide</span>
           <ul>
-            <li><a href="{base}/user-guide/introduction">Introduction</a></li>
             <li>
-              <a href="{base}/user-guide/creating-entities">Creating Entities</a
+              <a href={resolve('/user-guide/introduction')}>Introduction</a>
+            </li>
+            <li>
+              <a href={resolve('/user-guide/creating-entities')}
+                >Creating Entities</a
               >
             </li>
             <li>
-              <a href="{base}/user-guide/entity-querying">Entity Querying</a>
+              <a href={resolve('/user-guide/entity-querying')}
+                >Entity Querying</a
+              >
             </li>
             <li>
-              <a href="{base}/user-guide/subscribing-to-queries"
+              <a href={resolve('/user-guide/subscribing-to-queries')}
                 >Subscribing to Queries</a
               >
             </li>
             <li>
-              <a href="{base}/user-guide/entity-class">Entity Class</a>
+              <a href={resolve('/user-guide/entity-class')}>Entity Class</a>
             </li>
             <li>
-              <a href="{base}/user-guide/defining-entities">Defining Entities</a
+              <a href={resolve('/user-guide/defining-entities')}
+                >Defining Entities</a
               >
             </li>
             <li>
-              <a href="{base}/user-guide/uids">UIDs</a>
+              <a href={resolve('/user-guide/uids')}>UIDs</a>
             </li>
             <li>
-              <a href="{base}/user-guide/transactions">Transactions</a>
+              <a href={resolve('/user-guide/transactions')}>Transactions</a>
             </li>
             <li>
-              <a href="{base}/user-guide/full-text-search">Full Text Search</a>
+              <a href={resolve('/user-guide/full-text-search')}
+                >Full Text Search</a
+              >
             </li>
             <li>
-              <a href="{base}/user-guide/export-and-import">Export and Import</a
+              <a href={resolve('/user-guide/export-and-import')}
+                >Export and Import</a
               >
             </li>
           </ul>
@@ -120,27 +129,41 @@
         <li>
           <span class="opener static">Packages</span>
           <ul>
-            <li><a href="{base}/packages/nymph">Nymph</a></li>
-            <li><a href="{base}/packages/driver-mysql">MySQL Driver</a></li>
+            <li><a href={resolve('/packages/nymph')}>Nymph</a></li>
             <li>
-              <a href="{base}/packages/driver-postgresql">PostgreSQL Driver</a>
+              <a href={resolve('/packages/driver-mysql')}>MySQL Driver</a>
             </li>
-            <li><a href="{base}/packages/driver-sqlite3">SQLite3 Driver</a></li>
-            <li><a href="{base}/packages/server">REST Server</a></li>
-            <li><a href="{base}/packages/pubsub">PubSub Server</a></li>
-            <li><a href="{base}/packages/client">Client</a></li>
-            <li><a href="{base}/packages/client-node">Node Client</a></li>
-            <li><a href="{base}/packages/tilmeld">Tilmeld</a></li>
-            <li><a href="{base}/packages/tilmeld-client">Tilmeld Client</a></li>
             <li>
-              <a href="{base}/packages/tilmeld-components">Tilmeld Components</a
+              <a href={resolve('/packages/driver-postgresql')}
+                >PostgreSQL Driver</a
               >
             </li>
-            <li><a href="{base}/packages/tilmeld-setup">Tilmeld Setup</a></li>
-            <li><a href="{base}/packages/sorter">Entity Sorter</a></li>
-            <li><a href="{base}/packages/query-parser">Query Parser</a></li>
             <li>
-              <a href="{base}/packages/guid">GUID / Unique Code Generator</a>
+              <a href={resolve('/packages/driver-sqlite3')}>SQLite3 Driver</a>
+            </li>
+            <li><a href={resolve('/packages/server')}>REST Server</a></li>
+            <li><a href={resolve('/packages/pubsub')}>PubSub Server</a></li>
+            <li><a href={resolve('/packages/client')}>Client</a></li>
+            <li><a href={resolve('/packages/tilmeld')}>Tilmeld</a></li>
+            <li>
+              <a href={resolve('/packages/tilmeld-client')}>Tilmeld Client</a>
+            </li>
+            <li>
+              <a href={resolve('/packages/tilmeld-components')}
+                >Tilmeld Components</a
+              >
+            </li>
+            <li>
+              <a href={resolve('/packages/tilmeld-setup')}>Tilmeld Setup</a>
+            </li>
+            <li><a href={resolve('/packages/sorter')}>Entity Sorter</a></li>
+            <li>
+              <a href={resolve('/packages/query-parser')}>Query Parser</a>
+            </li>
+            <li>
+              <a href={resolve('/packages/guid')}
+                >GUID / Unique Code Generator</a
+              >
             </li>
           </ul>
         </li>
@@ -202,7 +225,7 @@
   import type { Snippet } from 'svelte';
   import { onMount } from 'svelte';
   import { mdiEmail, mdiMapMarker, mdiMenu, mdiMastodon } from '@mdi/js';
-  import { base, assets } from '$app/paths';
+  import { resolve, asset } from '$app/paths';
   import Header from '$lib/Header.svelte';
   import Icon from '$lib/Icon.svelte';
 
