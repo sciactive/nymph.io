@@ -1,5 +1,5 @@
 <svelte:head>
-  <title>Tilmeld Setup - Packages - Nymph.js</title>
+  <title>Tilmeld Setup App - Packages - Nymph.js</title>
   {@html github}
 </svelte:head>
 

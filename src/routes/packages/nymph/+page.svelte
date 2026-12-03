@@ -9,8 +9,34 @@
   </header>
 
   <p>
-    The Nymph core package provides the base level classes and utilities to
-    query the database, save data to it, and define different data types.
+    Nymph.js includes an object relational mapper (Nymph) with nested, atomic
+    transactions, a powerful query language, a user and group manager (Tilmeld)
+    with granular access controls, a REST server, a publish/subscribe server
+    (PubSub) for real time collaboration, and a client for Node.js and the
+    browser. It allows rapid prototyping and production ready speed and
+    features.
+  </p>
+
+  <p>
+    Nymph.js can use SQLite3, MySQL, or PostgreSQL as its database backend. You
+    can use SQLite in development, and MySQL or Postgres in production. You can
+    even use Nymph.js with SQLite in an Electron app.
+  </p>
+
+  <p>
+    Nymph.js is the framework that powers the <a
+      href="https://port87.com"
+      target="_blank">Port87</a
+    >
+    email service. It also powers
+    <a href="https://forge.sciactive.com/sciactive/nephele" target="_blank"
+      >Nephele</a
+    >'s deduplication adapter.
+  </p>
+
+  <p>
+    The Nymph ORM package provides the base level classes and utilities to query
+    the database, save data to it, and define different data types.
   </p>
 
   <header class="major">
