@@ -11,28 +11,24 @@
 
   @include vendor('display', 'flex');
   @include vendor('flex-wrap', 'wrap');
-  margin: 0 0 _size(element-margin) ($gutter * -1);
+  gap: _size(element-margin);
+  margin-bottom: _size(element-margin);
   width: calc(100% + #{$gutter});
 
   article {
-    @include vendor('align-items', 'center');
+    @include vendor('align-items', 'flex-start');
     @include vendor('display', 'flex');
-    margin: 0 0 $gutter $gutter;
+    gap: 1.25rem;
     position: relative;
     width: calc(50% - #{$gutter});
-
-    &:nth-child(2n - 1) {
-      margin-right: ($gutter * 0.5);
-    }
-
-    &:nth-child(2n) {
-      margin-left: ($gutter * 0.5);
-    }
-
-    &:nth-last-child(1),
-    &:nth-last-child(2) {
-      margin-bottom: 0;
-    }
+    background: _palette(bg-alt);
+    border: 1px solid _palette(border);
+    border-left: 4px solid var(--nymph-indigo);
+    border-radius: 10px;
+    padding: 1.1rem 1.25rem;
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: var(--nymph-indigo);
 
     .icon {
       @include vendor('flex-grow', '0');
@@ -40,7 +36,6 @@
       display: block;
       height: 10em;
       line-height: 10em;
-      margin: 0 _size(element-margin) 0 0;
       text-align: center;
       width: 10em;
 
@@ -49,10 +44,10 @@
         transform: scale(2.75);
       }
 
-      &:after {
+      &:before {
         @include vendor('transform', 'rotate(45deg)');
         border-radius: 0.25rem;
-        border: solid 2px _palette(border);
+        background: #fff;
         content: '';
         display: block;
         height: 7em;
@@ -76,29 +71,10 @@
   }
 
   @include breakpoint('<=medium') {
-    margin: 0 0 _size(element-margin) 0;
     width: 100%;
 
     article {
-      margin: 0 0 $gutter 0;
       width: 100%;
-
-      &:nth-child(2n - 1) {
-        margin-right: 0;
-      }
-
-      &:nth-child(2n) {
-        margin-left: 0;
-      }
-
-      &:nth-last-child(1),
-      &:nth-last-child(2) {
-        margin-bottom: $gutter;
-      }
-
-      &:last-child {
-        margin-bottom: 0;
-      }
 
       .icon {
         height: 8em;
@@ -110,10 +86,6 @@
         }
 
         &:before {
-          font-size: 2.25rem;
-        }
-
-        &:after {
           height: 6em;
           margin: -3em 0 0 -3em;
           width: 6em;
@@ -124,13 +96,11 @@
 
   @include breakpoint('<=xsmall') {
     article {
-      @include vendor('flex-direction', 'column');
-      @include vendor('align-items', 'flex-start');
+      gap: 1rem;
 
       .icon {
         height: 6em;
         line-height: 6em;
-        margin: 0 0 (_size(element-margin) * 0.75) 0;
         width: 6em;
 
         svg {
@@ -138,10 +108,6 @@
         }
 
         &:before {
-          font-size: 1.5rem;
-        }
-
-        &:after {
           height: 4em;
           margin: -2em 0 0 -2em;
           width: 4em;
@@ -149,14 +115,75 @@
       }
     }
   }
+}
 
-  @include breakpoint('<=xsmall') {
-    article {
-      .icon {
-        &:before {
-          font-size: 1.25rem;
+.definition-box {
+  padding: 0 1rem;
+  color: _palette(fg);
+  line-height: 1.5;
+
+  & > p {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--nymph-indigo);
+    margin: 0 0 1rem;
+  }
+
+  .cards {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    margin: calc(_size(gutter) / 2) 0;
+    gap: calc(_size(gutter) / 2);
+
+    .card {
+      background: _palette(bg-alt);
+      border: 1px solid _palette(border);
+      border-left: 4px solid var(--nymph-indigo);
+      border-radius: 10px;
+      padding: 1.1rem 1.25rem;
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: var(--nymph-indigo);
+
+      & > ul {
+        list-style: none;
+        padding: 0;
+        margin: 0.75rem 0 0;
+        display: grid;
+        gap: 0.35rem;
+        font-weight: 400;
+        font-size: 0.96rem;
+        color: _palette(fg);
+
+        & > li {
+          position: relative;
+          padding-left: 1.25rem;
+
+          &::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.52em;
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background-color: var(--nymph-teal);
+          }
         }
+      }
+
+      /* Visually separate multiple sub-lists inside the same card */
+      & > ul + ul {
+        margin-top: 0.75rem;
+        padding-top: 0.75rem;
+        border-top: 1px dashed _palette(border);
       }
     }
   }
+}
+
+.name-teal {
+  color: var(--nymph-teal);
 }

@@ -2229,30 +2229,30 @@ button:disabled,
   -webkit-flex-wrap: wrap;
   -ms-flex-wrap: wrap;
   flex-wrap: wrap;
-  margin: 0 0 2em -3em;
+  gap: 2em;
+  margin-bottom: 2em;
   width: calc(100% + 3em);
 }
 .features article {
-  -moz-align-items: center;
-  -webkit-align-items: center;
-  -ms-align-items: center;
-  align-items: center;
+  -moz-align-items: -moz-flex-start;
+  -webkit-align-items: -webkit-flex-start;
+  -ms-align-items: -ms-flex-start;
+  align-items: flex-start;
   display: -moz-flex;
   display: -webkit-flex;
   display: -ms-flex;
   display: flex;
-  margin: 0 0 3em 3em;
+  gap: 1.25rem;
   position: relative;
   width: calc(50% - 3em);
-}
-.features article:nth-child(2n-1) {
-  margin-right: 1.5em;
-}
-.features article:nth-child(2n) {
-  margin-left: 1.5em;
-}
-.features article:nth-last-child(1), .features article:nth-last-child(2) {
-  margin-bottom: 0;
+  background: #f5f6f7;
+  border: 1px solid rgba(127, 136, 143, 0.75);
+  border-left: 4px solid var(--nymph-indigo);
+  border-radius: 10px;
+  padding: 1.1rem 1.25rem;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--nymph-indigo);
 }
 .features article .icon {
   -moz-flex-grow: 0;
@@ -2266,7 +2266,6 @@ button:disabled,
   display: block;
   height: 10em;
   line-height: 10em;
-  margin: 0 2em 0 0;
   text-align: center;
   width: 10em;
 }
@@ -2274,13 +2273,13 @@ button:disabled,
   color: #2b9085;
   transform: scale(2.75);
 }
-.features article .icon:after {
+.features article .icon:before {
   -moz-transform: rotate(45deg);
   -webkit-transform: rotate(45deg);
   -ms-transform: rotate(45deg);
   transform: rotate(45deg);
   border-radius: 0.25rem;
-  border: solid 2px rgba(127, 136, 143, 0.75);
+  background: #fff;
   content: "";
   display: block;
   height: 7em;
@@ -2306,24 +2305,10 @@ button:disabled,
 }
 @media screen and (max-width: 980px) {
   .features {
-    margin: 0 0 2em 0;
     width: 100%;
   }
   .features article {
-    margin: 0 0 3em 0;
     width: 100%;
-  }
-  .features article:nth-child(2n-1) {
-    margin-right: 0;
-  }
-  .features article:nth-child(2n) {
-    margin-left: 0;
-  }
-  .features article:nth-last-child(1), .features article:nth-last-child(2) {
-    margin-bottom: 3em;
-  }
-  .features article:last-child {
-    margin-bottom: 0;
   }
   .features article .icon {
     height: 8em;
@@ -2334,9 +2319,6 @@ button:disabled,
     transform: scale(2);
   }
   .features article .icon:before {
-    font-size: 2.25rem;
-  }
-  .features article .icon:after {
     height: 6em;
     margin: -3em 0 0 -3em;
     width: 6em;
@@ -2344,37 +2326,87 @@ button:disabled,
 }
 @media screen and (max-width: 480px) {
   .features article {
-    -moz-flex-direction: column;
-    -webkit-flex-direction: column;
-    -ms-flex-direction: column;
-    flex-direction: column;
-    -moz-align-items: -moz-flex-start;
-    -webkit-align-items: -webkit-flex-start;
-    -ms-align-items: -ms-flex-start;
-    align-items: flex-start;
+    gap: 1rem;
   }
   .features article .icon {
     height: 6em;
     line-height: 6em;
-    margin: 0 0 1.5em 0;
     width: 6em;
   }
   .features article .icon svg {
     transform: scale(1.5);
   }
   .features article .icon:before {
-    font-size: 1.5rem;
-  }
-  .features article .icon:after {
     height: 4em;
     margin: -2em 0 0 -2em;
     width: 4em;
   }
 }
-@media screen and (max-width: 480px) {
-  .features article .icon:before {
-    font-size: 1.25rem;
-  }
+
+.definition-box {
+  padding: 0 1rem;
+  color: black;
+  line-height: 1.5;
+}
+.definition-box > p {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--nymph-indigo);
+  margin: 0 0 1rem;
+}
+.definition-box .cards {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  margin: 1.5em 0;
+  gap: 1.5em;
+}
+.definition-box .cards .card {
+  background: #f5f6f7;
+  border: 1px solid rgba(127, 136, 143, 0.75);
+  border-left: 4px solid var(--nymph-indigo);
+  border-radius: 10px;
+  padding: 1.1rem 1.25rem;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--nymph-indigo);
+}
+.definition-box .cards .card > ul {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 400;
+  font-size: 0.96rem;
+  color: black;
+}
+.definition-box .cards .card > ul > li {
+  position: relative;
+  padding-left: 1.25rem;
+}
+.definition-box .cards .card > ul > li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.52em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--nymph-teal);
+}
+.definition-box .cards .card {
+  /* Visually separate multiple sub-lists inside the same card */
+}
+.definition-box .cards .card > ul + ul {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed rgba(127, 136, 143, 0.75);
+}
+
+.name-teal {
+  color: var(--nymph-teal);
 }
 
 /* Posts */

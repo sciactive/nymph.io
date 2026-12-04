@@ -16,12 +16,12 @@
         Application Data and Access Framework for Node.js and the browser.
       </p>
     </header>
-    <div class="nymph-features" style="max-width: 800px; margin: 2.5rem auto;">
+    <div class="definition-box" style="max-width: 800px; margin: 2.5rem auto;">
       <p>Nymph<span class="name-teal">.js</span> is</p>
-      <ul>
-        <li>
+      <ul class="cards">
+        <li class="card">
           <span style="display: flex; justify-content: space-between;">
-            <span>An <em>Object Relational Mapper</em></span>
+            <span>An <em>Object Relational</em> Mapper</span>
             <span>Nymph</span>
           </span>
 
@@ -44,32 +44,36 @@
                 >
               </span>
             </li>
-            <li>and a full featured <strong>front end client</strong></li>
+            <li>and a <strong>front end client library</strong></li>
           </ul>
         </li>
-        <li>
+        <li class="card">
           <span style="display: flex; justify-content: space-between;">
-            <span>A <em>User and Group</em> Manager</span>
+            <span>An <em>Identity</em> Management System</span>
             <span>Tilmeld</span>
           </span>
 
           <ul>
             <li>with granular <strong>access controls</strong></li>
+            <li>ability based <strong>permissions</strong></li>
             <li>two factor <strong>authentication</strong></li>
             <li>and <strong>LDAP</strong> integration</li>
           </ul>
         </li>
-        <li>
+        <li class="card">
           <span style="display: flex; justify-content: space-between;">
             <span>A <em>Querying</em> System</span>
             <span>NymphQL</span>
           </span>
 
           <ul>
-            <li>with a powerful <strong>query language</strong></li>
+            <li>
+              with a powerful, programmatic <strong>query language</strong>
+            </li>
             <li>atomic, nested <strong>transactions</strong></li>
-            <li><strong>full text</strong> search</li>
-            <li>a client safe <strong>query parser</strong></li>
+            <li>and <strong>full text</strong> search</li>
+            <li>that can be used <strong>from the browser</strong></li>
+            <li>with a client-safe <strong>query parser</strong></li>
           </ul>
         </li>
       </ul>
@@ -108,9 +112,10 @@
     <article>
       <span class="icon"><Icon path={mdiSpeedometer} /></span>
       <div class="content">
-        <h3>Speedy</h3>
+        <h3>Fast</h3>
         <p>
-          Nymph.js is fast. Not just in processing, but Nymph.js can be used for
+          Nymph<span class="name-teal">.js</span> is blazing fast. Not just in
+          processing, but Nymph<span class="name-teal">.js</span> can be used for
           rapid prototyping.
         </p>
       </div>
@@ -120,8 +125,9 @@
       <div class="content">
         <h3>Secure</h3>
         <p>
-          Nymph.js provides an optional user and group manager called Tilmeld
-          that secures your app based on granular permission controls.
+          Nymph<span class="name-teal">.js</span> provides an optional user and group
+          manager called Tilmeld that secures your app based on granular permission
+          controls.
         </p>
       </div>
     </article>
@@ -130,31 +136,31 @@
       <div class="content">
         <h3>Reactive</h3>
         <p>
-          Nymph.js' publish/subscribe server makes it easy to build <strong
-            >collaborative</strong
-          > apps. Subscribe to queries from the client and be updated when the queries'
-          results have changed.
+          Nymph<span class="name-teal">.js</span>' publish/subscribe server
+          makes it easy to build <strong>collaborative</strong> apps. Subscribe to
+          queries from the client and be updated when the data changes.
         </p>
       </div>
     </article>
     <article>
       <span class="icon"><Icon path={mdiAtom} /></span>
       <div class="content">
-        <h3>Atomic Transactions</h3>
+        <h3>Consistent</h3>
         <p>
-          Nymph.js supports atomic, nested transactions to ensure data
-          integrity. Nothing is actually written to the database until the top
-          level transaction is committed.
+          Nymph<span class="name-teal">.js</span> supports atomic, nested transactions
+          to ensure data integrity. Nothing is actually written to the database until
+          the top level transaction is committed.
         </p>
       </div>
     </article>
     <article>
       <span class="icon"><Icon path={mdiTextSearch} /></span>
       <div class="content">
-        <h3>Full Text Search</h3>
+        <h3>Powerful</h3>
         <p>
-          Nymph.js provides a full text search engine to provide fast results
-          when searching through millions of entities.
+          Nymph<span class="name-teal">.js</span> provides a robust query language
+          with a full text search engine to provide fast results when searching through
+          millions of entities.
         </p>
       </div>
     </article>
@@ -163,9 +169,9 @@
       <div class="content">
         <h3>Open Source</h3>
         <p>
-          Nymph.js is licensed under the Apache-2 license. It provides all you
-          need to build the data layer in your app on both the server and the
-          client.
+          Nymph<span class="name-teal">.js</span> is licensed under the Apache License
+          2.0. It's what you need to build the data layer in your app, and can never
+          be taken away from you.
         </p>
       </div>
     </article>
@@ -175,29 +181,19 @@
 <section>
   <header class="major">
     <h2>Framework Agnostic</h2>
-    <p>
-      Nymph.js is very easy to integrate into React, Svelte, Angular, Vue, and
-      more.
-    </p>
+    <p>Integrate with React, Svelte, Angular, Vue, and more.</p>
   </header>
 
   <p>
-    Nymph.js' easy querying on the server and client makes it perfect for
-    building complex apps with any frontend framework. Because you don't have to
-    write SQL, almost all of your logic can be on the client side, if you
-    prefer. You can also use backend logic in the client as if it were written
-    on the frontend with asynchronous server method calls. You can even use
-    generator functions for streamed communication on long running tasks.
+    Querying on the server <em>and</em> client makes it perfect for building complex
+    apps with any frontend framework. The REST server integrates anywhere in your
+    app, because it's simply an Express middleware.
   </p>
+
   <p>
-    Nymph's REST server package makes it easy to integrate anywhere in your app.
-    It provides an Express middleware that you can place on any convenient
-    endpoint.
-  </p>
-  <p>
-    Nymph's PubSub server package makes synchronizing your client with changes
-    on the server super easy. With a reactive framework on the frontend, your UI
-    will update in near real-time to changes to your data.
+    The PubSub server makes synchronizing your client with changes on the server
+    fast and reliable. With a reactive framework on the frontend, your UI
+    updates immediately.
   </p>
 </section>
 
@@ -216,17 +212,47 @@
 
 <section>
   <header class="major">
-    <h2>Migration</h2>
+    <h2>Made by People</h2>
   </header>
 
   <p>
-    Nymph was started in 2009 as part of a framework called
+    Nymph was <a
+      href="https://github.com/sciactive/pines-components/blob/144ce877e1ec9af7fa34c8eb8b11aeb7ae0efb5e/com_entity/common.php"
+      target="_blank">started in 2009</a
+    >
+    as part of a framework called
     <a href="https://sourceforge.net/projects/pines/" target="_blank">Pines</a>.
     In 2012, it was spun off into its own project, and in 2021, it was migrated
     to Node.js and renamed Nymph.js. As part of Pines, it powered TECHsmart's
-    entire ERP system for over a decade. You can also visit
-    <a href="/legacy/" rel="external">the site for the legacy version</a>.
+    entire ERP system for over a decade.
   </p>
+
+  <p>
+    Nymph.js now powers the <a href="https://port87.com" target="_blank"
+      >Port87</a
+    >
+    email service, and is maintained by SciActive Inc.
+  </p>
+
+  <p>
+    Nymph.js adheres to the <a
+      href="https://sciactive.com/human-contribution-policy/version-2-ne/"
+      target="_blank">SciActive Human Contribution Policy</a
+    >.
+  </p>
+
+  <div style="display: flex; justify-content: center; align-items: center;">
+    <a
+      href="https://sciactive.com/human-contribution-policy/version-2-ne/"
+      target="_blank"
+      style="text-decoration: none; border-bottom: 0;"
+    >
+      <img
+        src="https://sciactive.com/wp-content/uploads/2026/03/Seal-of-Human-Authorship-300.png"
+        alt="Seal of Human Authorship"
+      />
+    </a>
+  </div>
 </section>
 
 <section class="page-steps">
@@ -250,78 +276,6 @@
 </script>
 
 <style>
-  .nymph-features {
-    padding: 0 1rem;
-    color: var(--nymph-text);
-    line-height: 1.5;
-  }
-
-  .nymph-features > p {
-    font-size: 1.15rem;
-    font-weight: 600;
-    color: var(--nymph-indigo);
-    margin: 0 0 1rem;
-  }
-
-  .nymph-features > p .name-teal {
-    color: var(--nymph-teal);
-  }
-
-  /* Top-level feature cards */
-  .nymph-features > ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: grid;
-    gap: 1.25rem;
-  }
-
-  .nymph-features > ul > li {
-    background: var(--nymph-surface);
-    border: 1px solid var(--nymph-border);
-    border-left: 4px solid var(--nymph-indigo);
-    border-radius: 10px;
-    padding: 1.1rem 1.25rem;
-    font-weight: 600;
-    font-size: 1.05rem;
-    color: var(--nymph-indigo);
-  }
-
-  /* Nested sub-lists */
-  .nymph-features > ul > li > ul {
-    list-style: none;
-    padding: 0;
-    margin: 0.75rem 0 0;
-    display: grid;
-    gap: 0.35rem;
-    font-weight: 400;
-    font-size: 0.96rem;
-    color: var(--nymph-text);
-  }
-
-  /* Visually separate multiple sub-lists inside the same card */
-  .nymph-features > ul > li > ul + ul {
-    margin-top: 0.75rem;
-    padding-top: 0.75rem;
-    border-top: 1px dashed var(--nymph-border);
-  }
-
-  .nymph-features > ul > li > ul > li {
-    position: relative;
-    padding-left: 1.25rem;
-  }
-
-  .nymph-features > ul > li > ul > li::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 0.52em;
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background-color: var(--nymph-teal);
-  }
-
   .pubsub-animation {
     display: inline-flex;
     align-items: center;
