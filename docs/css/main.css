@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Open+Sans:ital,wght@0,400;0,600;1,400;1,600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap");
 /*
 	Editorial by HTML5 UP
 	html5up.net | @ajlkn
@@ -202,8 +202,8 @@ body,
 input,
 select,
 textarea {
-  color: #3d4449;
-  font-family: "Open Sans", sans-serif;
+  color: black;
+  font-family: "Plus Jakarta Sans", sans-serif;
   font-size: 13pt;
   font-weight: 400;
   line-height: 1.65;
@@ -239,12 +239,12 @@ a {
   -ms-transition: color 0.2s ease-in-out, border-bottom-color 0.2s ease-in-out;
   transition: color 0.2s ease-in-out, border-bottom-color 0.2s ease-in-out;
   border-bottom: dotted 1px;
-  color: #4260a6;
+  color: #2b9085;
   text-decoration: none;
 }
 a:hover {
-  border-bottom-color: #4260a6;
-  color: #4260a6 !important;
+  border-bottom-color: #2b9085;
+  color: #2b9085 !important;
 }
 a:hover strong {
   color: inherit;
@@ -272,7 +272,7 @@ h4,
 h5,
 h6 {
   color: #171718;
-  font-family: "Libre Baskerville", serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   font-weight: 700;
   line-height: 1.5;
   margin: 0 0 1em 0;
@@ -356,7 +356,7 @@ code {
   background: rgba(230, 235, 237, 0.25);
   border-radius: 0.375em;
   border: solid 1px rgba(127, 136, 143, 0.75);
-  font-family: "Courier New", monospace;
+  font-family: "Ubuntu Mono", monospace;
   font-size: 0.9em;
   margin: 0 0.25em;
   padding: 0.25em 0.65em;
@@ -364,7 +364,7 @@ code {
 
 pre {
   -webkit-overflow-scrolling: touch;
-  font-family: "Courier New", monospace;
+  font-family: "Ubuntu Mono", monospace;
   font-size: 0.9em;
   margin: 0 0 2em 0;
 }
@@ -1513,7 +1513,7 @@ article.special {
 }
 
 header p {
-  font-family: "Libre Baskerville", serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   font-size: 1em;
   font-weight: 400;
   letter-spacing: 0.075em;
@@ -1521,7 +1521,7 @@ header p {
   text-transform: uppercase;
 }
 header.major > :last-child {
-  border-bottom: solid 3px #4260a6;
+  border-bottom: solid 3px #2b9085;
   display: inline-block;
   margin: 0 0 2em 0;
   padding: 0 0.75em 0.5em 0;
@@ -1584,8 +1584,8 @@ input[type=search]:focus,
 input[type=url]:focus,
 select:focus,
 textarea:focus {
-  border-color: #4260a6;
-  box-shadow: 0 0 0 1px #4260a6;
+  border-color: #2b9085;
+  box-shadow: 0 0 0 1px #2b9085;
 }
 
 select {
@@ -1637,7 +1637,7 @@ input[type=radio] {
 }
 input[type=checkbox] + label,
 input[type=radio] + label {
-  color: #3d4449;
+  color: black;
   cursor: pointer;
   display: inline-block;
   font-size: 1em;
@@ -1687,8 +1687,8 @@ input[type=radio]:checked + label:after {
 }
 input[type=checkbox]:focus + label:before,
 input[type=radio]:focus + label:before {
-  border-color: #4260a6;
-  box-shadow: 0 0 0 1px #4260a6;
+  border-color: #2b9085;
+  box-shadow: 0 0 0 1px #2b9085;
 }
 
 input[type=checkbox] + label:before {
@@ -1958,7 +1958,7 @@ ul.contact li {
   position: relative;
 }
 ul.contact li svg {
-  color: #4260a6;
+  color: #2b9085;
   left: 0.5em;
   position: absolute;
   transform: scale(1.4);
@@ -2004,14 +2004,14 @@ ul.pagination li > .page {
   text-align: center;
 }
 ul.pagination li > .page.active {
-  background-color: #4260a6;
+  background-color: #2b9085;
   color: #ffffff !important;
 }
 ul.pagination li > .page.active:hover {
-  background-color: rgb(27.5892494929%, 40.1298174442%, 69.391142664%);
+  background-color: rgb(18.2424242424%, 61.0909090909%, 56.4242424242%);
 }
 ul.pagination li > .page.active:active {
-  background-color: rgb(24.1754563895%, 35.1643002028%, 60.8049357674%);
+  background-color: rgb(15.4830659537%, 51.8502673797%, 47.889483066%);
 }
 ul.pagination li:first-child {
   padding-right: 0.75em;
@@ -2100,11 +2100,11 @@ button,
   background-color: transparent;
   border-radius: 0.375em;
   border: 0;
-  box-shadow: inset 0 0 0 2px #4260a6;
-  color: #4260a6 !important;
+  box-shadow: inset 0 0 0 2px #2b9085;
+  color: #2b9085 !important;
   cursor: pointer;
   display: inline-block;
-  font-family: "Libre Baskerville", serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   font-size: 0.8em;
   font-weight: 700;
   height: 3.5em;
@@ -2121,14 +2121,14 @@ input[type=reset]:hover,
 input[type=button]:hover,
 button:hover,
 .button:hover {
-  background-color: rgba(66, 96, 166, 0.05);
+  background-color: rgba(43, 144, 133, 0.05);
 }
 input[type=submit]:active,
 input[type=reset]:active,
 input[type=button]:active,
 button:active,
 .button:active {
-  background-color: rgba(66, 96, 166, 0.15);
+  background-color: rgba(43, 144, 133, 0.15);
 }
 input[type=submit].icon svg,
 input[type=reset].icon svg,
@@ -2168,7 +2168,7 @@ input[type=reset].primary,
 input[type=button].primary,
 button.primary,
 .button.primary {
-  background-color: #4260a6;
+  background-color: #2b9085;
   box-shadow: none;
   color: #ffffff !important;
 }
@@ -2177,14 +2177,14 @@ input[type=reset].primary:hover,
 input[type=button].primary:hover,
 button.primary:hover,
 .button.primary:hover {
-  background-color: rgb(27.5892494929%, 40.1298174442%, 69.391142664%);
+  background-color: rgb(18.2424242424%, 61.0909090909%, 56.4242424242%);
 }
 input[type=submit].primary:active,
 input[type=reset].primary:active,
 input[type=button].primary:active,
 button.primary:active,
 .button.primary:active {
-  background-color: rgb(24.1754563895%, 35.1643002028%, 60.8049357674%);
+  background-color: rgb(15.4830659537%, 51.8502673797%, 47.889483066%);
 }
 input[type=submit].disabled, input[type=submit]:disabled,
 input[type=reset].disabled,
@@ -2271,7 +2271,7 @@ button:disabled,
   width: 10em;
 }
 .features article .icon svg {
-  color: #4260a6;
+  color: #2b9085;
   transform: scale(2.75);
 }
 .features article .icon:after {
@@ -2546,6 +2546,11 @@ body {
   -ms-flex-direction: row-reverse;
   flex-direction: row-reverse;
   min-height: 100vh;
+  --nymph-indigo: #332954;
+  --nymph-teal: #2b9085;
+  --nymph-surface: #f5f6f7;
+  --nymph-border: rgba(127, 136, 143, 0.75);
+  --nymph-text: black;
 }
 
 /* Main */
@@ -2746,7 +2751,7 @@ body {
   display: -webkit-flex;
   display: -ms-flex;
   display: flex;
-  border-bottom: solid 5px #4260a6;
+  border-bottom: solid 5px #2b9085;
   padding: 6em 0 1em 0;
   position: relative;
 }
@@ -2760,7 +2765,7 @@ body {
 #header .logo {
   border-bottom: 0;
   color: inherit;
-  font-family: "Libre Baskerville", serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   font-size: 1.125em;
 }
 #header .icons {
@@ -2895,7 +2900,7 @@ body {
   -ms-user-select: none;
   user-select: none;
   color: #171718;
-  font-family: "Libre Baskerville", serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   font-weight: 400;
   letter-spacing: 0.075em;
   list-style: none;
@@ -2917,7 +2922,7 @@ body {
 }
 #menu ul a:not(.static):hover,
 #menu ul span:not(.static):hover {
-  color: #4260a6;
+  color: #2b9085;
 }
 #menu ul a.opener,
 #menu ul span.opener {
@@ -2952,7 +2957,7 @@ body {
 }
 #menu ul a.opener:not(.static):hover:before,
 #menu ul span.opener:not(.static):hover:before {
-  color: #4260a6;
+  color: #2b9085;
 }
 #menu ul a.opener.active + ul, #menu ul a.opener.static + ul,
 #menu ul span.opener.active + ul,

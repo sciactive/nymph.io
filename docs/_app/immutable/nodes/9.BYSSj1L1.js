@@ -1,5 +1,12 @@
-import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,l as u,m as d,nt as f,ot as p,tt as m,w as h,x as g}from"../chunks/H09IMVH7.js";import{o as _}from"../chunks/Bc5cpown.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as v}from"../chunks/D_gJAAal.js";import{t as y}from"../chunks/BF3MJUBc.js";import{t as b}from"../chunks/DDTgMnDM.js";import{t as x}from"../chunks/Ciszbs-_.js";var S=t(`<section><header class="major"><h1 style="font-size: 3em;">Nymph</h1></header> <p>The Nymph core package provides the base level classes and utilities to
-    query the database, save data to it, and define different data types.</p> <header class="major"><h2>Installation</h2></header> <!> <header class="major"><h2>Drivers</h2></header> <p>To use Nymph, you need a database driver. Nymph.js provides a <a>MySQL driver</a>, a <a>PostgreSQL driver</a>,
+import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,l as u,m as d,nt as f,ot as p,tt as m,w as h,x as g}from"../chunks/H09IMVH7.js";import{o as _}from"../chunks/BUzysAx_.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as v}from"../chunks/D_gJAAal.js";import{t as y}from"../chunks/BF3MJUBc.js";import{t as b}from"../chunks/DDTgMnDM.js";import{t as x}from"../chunks/Ciszbs-_.js";var S=t(`<section><header class="major"><h1 style="font-size: 3em;">Nymph</h1></header> <p>Nymph.js includes an object relational mapper (Nymph) with nested, atomic
+    transactions, a powerful query language, a user and group manager (Tilmeld)
+    with granular access controls, a REST server, a publish/subscribe server
+    (PubSub) for real time collaboration, and a client for Node.js and the
+    browser. It allows rapid prototyping and production ready speed and
+    features.</p> <p>Nymph.js can use SQLite3, MySQL, or PostgreSQL as its database backend. You
+    can use SQLite in development, and MySQL or Postgres in production. You can
+    even use Nymph.js with SQLite in an Electron app.</p> <p>Nymph.js is the framework that powers the <a href="https://port87.com" target="_blank">Port87</a> email service. It also powers <a href="https://forge.sciactive.com/sciactive/nephele" target="_blank">Nephele</a>'s deduplication adapter.</p> <p>The Nymph ORM package provides the base level classes and utilities to query
+    the database, save data to it, and define different data types.</p> <header class="major"><h2>Installation</h2></header> <!> <header class="major"><h2>Drivers</h2></header> <p>To use Nymph, you need a database driver. Nymph.js provides a <a>MySQL driver</a>, a <a>PostgreSQL driver</a>,
     and a <a>SQLite3 driver</a>. They
     all provide the exact same functionality (with the exception of
     alphanumerical sort order, which is dependent on database collation).</p> <header class="major"><h2>Usage</h2></header> <p>Here's an overview:</p> <!> <!> <header class="major"><h2>Options</h2></header> <p>See the <a href="https://forge.sciactive.com/sciactive/nymphjs/src/branch/master/packages/nymph/src/conf/index.ts" target="_blank" rel="external noreferrer">config declaration file</a>.</p> <header class="major"><h2>Live Migrations</h2></header> <p>Sometimes database changes can be live migrated. In these cases, running <code>needsMigration()</code> will tell you about them, and the docblock for that method will give you more
@@ -11,7 +18,7 @@ import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,l 
     might not be able to use new features or upgrade further without performing
     this step.</p> <p>Note that you can always export the DB in the version you were previously
     using, completely clear the DB (drop all of the tables), then import the DB
-    in the new version.</p></section>`);function C(t,C){f(C,!1),u();var w=S();c(`1p50s03`,e=>{var t=o(),n=i(t);g(n,()=>x),a(()=>{s.title=`Nymph - Packages - Nymph.js`}),h(e,t)});var T=r(n(w),6);v(T,{get language(){return b},code:`npm install --save @nymphjs/nymph`});var E=r(T,4),D=r(n(E)),O=r(D,2),k=r(O,2);l(),p(E);var A=r(E,6);v(A,{get language(){return y},code:`// main.ts
+    in the new version.</p></section>`);function C(t,C){f(C,!1),u();var w=S();c(`1p50s03`,e=>{var t=o(),n=i(t);g(n,()=>x),a(()=>{s.title=`Nymph - Packages - Nymph.js`}),h(e,t)});var T=r(n(w),12);v(T,{get language(){return b},code:`npm install --save @nymphjs/nymph`});var E=r(T,4),D=r(n(E)),O=r(D,2),k=r(O,2);l(),p(E);var A=r(E,6);v(A,{get language(){return y},code:`// main.ts
 import { Nymph } from '@nymphjs/nymph';
 import MySQLDriver from '@nymphjs/driver-mysql';
 import TodoClass from './Todo';

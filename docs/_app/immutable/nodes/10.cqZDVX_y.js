@@ -9,6 +9,7 @@ import { Nymph } from '@nymphjs/nymph';
 import { PubSub } from '@nymphjs/pubsub';
 
 const pubSubConfig = {
+  publishKey: 'shhhhh',
   entries: ['ws://yourpubsubserver.tld:8080/'], // This should be set to your PubSub server URL(s).
 };
 
@@ -23,6 +24,7 @@ import { Nymph } from '@nymphjs/nymph';
 import createServer, { PubSub } from '@nymphjs/pubsub';
 
 const pubSubConfig = {
+  publishKey: 'shhhhh',
   originIsAllowed: (origin) => {
     // Your logic to determine allowed origins goes here.
     return true;
@@ -40,12 +42,13 @@ const nymph = new Nymph(
 PubSub.initPublisher(pubSubConfig, nymph);
 
 const pubsub = createServer(8080, pubSubConfig, nymph);`});var x=n(b,4);f(x,{get language(){return p},code:`import http from 'node:http';
-import ws from 'websocket';
+import { WebSocketServer } from 'ws';
 import SQLite3Driver from '@nymphjs/driver-sqlite3';
 import { Nymph } from '@nymphjs/nymph';
 import { PubSub } from '@nymphjs/pubsub';
 
 const pubSubConfig = {
+  publishKey: 'shhhhh',
   originIsAllowed: (origin) => {
     // Your logic to determine allowed origins goes here.
     return true;
@@ -75,14 +78,6 @@ const listener = server.listen(port, () => {
     \`Nymph-PubSub server started listening on port \${port}.\`,
   );
 });
-const wsServer = new ws.server({
-  httpServer: listener,
-  // You should not use autoAcceptConnections for production
-  // applications, as it defeats all standard cross-origin protection
-  // facilities built into the protocol and the browser.  You should
-  // *always* verify the connection's origin and decide whether or not
-  // to accept it.
-  autoAcceptConnections: false,
-});
+const wsServer = new WebSocketServer({ server: listener });
 
 const pubsub = new PubSub(pubSubConfig, nymph, wsServer);`}),c(4),l(_),u(e,_)}export{_ as component};

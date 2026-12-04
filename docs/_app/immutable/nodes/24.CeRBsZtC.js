@@ -1,4 +1,4 @@
-import{B as e,E as t,G as n,J as r,K as i,L as a,U as o,_ as s,l as c,m as l,nt as u,ot as d,tt as f,w as p}from"../chunks/H09IMVH7.js";import{o as m}from"../chunks/Bc5cpown.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";var h=t(`<section><header class="major"><h1 style="font-size: 3em;">Introduction</h1></header> <p>Nymph.js is an application data framework for Node.js and the browser,
+import{B as e,E as t,G as n,J as r,K as i,L as a,U as o,_ as s,l as c,m as l,nt as u,ot as d,tt as f,w as p}from"../chunks/H09IMVH7.js";import{o as m}from"../chunks/BUzysAx_.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";var h=t(`<section><header class="major"><h1 style="font-size: 3em;">Introduction</h1></header> <p>Nymph.js is an application data framework for Node.js and the browser,
     written in TypeScript. Nymph data objects, called entities, are accessed
     just like plain objects. Nymph.js includes an ORM, a REST server, a
     Publish/Subscribe server, and a user/group manager with authentication and
