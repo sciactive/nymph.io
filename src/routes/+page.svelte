@@ -21,12 +21,12 @@
       <ul class="cards">
         <li class="card">
           <span style="display: flex; justify-content: space-between;">
-            <span>An <em>Object Relational</em> Mapper</span>
+            <span>An <em>Object Graph</em> Persistence Layer</span>
             <span>Nymph</span>
           </span>
 
           <ul>
-            <li>for <strong>MySQL</strong></li>
+            <li>on <strong>MySQL</strong></li>
             <li><strong>PostgreSQL</strong></li>
             <li>or <strong>SQLite3</strong></li>
           </ul>

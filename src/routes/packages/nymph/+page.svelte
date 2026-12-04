@@ -9,18 +9,19 @@
   </header>
 
   <p>
-    Nymph.js includes an object relational mapper (Nymph) with nested, atomic
-    transactions, a powerful query language, a user and group manager (Tilmeld)
-    with granular access controls, a REST server, a publish/subscribe server
-    (PubSub) for real time collaboration, and a client for Node.js and the
-    browser. It allows rapid prototyping and production ready speed and
-    features.
+    Nymph.js includes a relational Object Graph Persistence Layer (Nymph) with
+    nested, atomic transactions, a powerful query language, a user and group
+    manager (Tilmeld) with granular access controls, a REST server, a
+    publish/subscribe server (PubSub) for real time collaboration, and a client
+    for Node.js and the browser. It allows rapid prototyping and production
+    ready speed and features.
   </p>
 
   <p>
-    Nymph.js can use SQLite3, MySQL, or PostgreSQL as its database backend. You
-    can use SQLite in development, and MySQL or Postgres in production. You can
-    even use Nymph.js with SQLite in an Electron app.
+    Nymph uses the entity–attribute–value model and can use SQLite3, MySQL, or
+    PostgreSQL as its database backend. You can use SQLite in development, and
+    MySQL or Postgres in production. You can even use Nymph.js with SQLite in an
+    Electron app.
   </p>
 
   <p>
@@ -35,8 +36,8 @@
   </p>
 
   <p>
-    The Nymph ORM package provides the base level classes and utilities to query
-    the database, save data to it, and define different data types.
+    The Nymph package provides the base level classes and utilities to query the
+    database, save data to it, and define different data types.
   </p>
 
   <header class="major">
