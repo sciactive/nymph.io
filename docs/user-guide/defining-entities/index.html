@@ -30,15 +30,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-    <link href="../../_app/immutable/entry/start.B-WHF0Sp.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/BUzysAx_.js" rel="modulepreload">
+    <link href="../../_app/immutable/entry/start.BebjBp5T.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/C2Ga8Rbe.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/H09IMVH7.js" rel="modulepreload">
-		<link href="../../_app/immutable/entry/app.Ojkoet0Z.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.DcO7UGDA.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/xihTtKlq.js" rel="modulepreload">
-		<link href="../../_app/immutable/nodes/0.C6a1pK-M.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/0.nqA8z9Jh.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/CjttxovM.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/D8EN8fFf.js" rel="modulepreload">
-		<link href="../../_app/immutable/nodes/19._Ch9Lsf7.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/19.C-q9TjEL.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/D_gJAAal.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/BF3MJUBc.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/Ciszbs-_.js" rel="modulepreload">
@@ -93,29 +93,23 @@
   sendStateToClient,
   <span class="hljs-keyword">type</span> <span class="hljs-title class_">EntityConstructor</span>,
 } <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;@nymphjs/nymph&#x27;</span>;
-<span class="hljs-keyword">import</span> { tilmeldValibotProps } <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;@nymphjs/tilmeld&#x27;</span>;
+<span class="hljs-keyword">import</span> { enforceTilmeld, tilmeldValibotProps } <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;@nymphjs/tilmeld&#x27;</span>;
 <span class="hljs-keyword">import</span> * <span class="hljs-keyword">as</span> v <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;valibot&#x27;</span>;
 
+<span class="hljs-comment">// Let&#x27;s define a schema for our entity data.</span>
 <span class="hljs-keyword">const</span> <span class="hljs-title class_">TodoSchema</span> = v.<span class="hljs-title function_">strictObject</span>({
+  <span class="hljs-comment">// This adds the guid, dates, and tags.</span>
   ...nymphValibotProps,
+  <span class="hljs-comment">// This adds the user, group, access levels, and access control lists.</span>
   ...tilmeldValibotProps,
 
-  <span class="hljs-attr">name</span>: v.<span class="hljs-title function_">pipe</span>(
-    v.<span class="hljs-title function_">string</span>(),
-    v.<span class="hljs-title function_">nonEmpty</span>(),
-    v.<span class="hljs-title function_">regex</span>(
-      <span class="hljs-regexp">/^(?!.*[\x00-\x1F\x7F]).*$/</span>,
-      <span class="hljs-string">&#x27;String must not contain control characters.&#x27;</span>,
-    ),
-    v.<span class="hljs-title function_">check</span>(
-      <span class="hljs-function">(<span class="hljs-params">input</span>) =&gt;</span> input === input.<span class="hljs-title function_">trim</span>(),
-      <span class="hljs-string">&#x27;String must not contain leading or trailing whitespace.&#x27;</span>,
-    ),
-  ),
-
+  <span class="hljs-comment">// Then we define our own data schema.</span>
+  <span class="hljs-attr">name</span>: v.<span class="hljs-title function_">pipe</span>(v.<span class="hljs-title function_">string</span>(), v.<span class="hljs-title function_">nonEmpty</span>()),
   <span class="hljs-attr">done</span>: v.<span class="hljs-title function_">boolean</span>(),
 });
 
+<span class="hljs-comment">// Infer the type, leaving out the guid, dates, and tags, which are already</span>
+<span class="hljs-comment">// defined on the Entity class.</span>
 <span class="hljs-keyword">type</span> <span class="hljs-title class_">TodoData</span> = <span class="hljs-title class_">Omit</span>&lt;
   v.<span class="hljs-property">InferInput</span>&lt;<span class="hljs-keyword">typeof</span> <span class="hljs-title class_">TodoSchema</span>&gt;,
   <span class="hljs-keyword">keyof</span> <span class="hljs-keyword">typeof</span> nymphValibotProps
@@ -124,17 +118,22 @@
 <span class="hljs-keyword">export</span> <span class="hljs-keyword">interface</span> <span class="hljs-title class_">Todo</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_">TodoData</span> {}
 
 <span class="hljs-keyword">export</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">Todo</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_ inherited__">Entity</span>&lt;<span class="hljs-title class_">TodoData</span>&gt; {
+  <span class="hljs-comment">// The ETYPE determines which table(s) the data is stored in.</span>
   <span class="hljs-keyword">static</span> <span class="hljs-variable constant_">ETYPE</span> = <span class="hljs-string">&#x27;todo&#x27;</span>;
+  <span class="hljs-comment">// The class lets Nymph map entities in the DB and client to their classes.</span>
   <span class="hljs-keyword">static</span> <span class="hljs-keyword">class</span> = <span class="hljs-string">&#x27;Todo&#x27;</span>;
 
+  <span class="hljs-comment">// Let the client use the $archive method.</span>
   <span class="hljs-keyword">protected</span> $clientEnabledMethods = [<span class="hljs-string">&#x27;$archive&#x27;</span>];
+  <span class="hljs-comment">// And let the client update the proper data.</span>
   <span class="hljs-keyword">protected</span> $allowlistData? = [<span class="hljs-string">&#x27;name&#x27;</span>, <span class="hljs-string">&#x27;done&#x27;</span>];
-  <span class="hljs-keyword">protected</span> $protectedTags = [<span class="hljs-string">&#x27;archived&#x27;</span>];
+  <span class="hljs-comment">// Don&#x27;t let the client modify any tags.</span>
   <span class="hljs-keyword">protected</span> $allowlistTags? = [];
 
   <span class="hljs-title function_">constructor</span>(<span class="hljs-params"></span>) {
     <span class="hljs-variable language_">super</span>();
 
+    <span class="hljs-comment">// Data defaults.</span>
     <span class="hljs-variable language_">this</span>.<span class="hljs-property">name</span> = <span class="hljs-string">&#x27;&#x27;</span>;
     <span class="hljs-variable language_">this</span>.<span class="hljs-property">done</span> = <span class="hljs-literal">false</span>;
   }
@@ -144,6 +143,8 @@
     <span class="hljs-keyword">return</span> [<span class="hljs-string">`<span class="hljs-subst">${<span class="hljs-variable language_">this</span>.user?.guid}</span>:<span class="hljs-subst">${<span class="hljs-variable language_">this</span>.name}</span>`</span>];
   }
 
+  <span class="hljs-comment">// Since this method modifies the entity&#x27;s data, send the state to the client</span>
+  <span class="hljs-comment">// after the method runs.</span>
   <span class="hljs-meta">@sendStateToClient</span>
   <span class="hljs-keyword">async</span> $archive() {
     <span class="hljs-keyword">if</span> (<span class="hljs-variable language_">this</span>.$hasTag(<span class="hljs-string">&#x27;archived&#x27;</span>)) {
@@ -154,6 +155,8 @@
   }
 
   <span class="hljs-keyword">public</span> <span class="hljs-keyword">async</span> $validate() {
+    <span class="hljs-comment">// This returns a plain object, which can be used to validate the entity&#x27;s</span>
+    <span class="hljs-comment">// complete data, including guid, dates, and tags.</span>
     <span class="hljs-keyword">const</span> obj = <span class="hljs-variable language_">this</span>.$getValidatable();
     <span class="hljs-keyword">try</span> {
       v.<span class="hljs-title function_">parse</span>(<span class="hljs-title class_">TodoSchema</span>, obj);
@@ -171,7 +174,8 @@
   }
 
   <span class="hljs-keyword">async</span> $save() {
-    <span class="hljs-keyword">if</span> (!<span class="hljs-variable language_">this</span>.<span class="hljs-property">$nymph</span>.<span class="hljs-property">tilmeld</span>?.<span class="hljs-title function_">gatekeeper</span>()) {
+    <span class="hljs-keyword">const</span> tilmeld = <span class="hljs-title function_">enforceTilmeld</span>(<span class="hljs-variable language_">this</span>);
+    <span class="hljs-keyword">if</span> (!tilmeld.<span class="hljs-title function_">gatekeeper</span>()) {
       <span class="hljs-comment">// Only allow logged in users to save.</span>
       <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Error</span>(<span class="hljs-string">&#x27;You are not logged in.&#x27;</span>);
     }
@@ -204,18 +208,23 @@
 <span class="hljs-keyword">export</span> <span class="hljs-keyword">interface</span> <span class="hljs-title class_">Todo</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_">TodoData</span> {}
 
 <span class="hljs-keyword">export</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">Todo</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_ inherited__">Entity</span>&lt;<span class="hljs-title class_">TodoData</span>&gt; {
-  <span class="hljs-comment">// The name of the server class</span>
-  <span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">class</span> = <span class="hljs-string">&#x27;Todo&#x27;</span>;
+  <span class="hljs-comment">// The name of the server class. It must match.</span>
+  <span class="hljs-keyword">static</span> <span class="hljs-keyword">class</span> = <span class="hljs-string">&#x27;Todo&#x27;</span>;
 
   <span class="hljs-title function_">constructor</span>(<span class="hljs-params"></span>) {
     <span class="hljs-variable language_">super</span>();
 
+    <span class="hljs-comment">// Data defaults.</span>
     <span class="hljs-variable language_">this</span>.<span class="hljs-property">name</span> = <span class="hljs-string">&#x27;&#x27;</span>;
     <span class="hljs-variable language_">this</span>.<span class="hljs-property">done</span> = <span class="hljs-literal">false</span>;
+    <span class="hljs-comment">// Defining the defaults causes them to be marked dirty. Since they&#x27;re not,</span>
+    <span class="hljs-comment">// we can mark the whole entity as clean.</span>
     <span class="hljs-variable language_">this</span>.$markClean();
   }
 
   <span class="hljs-keyword">async</span> $archive(): <span class="hljs-title class_">Promise</span>&lt;<span class="hljs-built_in">void</span>&gt; {
+    <span class="hljs-comment">// Since this method modifies the entity&#x27;s data, pull the state from the</span>
+    <span class="hljs-comment">// server after the method runs.</span>
     <span class="hljs-keyword">return</span> <span class="hljs-keyword">await</span> <span class="hljs-variable language_">this</span>.$serverCall(<span class="hljs-string">&#x27;$archive&#x27;</span>, [], { <span class="hljs-attr">pullState</span>: <span class="hljs-literal">true</span> });
   }
 }
@@ -227,8 +236,8 @@
 <span class="hljs-keyword">const</span> <span class="hljs-title class_">Todo</span> = nymph.<span class="hljs-title function_">addEntityClass</span>(<span class="hljs-title class_">TodoClass</span>);<!----><!--]--></code></pre><!--]--><!----></div> <p>In both cases, defaults are set in the constructor (the <code>done</code> property is set to false and the <code>name</code> property is set to an
     empty string). In the client, after you do this, you can mark the entity as
     clean using <code>$markClean</code> to prevent <code>$isDirty</code> from returning
-    true on brand new entities with default data.</p> <p>You'll notice that when using Nymph from within an entity's methods, there
-    is an instance of Nymph available in <code>this.$nymph</code> (or <code>this.nymph</code> in static methods). In Node.js, these instances will
+    true on brand new entities with default data.</p> <p>When using Nymph from within an entity's methods, there is an instance of
+    Nymph available in <code>this.$nymph</code> (or <code>this.nymph</code> in static methods). In Node.js, these instances will
     know which user is logged in and add appropriate permission checks, and will
     maintain a persistent DB connection during a transaction. On the client,
     these instances will know how to communicate with the configured REST
@@ -260,15 +269,15 @@
 			
 			<script>
 				{
-					__sveltekit_doflap = {
+					__sveltekit_p6f8u5 = {
 						base: new URL("../..", location).pathname.slice(0, -1)
 					};
 
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../_app/immutable/entry/start.B-WHF0Sp.js"),
-						import("../../_app/immutable/entry/app.Ojkoet0Z.js")
+						import("../../_app/immutable/entry/start.BebjBp5T.js"),
+						import("../../_app/immutable/entry/app.DcO7UGDA.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 19],

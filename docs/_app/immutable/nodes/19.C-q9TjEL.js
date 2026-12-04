@@ -1,11 +1,11 @@
-import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,l as u,m as d,nt as f,ot as p,tt as m,w as h,x as g}from"../chunks/H09IMVH7.js";import{o as _}from"../chunks/BUzysAx_.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as v}from"../chunks/D_gJAAal.js";import{t as y}from"../chunks/BF3MJUBc.js";import{t as b}from"../chunks/Ciszbs-_.js";var x=t(`<section><header class="major"><h1 style="font-size: 3em;">Defining Entities</h1></header> <p>To create a new type of data object in Nymph, you extend the <code>Entity</code> class. This is equivalent to creating a new table in a relational database.
+import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,l as u,m as d,nt as f,ot as p,tt as m,w as h,x as g}from"../chunks/H09IMVH7.js";import{o as _}from"../chunks/C2Ga8Rbe.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as v}from"../chunks/D_gJAAal.js";import{t as y}from"../chunks/BF3MJUBc.js";import{t as b}from"../chunks/Ciszbs-_.js";var x=t(`<section><header class="major"><h1 style="font-size: 3em;">Defining Entities</h1></header> <p>To create a new type of data object in Nymph, you extend the <code>Entity</code> class. This is equivalent to creating a new table in a relational database.
     If you are going to use the class on the client side, you also need to create
     a corresponding client class. Below are two examples, one for Node.js, and one
     for the client. A more in depth explanation follows the examples.</p> <div><div style="text-align: end;">Extending Entity in Node.js</div> <!></div> <div><div style="text-align: end;">Extending Entity in the Client</div> <!></div> <p>In both cases, defaults are set in the constructor (the <code>done</code> property is set to false and the <code>name</code> property is set to an
     empty string). In the client, after you do this, you can mark the entity as
     clean using <code>$markClean</code> to prevent <code>$isDirty</code> from returning
-    true on brand new entities with default data.</p> <p>You'll notice that when using Nymph from within an entity's methods, there
-    is an instance of Nymph available in <code>this.$nymph</code> (or <code>this.nymph</code> in static methods). In Node.js, these instances will
+    true on brand new entities with default data.</p> <p>When using Nymph from within an entity's methods, there is an instance of
+    Nymph available in <code>this.$nymph</code> (or <code>this.nymph</code> in static methods). In Node.js, these instances will
     know which user is logged in and add appropriate permission checks, and will
     maintain a persistent DB connection during a transaction. On the client,
     these instances will know how to communicate with the configured REST
@@ -40,29 +40,23 @@ import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,l 
   sendStateToClient,
   type EntityConstructor,
 } from '@nymphjs/nymph';
-import { tilmeldValibotProps } from '@nymphjs/tilmeld';
+import { enforceTilmeld, tilmeldValibotProps } from '@nymphjs/tilmeld';
 import * as v from 'valibot';
 
+// Let's define a schema for our entity data.
 const TodoSchema = v.strictObject({
+  // This adds the guid, dates, and tags.
   ...nymphValibotProps,
+  // This adds the user, group, access levels, and access control lists.
   ...tilmeldValibotProps,
 
-  name: v.pipe(
-    v.string(),
-    v.nonEmpty(),
-    v.regex(
-      /^(?!.*[\\x00-\\x1F\\x7F]).*$/,
-      'String must not contain control characters.',
-    ),
-    v.check(
-      (input) => input === input.trim(),
-      'String must not contain leading or trailing whitespace.',
-    ),
-  ),
-
+  // Then we define our own data schema.
+  name: v.pipe(v.string(), v.nonEmpty()),
   done: v.boolean(),
 });
 
+// Infer the type, leaving out the guid, dates, and tags, which are already
+// defined on the Entity class.
 type TodoData = Omit<
   v.InferInput<typeof TodoSchema>,
   keyof typeof nymphValibotProps
@@ -71,17 +65,22 @@ type TodoData = Omit<
 export interface Todo extends TodoData {}
 
 export class Todo extends Entity<TodoData> {
+  // The ETYPE determines which table(s) the data is stored in.
   static ETYPE = 'todo';
+  // The class lets Nymph map entities in the DB and client to their classes.
   static class = 'Todo';
 
+  // Let the client use the $archive method.
   protected $clientEnabledMethods = ['$archive'];
+  // And let the client update the proper data.
   protected $allowlistData? = ['name', 'done'];
-  protected $protectedTags = ['archived'];
+  // Don't let the client modify any tags.
   protected $allowlistTags? = [];
 
   constructor() {
     super();
 
+    // Data defaults.
     this.name = '';
     this.done = false;
   }
@@ -91,6 +90,8 @@ export class Todo extends Entity<TodoData> {
     return [\`\${this.user?.guid}:\${this.name}\`];
   }
 
+  // Since this method modifies the entity's data, send the state to the client
+  // after the method runs.
   @sendStateToClient
   async $archive() {
     if (this.$hasTag('archived')) {
@@ -101,6 +102,8 @@ export class Todo extends Entity<TodoData> {
   }
 
   public async $validate() {
+    // This returns a plain object, which can be used to validate the entity's
+    // complete data, including guid, dates, and tags.
     const obj = this.$getValidatable();
     try {
       v.parse(TodoSchema, obj);
@@ -118,7 +121,8 @@ export class Todo extends Entity<TodoData> {
   }
 
   async $save() {
-    if (!this.$nymph.tilmeld?.gatekeeper()) {
+    const tilmeld = enforceTilmeld(this);
+    if (!tilmeld.gatekeeper()) {
       // Only allow logged in users to save.
       throw new Error('You are not logged in.');
     }
@@ -151,18 +155,23 @@ export interface TodoData {
 export interface Todo extends TodoData {}
 
 export class Todo extends Entity<TodoData> {
-  // The name of the server class
-  public static class = 'Todo';
+  // The name of the server class. It must match.
+  static class = 'Todo';
 
   constructor() {
     super();
 
+    // Data defaults.
     this.name = '';
     this.done = false;
+    // Defining the defaults causes them to be marked dirty. Since they're not,
+    // we can mark the whole entity as clean.
     this.$markClean();
   }
 
   async $archive(): Promise<void> {
+    // Since this method modifies the entity's data, pull the state from the
+    // server after the method runs.
     return await this.$serverCall('$archive', [], { pullState: true });
   }
 }

@@ -1,4 +1,4 @@
-import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,l,m as u,nt as d,ot as f,tt as p,w as m,x as h}from"../chunks/H09IMVH7.js";import{o as g}from"../chunks/BUzysAx_.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as _}from"../chunks/D_gJAAal.js";import{t as v}from"../chunks/BF3MJUBc.js";import{t as y}from"../chunks/Ciszbs-_.js";var b=t(`<section><header class="major"><h1 style="font-size: 3em;">Entity Class</h1></header> <p>Entities in Nymph work pretty much like regular objects, and this is due to
+import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,l,m as u,nt as d,ot as f,tt as p,w as m,x as h}from"../chunks/H09IMVH7.js";import{o as g}from"../chunks/C2Ga8Rbe.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as _}from"../chunks/D_gJAAal.js";import{t as v}from"../chunks/BF3MJUBc.js";import{t as y}from"../chunks/Ciszbs-_.js";var b=t(`<section><header class="major"><h1 style="font-size: 3em;">Entity Class</h1></header> <p>Entities in Nymph work pretty much like regular objects, and this is due to
     the Entity class. The Entity class constructor returns a proxy to allow
     accessing data on it just like a regular object while keeping track of
     changes and only unserializing data from the DB when it's first accessed.
@@ -121,35 +121,40 @@ const arr = [null, null, entity2];
 entity.$arraySearch(arr); // 2
 entity.$inArray(arr); // True
 entity.$arraySearch(arr, true); // -1
-entity.$inArray(arr, true); // false`});var k=r(O,16);_(k,{get language(){return v},code:`// You can use $serverCall and serverCallStatic directly.
-try {
-  const success: boolean = await todo.$serverCall('$archive', [], {
-    pullState: true,
-  });
-  if (!success) {
-    alert("Couldn't archive " + todo.name);
-  }
-} catch (e) {
-  alert('Error: ' + e.textStatus + "
-Couldn't archive " + todo.name);
-}
-
-// Or you can define methods like this in your client class.
+entity.$inArray(arr, true); // false`});var k=r(O,16);_(k,{get language(){return v},code:`// You can define methods like this in your client class.
 class Todo extends Entity<TodoData> {
   // ...
 
-  static async archiveAllDone(onlyOlderThanDay: boolean): Promise<boolean> {
+  static async archiveAllDone(onlyOlderThanDay: boolean): Promise<void> {
     return await this.serverCallStatic('archiveAllDone', [onlyOlderThanDay]);
   }
 
-  async $archive(): Promise<boolean> {
-    return await this.$serverCall('archive', [], { pullState: true });
+  async $archive(): Promise<void> {
+    return await this.$serverCall('$archive', [], { pullState: true });
+  }
+
+  async $someMethodWithAReturnValue(someArg: string): Promise<string> {
+    return await this.$serverCall('$someMethodWithAReturnValue', [someArg], {
+      // If this method relies on the client state.
+      pushState: true,
+      // If this method updates the state.
+      pullState: true,
+    });
   }
 }
 
 // You'd use them like this.
-const success = await Todo.archiveAllDone(true);
+await Todo.archiveAllDone(true);
 
 // And
 const todo = await Todo.factory(someGuid);
-const success = await todo.$archive();`}),f(C);var A=r(C,2),j=n(A),M=r(j,2);f(A),e((e,t)=>{u(j,`href`,e),u(M,`href`,t)},[()=>g(`/user-guide/subscribing-to-queries`),()=>g(`/user-guide/defining-entities`)]),m(t,S),p()}export{x as component};
+await todo.$archive();
+const myValue = await todo.$someMethodWithAReturnValue('Hello, world.');
+
+// Or you can use $serverCall and serverCallStatic directly, but that is less
+// elegant, and elegance is what we all strive for.
+try {
+  await todo.$serverCall('$archive', [], { pullState: true });
+} catch (e) {
+  alert('Error: ' + e.textStatus);
+}`}),f(C);var A=r(C,2),j=n(A),M=r(j,2);f(A),e((e,t)=>{u(j,`href`,e),u(M,`href`,t)},[()=>g(`/user-guide/subscribing-to-queries`),()=>g(`/user-guide/defining-entities`)]),m(t,S),p()}export{x as component};
