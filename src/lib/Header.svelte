@@ -1,7 +1,11 @@
 <!-- Header -->
 <header id="header">
   <div class="logo">
-    <a href="{base}/" class="logo"><strong>Nymph.js</strong></a>
+    <a href={resolve('/')} class="logo"
+      ><strong style="color: var(--nymph-indigo);"
+        >Nymph<span style="color: var(--nymph-teal);">.js</span></strong
+      ></a
+    >
   </div>
   <ul class="icons">
     <li>
@@ -27,6 +31,6 @@
 
 <script lang="ts">
   import { mdiMastodon, mdiGit } from '@mdi/js';
-  import { base } from '$app/paths';
+  import { resolve } from '$app/paths';
   import Icon from '$lib/Icon.svelte';
 </script>

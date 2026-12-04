@@ -2,26 +2,79 @@
   <title>Nymph.js - Application Data and Access Framework</title>
 </svelte:head>
 
-<section id="banner">
+<section id="banner" style="padding-top: 0;">
   <div class="content">
-    <header>
-      <h1>Nymph.js</h1>
-      <p>Application Data and Access Framework for Node.js and the browser.</p>
+    <header style="text-align: center; max-width: 980px; margin: 1.5rem auto;">
+      <h1 style="padding: 0; margin: 0;">
+        <img
+          src={asset('/images/logo.png')}
+          alt="Nymph.js"
+          style="width: 100%; max-width: 500px;"
+        />
+      </h1>
+      <p style="font-size: 1.3em;">
+        Application Data and Access Framework for Node.js and the browser.
+      </p>
     </header>
-    <p>
-      Nymph.js includes an object relational mapper (Nymph) with nested, atomic
-      transactions, a powerful query language, a user and group manager
-      (Tilmeld) with granular access controls, a REST server, a
-      publish/subscribe server (PubSub) for real time collaboration, and a
-      client for Node.js and the browser. It allows rapid prototyping and
-      production ready speed and features.
-    </p>
-    <p>
-      Nymph.js can use SQLite3, MySQL, or PostgreSQL as its database backend.
-      You can use SQLite in development, and MySQL or Postgres in production.
-      You can even use Nymph.js with SQLite in an Electron app.
-    </p>
-    <p>
+    <div class="nymph-features" style="max-width: 800px; margin: 2.5rem auto;">
+      <p>Nymph<span class="name-teal">.js</span> is</p>
+      <ul>
+        <li>
+          <span style="display: flex; justify-content: space-between;">
+            <span>An <em>Object Relational Mapper</em></span>
+            <span>Nymph</span>
+          </span>
+
+          <ul>
+            <li>for <strong>MySQL</strong></li>
+            <li><strong>PostgreSQL</strong></li>
+            <li>or <strong>SQLite3</strong></li>
+          </ul>
+          <ul>
+            <li>with a <strong>REST</strong> Server</li>
+            <li>
+              <span style="display: flex; justify-content: space-between;">
+                <span>a <strong>PubSub</strong> Server</span>
+                <span
+                  ><span
+                    class="pubsub-animation"
+                    aria-hidden="true"
+                    title="Real time server push"
+                  ></span></span
+                >
+              </span>
+            </li>
+            <li>and a full featured <strong>front end client</strong></li>
+          </ul>
+        </li>
+        <li>
+          <span style="display: flex; justify-content: space-between;">
+            <span>A <em>User and Group</em> Manager</span>
+            <span>Tilmeld</span>
+          </span>
+
+          <ul>
+            <li>with granular <strong>access controls</strong></li>
+            <li>two factor <strong>authentication</strong></li>
+            <li>and <strong>LDAP</strong> integration</li>
+          </ul>
+        </li>
+        <li>
+          <span style="display: flex; justify-content: space-between;">
+            <span>A <em>Querying</em> System</span>
+            <span>NymphQL</span>
+          </span>
+
+          <ul>
+            <li>with a powerful <strong>query language</strong></li>
+            <li>atomic, nested <strong>transactions</strong></li>
+            <li><strong>full text</strong> search</li>
+            <li>a client safe <strong>query parser</strong></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    <p style="text-align: center; max-width: 980px; margin: 1.5rem auto;">
       Nymph.js is the framework that powers the <a
         href="https://port87.com"
         target="_blank">Port87</a
@@ -31,16 +84,14 @@
         >Nephele</a
       >'s deduplication adapter.
     </p>
-    <ul class="actions">
-      <li>
-        <a
-          href="https://forge.sciactive.com/sciactive/nymphjs"
-          target="_blank"
-          rel="noreferrer"
-          class="button big">Nymph.js on SciActive Forge</a
-        >
-      </li>
-    </ul>
+    <p style="text-align: center; max-width: 980px; margin: 1.5rem auto;">
+      <a
+        href="https://forge.sciactive.com/sciactive/nymphjs"
+        target="_blank"
+        rel="noreferrer"
+        class="button big">Nymph.js on SciActive Forge</a
+      >
+    </p>
   </div>
 </section>
 
@@ -195,5 +246,172 @@
     mdiTextSearch
   } from '@mdi/js';
 
-  import { resolve } from '$app/paths';
+  import { resolve, asset } from '$app/paths';
 </script>
+
+<style>
+  .nymph-features {
+    padding: 0 1rem;
+    color: var(--nymph-text);
+    line-height: 1.5;
+  }
+
+  .nymph-features > p {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--nymph-indigo);
+    margin: 0 0 1rem;
+  }
+
+  .nymph-features > p .name-teal {
+    color: var(--nymph-teal);
+  }
+
+  /* Top-level feature cards */
+  .nymph-features > ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 1.25rem;
+  }
+
+  .nymph-features > ul > li {
+    background: var(--nymph-surface);
+    border: 1px solid var(--nymph-border);
+    border-left: 4px solid var(--nymph-indigo);
+    border-radius: 10px;
+    padding: 1.1rem 1.25rem;
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: var(--nymph-indigo);
+  }
+
+  /* Nested sub-lists */
+  .nymph-features > ul > li > ul {
+    list-style: none;
+    padding: 0;
+    margin: 0.75rem 0 0;
+    display: grid;
+    gap: 0.35rem;
+    font-weight: 400;
+    font-size: 0.96rem;
+    color: var(--nymph-text);
+  }
+
+  /* Visually separate multiple sub-lists inside the same card */
+  .nymph-features > ul > li > ul + ul {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px dashed var(--nymph-border);
+  }
+
+  .nymph-features > ul > li > ul > li {
+    position: relative;
+    padding-left: 1.25rem;
+  }
+
+  .nymph-features > ul > li > ul > li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.52em;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: var(--nymph-teal);
+  }
+
+  .pubsub-animation {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    position: relative;
+    width: 42px;
+    height: 16px;
+    margin-left: 0.55rem;
+
+    /* Nodes */
+    background:
+    /* Server node */
+      radial-gradient(
+        circle at 5px 50%,
+        var(--nymph-indigo) 4px,
+        transparent 4.5px
+      ),
+      /* Client node */
+      radial-gradient(
+          circle at calc(100% - 5px) 50%,
+          var(--nymph-indigo) 4px,
+          transparent 4.5px
+        );
+  }
+
+  /* L'internet (a dotted line) */
+  .pubsub-animation::before {
+    content: '';
+    position: absolute;
+    left: 9px;
+    right: 9px;
+    top: 50%;
+    height: 2px;
+    transform: translateY(-50%);
+    background-image: radial-gradient(circle, #b8c0d4 1px, transparent 1.2px);
+    background-size: 5px 2px;
+    background-repeat: repeat-x;
+  }
+
+  /* Pcket */
+  .pubsub-animation::after {
+    content: '';
+    position: absolute;
+    left: 3px;
+    top: 50%;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--nymph-teal);
+    box-shadow: 0 0 0 2px rgba(36, 142, 123, 0.25);
+    transform: translateY(-50%);
+    animation: pubsub-packet 2.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  }
+
+  @keyframes pubsub-packet {
+    0%,
+    10% {
+      left: 2px;
+      opacity: 0;
+      transform: translateY(-50%) scale(0.6);
+    }
+    20% {
+      left: 2px;
+      opacity: 1;
+      transform: translateY(-50%) scale(1.15);
+    }
+    65% {
+      left: calc(100% - 8px);
+      opacity: 1;
+      transform: translateY(-50%) scale(1);
+    }
+    80% {
+      left: calc(100% - 8px);
+      opacity: 1;
+      transform: translateY(-50%) scale(1.45);
+      box-shadow: 0 0 0 5px rgba(36, 142, 123, 0);
+    }
+    90%,
+    100% {
+      left: calc(100% - 8px);
+      opacity: 0;
+      transform: translateY(-50%) scale(0.6);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .pubsub-animation::after {
+      animation: none;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+  }
+</style>

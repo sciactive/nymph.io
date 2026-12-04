@@ -10,4 +10,10 @@ body {
   @include vendor('display', 'flex');
   @include vendor('flex-direction', 'row-reverse');
   min-height: 100vh;
+
+  --nymph-indigo: #332954;
+  --nymph-teal: #2b9085;
+  --nymph-surface: #{_palette(bg-alt)};
+  --nymph-border: #{_palette(border)};
+  --nymph-text: #{_palette(fg)};
 }

@@ -22,15 +22,15 @@ $size: (
 // Font.
 $font: (
   family: (
-    'Open Sans',
+    'Plus Jakarta Sans',
     sans-serif
   ),
   family-heading: (
-    'Libre Baskerville',
-    serif
+    'Plus Jakarta Sans',
+    sans-serif
   ),
   family-fixed: (
-    'Courier New',
+    'Ubuntu Mono',
     monospace
   ),
   weight: 400,
@@ -44,10 +44,10 @@ $font: (
 $palette: (
   bg: #ffffff,
   bg-alt: #f5f6f7,
-  fg: #3d4449,
+  fg: darken(#332954, 25),
   fg-bold: #171718,
   fg-light: #7f888f,
   border: rgba(127, 136, 143, 0.75),
   border-bg: transparentize(#e6ebed, 0.75),
-  accent: #4260a6
+  accent: #2b9085
 );
