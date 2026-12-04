@@ -275,37 +275,43 @@ entity.$inArray(arr, true); // false`}
 
   <Highlight
     language={typescript}
-    code={`// You can use $serverCall and serverCallStatic directly.
-try {
-  const success: boolean = await todo.$serverCall('$archive', [], {
-    pullState: true,
-  });
-  if (!success) {
-    alert("Couldn't archive " + todo.name);
-  }
-} catch (e) {
-  alert('Error: ' + e.textStatus + "\nCouldn't archive " + todo.name);
-}
-
-// Or you can define methods like this in your client class.
+    code={`// You can define methods like this in your client class.
 class Todo extends Entity<TodoData> {
   // ...
 
-  static async archiveAllDone(onlyOlderThanDay: boolean): Promise<boolean> {
+  static async archiveAllDone(onlyOlderThanDay: boolean): Promise<void> {
     return await this.serverCallStatic('archiveAllDone', [onlyOlderThanDay]);
   }
 
-  async $archive(): Promise<boolean> {
-    return await this.$serverCall('archive', [], { pullState: true });
+  async $archive(): Promise<void> {
+    return await this.$serverCall('$archive', [], { pullState: true });
+  }
+
+  async $someMethodWithAReturnValue(someArg: string): Promise<string> {
+    return await this.$serverCall('$someMethodWithAReturnValue', [someArg], {
+      // If this method relies on the client state.
+      pushState: true,
+      // If this method updates the state.
+      pullState: true,
+    });
   }
 }
 
 // You'd use them like this.
-const success = await Todo.archiveAllDone(true);
+await Todo.archiveAllDone(true);
 
 // And
 const todo = await Todo.factory(someGuid);
-const success = await todo.$archive();`}
+await todo.$archive();
+const myValue = await todo.$someMethodWithAReturnValue('Hello, world.');
+
+// Or you can use $serverCall and serverCallStatic directly, but that is less
+// elegant, and elegance is what we all strive for.
+try {
+  await todo.$serverCall('$archive', [], { pullState: true });
+} catch (e) {
+  alert('Error: ' + e.textStatus);
+}`}
   />
 </section>
 
