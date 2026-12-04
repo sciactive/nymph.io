@@ -1,16 +1,20 @@
-import{B as e,E as t,G as n,J as r,K as i,L as a,U as o,_ as s,l as c,m as l,nt as u,ot as d,tt as f,w as p}from"../chunks/H09IMVH7.js";import{o as m}from"../chunks/C2Ga8Rbe.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";var h=t(`<section><header class="major"><h1 style="font-size: 3em;">Introduction</h1></header> <p>Nymph.js is an application data framework for Node.js and the browser,
+import{B as e,E as t,G as n,J as r,K as i,L as a,U as o,_ as s,l as c,m as l,nt as u,ot as d,tt as f,w as p}from"../chunks/H09IMVH7.js";import{o as m}from"../chunks/8y-qEzhb.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";var h=t(`<section><header class="major"><h1 style="font-size: 3em;">Introduction</h1></header> <p>Nymph.js is an application data framework for Node.js and the browser,
     written in TypeScript. Nymph data objects, called entities, are accessed
-    just like plain objects. Nymph.js includes an ORM, a REST server, a
-    Publish/Subscribe server, and a user/group manager with authentication and
-    access control.</p> <header class="major"><h2>Nymph</h2></header> <p>Nymph.js provides an ORM called Nymph. Data in Nymph is stored and
-    manipulated in objects called <strong>entities</strong>. Entities can hold
-    any kind of data that can be represented in JSON, as well as other entities.
-    Entities are not strictly structured, so data of any type can be added and
-    saved just by assigning it to a property on the entity and calling <code>$save</code>. This makes data manipulation and rapid prototyping in
+    just like plain objects. Nymph.js includes an Object Graph Persistence
+    Layer, a REST server, a Publish/Subscribe server, and a user/group manager
+    with authentication and access control.</p> <header class="major"><h2>Nymph</h2></header> <p>Nymph.js provides a relational OGPL called Nymph. Data in Nymph is stored
+    and manipulated in objects called <strong>entities</strong>. Entities can
+    hold any kind of data that can be represented in JSON, as well as other
+    entities (forming the object graph).</p> <p>Entities, like documents, are not strictly structured. Data of any type can
+    be added and saved just by assigning it to a property on the entity and
+    calling <code>$save</code>. This makes data manipulation and rapid prototyping in
     Nymph very easy. Then when you're ready to launch to production, you would
     use a validation library to enforce a schema for your entities. <a href="https://valibot.dev/" target="_blank" rel="noreferrer">Valibot</a> is what Nymph and Tilmeld use internally. You can do this in the <code>$save</code> method on your entities before calling <code>await super.$save();</code>. This means that during development, you
     don't need to worry about managing schemas at all, but you still get the
-    benefit of strict schema checks in production.</p> <p>All entities are given a globally unique identifier (GUID), which is a
+    benefit of strict schema checks in production.</p> <p>Unlike documents, entities can also hold their business logic. This is what
+    differentiates Nymph from a document database or a document graph
+    persistence layer. Entities can define methods to manipulate their data, and
+    can even make that logic accessible directly from the client.</p> <p>All entities are given a globally unique identifier (GUID), which is a
     random, cryptographically secure, 12 byte integer, encoded in a 24
     character, lowercase HEX string. The first two bytes remain the same during
     each calendar week, in order to help with page cache hits. Since these are

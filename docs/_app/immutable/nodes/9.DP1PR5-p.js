@@ -1,12 +1,13 @@
-import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,l as u,m as d,nt as f,ot as p,tt as m,w as h,x as g}from"../chunks/H09IMVH7.js";import{o as _}from"../chunks/C2Ga8Rbe.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as v}from"../chunks/D_gJAAal.js";import{t as y}from"../chunks/BF3MJUBc.js";import{t as b}from"../chunks/DDTgMnDM.js";import{t as x}from"../chunks/Ciszbs-_.js";var S=t(`<section><header class="major"><h1 style="font-size: 3em;">Nymph</h1></header> <p>Nymph.js includes an object relational mapper (Nymph) with nested, atomic
-    transactions, a powerful query language, a user and group manager (Tilmeld)
-    with granular access controls, a REST server, a publish/subscribe server
-    (PubSub) for real time collaboration, and a client for Node.js and the
-    browser. It allows rapid prototyping and production ready speed and
-    features.</p> <p>Nymph.js can use SQLite3, MySQL, or PostgreSQL as its database backend. You
-    can use SQLite in development, and MySQL or Postgres in production. You can
-    even use Nymph.js with SQLite in an Electron app.</p> <p>Nymph.js is the framework that powers the <a href="https://port87.com" target="_blank">Port87</a> email service. It also powers <a href="https://forge.sciactive.com/sciactive/nephele" target="_blank">Nephele</a>'s deduplication adapter.</p> <p>The Nymph ORM package provides the base level classes and utilities to query
-    the database, save data to it, and define different data types.</p> <header class="major"><h2>Installation</h2></header> <!> <header class="major"><h2>Drivers</h2></header> <p>To use Nymph, you need a database driver. Nymph.js provides a <a>MySQL driver</a>, a <a>PostgreSQL driver</a>,
+import{B as e,E as t,G as n,J as r,K as i,L as a,T as o,U as s,_ as c,at as l,l as u,m as d,nt as f,ot as p,tt as m,w as h,x as g}from"../chunks/H09IMVH7.js";import{o as _}from"../chunks/8y-qEzhb.js";import"../chunks/xihTtKlq.js";import"../chunks/D8EN8fFf.js";import{t as v}from"../chunks/D_gJAAal.js";import{t as y}from"../chunks/BF3MJUBc.js";import{t as b}from"../chunks/DDTgMnDM.js";import{t as x}from"../chunks/Ciszbs-_.js";var S=t(`<section><header class="major"><h1 style="font-size: 3em;">Nymph</h1></header> <p>Nymph.js includes a relational Object Graph Persistence Layer (Nymph) with
+    nested, atomic transactions, a powerful query language, a user and group
+    manager (Tilmeld) with granular access controls, a REST server, a
+    publish/subscribe server (PubSub) for real time collaboration, and a client
+    for Node.js and the browser. It allows rapid prototyping and production
+    ready speed and features.</p> <p>Nymph uses the entity–attribute–value model and can use SQLite3, MySQL, or
+    PostgreSQL as its database backend. You can use SQLite in development, and
+    MySQL or Postgres in production. You can even use Nymph.js with SQLite in an
+    Electron app.</p> <p>Nymph.js is the framework that powers the <a href="https://port87.com" target="_blank">Port87</a> email service. It also powers <a href="https://forge.sciactive.com/sciactive/nephele" target="_blank">Nephele</a>'s deduplication adapter.</p> <p>The Nymph package provides the base level classes and utilities to query the
+    database, save data to it, and define different data types.</p> <header class="major"><h2>Installation</h2></header> <!> <header class="major"><h2>Drivers</h2></header> <p>To use Nymph, you need a database driver. Nymph.js provides a <a>MySQL driver</a>, a <a>PostgreSQL driver</a>,
     and a <a>SQLite3 driver</a>. They
     all provide the exact same functionality (with the exception of
     alphanumerical sort order, which is dependent on database collation).</p> <header class="major"><h2>Usage</h2></header> <p>Here's an overview:</p> <!> <!> <header class="major"><h2>Options</h2></header> <p>See the <a href="https://forge.sciactive.com/sciactive/nymphjs/src/branch/master/packages/nymph/src/conf/index.ts" target="_blank" rel="external noreferrer">config declaration file</a>.</p> <header class="major"><h2>Live Migrations</h2></header> <p>Sometimes database changes can be live migrated. In these cases, running <code>needsMigration()</code> will tell you about them, and the docblock for that method will give you more
