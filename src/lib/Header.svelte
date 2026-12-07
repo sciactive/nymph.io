@@ -32,5 +32,5 @@
 <script lang="ts">
   import { mdiMastodon, mdiGit } from '@mdi/js';
   import { resolve } from '$app/paths';
-  import Icon from '$lib/Icon.svelte';
+  import Icon from '#lib/Icon.svelte';
 </script>

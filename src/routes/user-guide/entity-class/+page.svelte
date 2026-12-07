@@ -317,12 +317,12 @@ try {
 
 <section class="page-steps">
   <a
-    href={resolve('/user-guide/subscribing-to-queries')}
+    href={resolve('user-guide/subscribing-to-queries/')}
     class="button"
     style="margin: .5em;">Previous: Subscribing to Queries</a
   >
   <a
-    href={resolve('/user-guide/defining-entities')}
+    href={resolve('user-guide/defining-entities/')}
     class="button"
     style="margin: .5em;">Next: Defining Entities</a
   >

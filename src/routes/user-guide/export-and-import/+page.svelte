@@ -19,9 +19,7 @@
 
   <ul>
     <li><code>export</code> - Export entities and UIDs to a file.</li>
-    <li>
-      <code>exportPrint</code> - Export entities and UIDs to the console.
-    </li>
+    <li><code>exportPrint</code> - Export entities and UIDs to the console.</li>
     <li><code>exportEntity</code> - Return the export of a single entity.</li>
     <li><code>import</code> - Import entities from a file.</li>
     <li><code>importEntity</code> - Import a single entity.</li>
@@ -82,7 +80,7 @@ nymph.import(filename);`}
 
 <section class="page-steps">
   <a
-    href={resolve('/user-guide/full-text-search')}
+    href={resolve('user-guide/full-text-search/')}
     class="button"
     style="margin: .5em;">Previous: Full Text Search</a
   >

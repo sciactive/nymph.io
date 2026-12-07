@@ -16,7 +16,7 @@
 
   <p>
     Before we get started, you can follow the <a
-      href={resolve('/packages/pubsub/')}>PubSub Server Package</a
+      href={resolve('packages/pubsub/')}>PubSub Server Package</a
     > page to set up a PubSub server.
   </p>
 
@@ -168,12 +168,12 @@ onDestroy(() => {
 
 <section class="page-steps">
   <a
-    href={resolve('/user-guide/entity-querying')}
+    href={resolve('user-guide/entity-querying/')}
     class="button"
     style="margin: .5em;">Previous: Entity Querying</a
   >
   <a
-    href={resolve('/user-guide/entity-class')}
+    href={resolve('user-guide/entity-class/')}
     class="button"
     style="margin: .5em;">Next: Entity Class</a
   >

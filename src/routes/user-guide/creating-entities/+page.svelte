@@ -120,10 +120,10 @@ console.log(entity.foo.bar); // Outputs undefined.`}
 </section>
 
 <section class="page-steps">
-  <a href={resolve('/user-guide/introduction')} class="button"
+  <a href={resolve('user-guide/introduction/')} class="button"
     >Previous: Introduction</a
   >
-  <a href={resolve('/user-guide/entity-querying')} class="button"
+  <a href={resolve('user-guide/entity-querying/')} class="button"
     >Next: Entity Querying</a
   >
 </section>

@@ -57,12 +57,12 @@ await entity.$save();`}
 
 <section class="page-steps">
   <a
-    href={resolve('/user-guide/defining-entities')}
+    href={resolve('user-guide/defining-entities/')}
     class="button"
     style="margin: .5em;">Previous: Defining Entities</a
   >
   <a
-    href={resolve('/user-guide/transactions')}
+    href={resolve('user-guide/transactions/')}
     class="button"
     style="margin: .5em;">Next: Transactions</a
   >

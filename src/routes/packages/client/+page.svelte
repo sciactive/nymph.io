@@ -15,9 +15,9 @@
   </p>
 
   <p>
-    For Tilmeld user authentication, be sure to load the <a
-      href={resolve('/packages/tilmeld-client')}>Tilmeld Client</a
-    > entities as well.
+    For Tilmeld user authentication, be sure to load the
+    <a href={resolve('packages/tilmeld-client/')}>Tilmeld Client</a>
+    entities as well.
   </p>
 
   <header class="major">

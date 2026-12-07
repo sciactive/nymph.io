@@ -281,11 +281,11 @@ const Todo = nymph.addEntityClass(TodoClass);`}
 
 <section class="page-steps">
   <a
-    href={resolve('/user-guide/entity-class')}
+    href={resolve('user-guide/entity-class/')}
     class="button"
     style="margin: .5em;">Previous: Entity Class</a
   >
-  <a href={resolve('/user-guide/uids')} class="button" style="margin: .5em;"
+  <a href={resolve('user-guide/uids/')} class="button" style="margin: .5em;"
     >Next: UIDs</a
   >
 </section>

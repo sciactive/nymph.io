@@ -751,12 +751,12 @@ if (cronUser.guid == null) {
 
 <section class="page-steps">
   <a
-    href={resolve('/user-guide/creating-entities')}
+    href={resolve('user-guide/creating-entities/')}
     class="button"
     style="margin: .5em;">Previous: Creating Entities</a
   >
   <a
-    href={resolve('/user-guide/subscribing-to-queries')}
+    href={resolve('user-guide/subscribing-to-queries/')}
     class="button"
     style="margin: .5em;">Next: Subscribing to Queries</a
   >

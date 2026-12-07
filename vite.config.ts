@@ -1,16 +1,17 @@
+import adapter from '@sveltejs/adapter-static';
+import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  plugins: [sveltekit()],
-
-  optimizeDeps: {
-    include: ['highlight.js/lib/core']
-  },
-
-  build: {
-    target: 'baseline-widely-available'
-    // Optional: Specify custom targets if needed
-    // target: ['chrome107', 'firefox104', 'safari16', 'edge107']
-  }
+  plugins: [
+    sveltekit({
+      // Consult https://github.com/sveltejs/svelte-preprocess
+      // for more information about preprocessors
+      preprocess: vitePreprocess(),
+      adapter: adapter({ pages: 'docs', assets: 'docs' })
+    })
+  ],
+  optimizeDeps: { include: ['highlight.js/lib/core'] },
+  build: { target: 'baseline-widely-available' }
 });

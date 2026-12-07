@@ -11,7 +11,7 @@
   <p>
     This package is no longer needed, because Node.js since version 22 provides
     both <code>fetch</code> and <code>WebSocket</code>. Instead, use the
-    <a href={resolve('/packages/client')}>regular Nymph.js client package</a>.
+    <a href={resolve('packages/client/')}>regular Nymph.js client package</a>.
   </p>
 </section>
 

@@ -7,7 +7,7 @@
     <header style="text-align: center; max-width: 980px; margin: 1.5rem auto;">
       <h1 style="padding: 0; margin: 0;">
         <img
-          src={asset('/images/logo.png')}
+          src={asset('images/logo.png')}
           alt="Nymph.js"
           style="width: 100%; max-width: 500px;"
         />
@@ -256,13 +256,13 @@
 </section>
 
 <section class="page-steps">
-  <a href={resolve('/user-guide/introduction')} class="button"
+  <a href={resolve('user-guide/introduction/')} class="button"
     >Next: User Guide</a
   >
 </section>
 
 <script lang="ts">
-  import Icon from '$lib/Icon.svelte';
+  import Icon from '#lib/Icon.svelte';
   import {
     mdiAtom,
     mdiForum,
