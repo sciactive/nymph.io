@@ -78,7 +78,7 @@
     <!-- Menu -->
     <nav id="menu">
       <ul>
-        <li><a href={resolve('/')}>Homepage</a></li>
+        <li><a href={resolve('/', {})}>Homepage</a></li>
         <li>
           <span class="opener static">User Guide</span>
           <ul>
@@ -237,6 +237,7 @@
   import type { Snippet } from 'svelte';
   import { onMount } from 'svelte';
   import { mdiEmail, mdiMapMarker, mdiMenu, mdiMastodon } from '@mdi/js';
+  import '@twinkleplop/theme-github';
   import { resolve, asset } from '$app/paths';
   import Header from '#lib/Header.svelte';
   import Icon from '#lib/Icon.svelte';

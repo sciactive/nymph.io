@@ -1,0 +1,36 @@
+.code-block-title {
+  font-family: _font(family-fixed);
+  font-size: 0.9em;
+  padding: 0.375rem 0.75rem;
+  border: 1px solid _palette(border);
+  border-block-end: 0;
+  border-radius: _size(border-radius) _size(border-radius) 0 0;
+}
+.code-block-title + .code-block-body > pre code {
+  border-radius: 0 0 _size(border-radius) _size(border-radius);
+}
+
+.code-block-actions {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: 0.375rem;
+  inset-inline-end: 0.375rem;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  font-size: 0.8rem;
+}
+
+.code-block-status {
+  height: 1.75em;
+  line-height: 1.75em;
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.25rem;
+}
+
+.code-block-copy {
+  height: 1.75em;
+  line-height: 1.75em;
+  padding: 0 1.5rem;
+  cursor: pointer;
+}

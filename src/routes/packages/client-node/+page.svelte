@@ -1,6 +1,5 @@
 <svelte:head>
   <title>Node Client - Packages - Nymph.js</title>
-  {@html github}
 </svelte:head>
 
 <section>
@@ -16,7 +15,5 @@
 </section>
 
 <script lang="ts">
-  import github from 'svelte-highlight/styles/github';
-
   import { resolve } from '$app/paths';
 </script>
