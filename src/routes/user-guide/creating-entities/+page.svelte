@@ -17,5 +17,5 @@
 
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import CreatingEntities from '#userguide/02 Creating Entities.md';
+  import CreatingEntities from '#userguide/02-Creating-Entities.md';
 </script>

@@ -19,5 +19,5 @@
 
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import DefiningEntities from '#userguide/06 Defining Entities.md';
+  import DefiningEntities from '#userguide/06-Defining-Entities.md';
 </script>

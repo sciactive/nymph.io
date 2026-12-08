@@ -21,5 +21,5 @@
 
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import UIDs from '#userguide/07 UIDs.md';
+  import UIDs from '#userguide/07-UIDs.md';
 </script>

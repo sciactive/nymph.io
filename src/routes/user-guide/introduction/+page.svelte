@@ -17,5 +17,5 @@
 
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import Introduction from '#userguide/01 Introduction.md';
+  import Introduction from '#userguide/01-Introduction.md';
 </script>

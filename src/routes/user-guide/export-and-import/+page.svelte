@@ -17,5 +17,5 @@
 
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import ExportAndImport from '#userguide/10 Export and Import.md';
+  import ExportAndImport from '#userguide/10-Export-and-Import.md';
 </script>

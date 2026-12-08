@@ -21,5 +21,5 @@
 
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import EntityQuerying from '#userguide/03 Entity Querying.md';
+  import EntityQuerying from '#userguide/03-Entity-Querying.md';
 </script>

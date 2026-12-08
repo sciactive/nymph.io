@@ -21,5 +21,5 @@
 
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import SubscribingToQueries from '#userguide/04 Subscribing to Queries.md';
+  import SubscribingToQueries from '#userguide/04-Subscribing-to-Queries.md';
 </script>

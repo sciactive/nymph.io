@@ -21,5 +21,5 @@
 
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import FullTextSearch from '#userguide/09 Full Text Search.md';
+  import FullTextSearch from '#userguide/09-Full-Text-Search.md';
 </script>

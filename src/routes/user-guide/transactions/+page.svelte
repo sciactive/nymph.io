@@ -19,5 +19,5 @@
 
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import Transactions from '#userguide/08 Transactions.md';
+  import Transactions from '#userguide/08-Transactions.md';
 </script>

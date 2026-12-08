@@ -21,5 +21,5 @@
 
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import EntityClass from '#userguide/05 Entity Class.md';
+  import EntityClass from '#userguide/05-Entity-Class.md';
 </script>
