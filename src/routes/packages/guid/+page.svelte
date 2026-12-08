@@ -1,5 +1,5 @@
 <svelte:head>
-  <title>GUID / Unique Code Generator - Packages - Nymph.js</title>
+  <title>GUID Generator - Packages - Nymph.js</title>
 </svelte:head>
 
 <section>

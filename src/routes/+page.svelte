@@ -31,7 +31,7 @@
             <li>or <strong>SQLite3</strong></li>
           </ul>
           <ul>
-            <li>with a <strong>REST</strong> Server</li>
+            <li>with an <strong>API</strong> Server</li>
             <li>
               <span style="display: flex; justify-content: space-between;">
                 <span>a <strong>PubSub</strong> Server</span>
@@ -190,7 +190,7 @@
 
   <p>
     Querying on the server <em>and</em> client makes it perfect for building complex
-    apps with any frontend framework. The REST server integrates anywhere in your
+    apps with any frontend framework. The HTTP API server integrates anywhere in your
     app, because it's simply an Express middleware.
   </p>
 

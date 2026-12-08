@@ -1,5 +1,5 @@
 <svelte:head>
-  <title>REST Server - Packages - Nymph.js</title>
+  <title>API Server - Packages - Nymph.js</title>
 </svelte:head>
 
 <section>

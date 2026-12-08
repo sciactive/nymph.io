@@ -144,7 +144,7 @@
               <a href={resolve('packages/driver-sqlite3/')}>SQLite3 Driver</a>
             </li>
             <li>
-              <a href={resolve('packages/server/')}>REST Server</a>
+              <a href={resolve('packages/server/')}>API Server</a>
             </li>
             <li>
               <a href={resolve('packages/pubsub/')}>PubSub Server</a>
@@ -173,9 +173,7 @@
               <a href={resolve('packages/query-parser/')}>Query Parser</a>
             </li>
             <li>
-              <a href={resolve('packages/guid/')}>
-                GUID / Unique Code Generator
-              </a>
+              <a href={resolve('packages/guid/')}>GUID Generator</a>
             </li>
           </ul>
         </li>
