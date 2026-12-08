@@ -2581,6 +2581,10 @@ button:disabled,
   border-radius: 0 0 0.375em 0.375em;
 }
 
+.code-block-body {
+  position: relative;
+}
+
 .code-block-actions {
   position: absolute;
   z-index: 1;
