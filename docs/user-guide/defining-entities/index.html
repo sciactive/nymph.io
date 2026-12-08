@@ -30,255 +30,187 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-    <link href="../../_app/immutable/entry/start.DVsddNJW.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/pHIpQjCC.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/H09IMVH7.js" rel="modulepreload">
-		<link href="../../_app/immutable/entry/app.C3M9Jl3A.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/xihTtKlq.js" rel="modulepreload">
-		<link href="../../_app/immutable/nodes/0.C3JqbQqE.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/CjttxovM.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/D8EN8fFf.js" rel="modulepreload">
-		<link href="../../_app/immutable/nodes/19.B5bd_i8m.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/D_gJAAal.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/BF3MJUBc.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/Ciszbs-_.js" rel="modulepreload">
-		<!--12qhfyh--><meta name="description" content="Application Data and Access Framework for Node.js and the browser."/> <meta property="og:title" content="Nymph.js"/> <meta property="og:type" content="website"/> <meta property="og:url" content="http://nymph.io/"/> <meta property="og:site_name" content="Nymph.js"/> <meta property="og:description" content="Application Data and Access Framework for Node.js and the browser."/> <link rel="icon" href="../../images/cropped-logo-32x32.png" sizes="32x32"/> <link rel="icon" href="../../images/cropped-logo-192x192.png" sizes="192x192"/> <link rel="apple-touch-icon" href="../../images/cropped-logo-180x180.png"/> <meta name="msapplication-TileImage" content="../../images/cropped-logo-270x270.png"/> <link rel="stylesheet" href="../../css/main.css"/><!----><!--h9rasy--><!----><style>pre code.hljs{display:block;overflow-x:auto;padding:1em}code.hljs{padding:3px 5px}
-/*!
-  Theme: GitHub
-  Description: Light theme as seen on github.com
-  Author: github.com
-  Maintainer: @Hirse
-  Updated: 2021-05-15
-
-  Outdated base version: https://github.com/primer/github-syntax-light
-  Current colors taken from GitHub's CSS
-*/.hljs{color:#24292e;background:#ffffff}.hljs-doctag,
-.hljs-keyword,
-.hljs-meta .hljs-keyword,
-.hljs-template-tag,
-.hljs-template-variable,
-.hljs-type,
-.hljs-variable.language_{color:#d73a49}.hljs-title,
-.hljs-title.class_,
-.hljs-title.class_.inherited__,
-.hljs-title.function_{color:#6f42c1}.hljs-attr,
-.hljs-attribute,
-.hljs-literal,
-.hljs-meta,
-.hljs-number,
-.hljs-operator,
-.hljs-variable,
-.hljs-selector-attr,
-.hljs-selector-class,
-.hljs-selector-id{color:#005cc5}.hljs-regexp,
-.hljs-string,
-.hljs-meta .hljs-string{color:#032f62}.hljs-built_in,
-.hljs-symbol{color:#e36209}.hljs-comment,
-.hljs-code,
-.hljs-formula{color:#6a737d}.hljs-name,
-.hljs-quote,
-.hljs-selector-tag,
-.hljs-selector-pseudo{color:#22863a}.hljs-subst{color:#24292e}.hljs-section{color:#005cc5;font-weight:bold}.hljs-bullet{color:#735c0f}.hljs-emphasis{color:#24292e;font-style:italic}.hljs-strong{color:#24292e;font-weight:bold}.hljs-addition{color:#22863a;background-color:#f0fff4}.hljs-deletion{color:#b31d28;background-color:#ffeef0}.hljs-link{color:#e36209}.hljs-tag{color:#22863a}.hljs-params{color:#d73a49}.hljs-punctuation{color:#005cc5}</style><!----><!----><title>Defining Entities - User Guide - Nymph.js</title>
-		<link href="../../_app/immutable/assets/Highlight.Bk6yMwpT.css" rel="stylesheet">
+    <link href="../../_app/immutable/entry/start.MDR1H_Oh.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DUTjbZNf.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DehoQwW4.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DHoFqgLN.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DBGpjZ6y.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.hdJFTnox.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/0.Bae7OByw.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/WWvAmpQm.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DSOcP94Q.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/19.xll-HxQ5.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/C_7nGMVz.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/4kkIXCpV.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DuMvpDJF.js" rel="modulepreload">
+		<!--12qhfyh--><meta name="description" content="Application Data and Access Framework for Node.js and the browser."/> <meta property="og:title" content="Nymph.js"/> <meta property="og:type" content="website"/> <meta property="og:url" content="http://nymph.io/"/> <meta property="og:site_name" content="Nymph.js"/> <meta property="og:description" content="Application Data and Access Framework for Node.js and the browser."/> <link rel="icon" href="../../images/cropped-logo-32x32.png" sizes="32x32"/> <link rel="icon" href="../../images/cropped-logo-192x192.png" sizes="192x192"/> <link rel="apple-touch-icon" href="../../images/cropped-logo-180x180.png"/> <meta name="msapplication-TileImage" content="../../images/cropped-logo-270x270.png"/> <link rel="stylesheet" href="../../css/main.css"/><!----><!--h9rasy--><!----><title>Defining Entities - User Guide - Nymph.js</title>
+		<link href="../../_app/immutable/assets/0.BjBFeJXM.css" rel="stylesheet">
   </head>
   <body class="is-preload">
-    <!--[--><!--[0--><!--[--><div id="main" tabindex="0" role="button"><div class="inner"><header id="header"><div class="logo"><a href="../../" class="logo"><strong style="color: var(--nymph-indigo);">Nymph<span style="color: var(--nymph-teal);">.js</span></strong></a></div> <ul class="icons"><li><a href="https://port87.social/@hperrin" target="_blank" rel="noreferrer" class="icon brands" title="Mastodon"><svg style="width: 24px; height: 24px; vertical-align: middle;" viewBox="0 0 24 24"><path fill="currentColor" d="M20.94,14C20.66,15.41 18.5,16.96 15.97,17.26C14.66,17.41 13.37,17.56 12,17.5C9.75,17.39 8,16.96 8,16.96V17.58C8.32,19.8 10.22,19.93 12.03,20C13.85,20.05 15.47,19.54 15.47,19.54L15.55,21.19C15.55,21.19 14.27,21.87 12,22C10.75,22.07 9.19,21.97 7.38,21.5C3.46,20.45 2.78,16.26 2.68,12L2.67,8.57C2.67,4.23 5.5,2.96 5.5,2.96C6.95,2.3 9.41,2 11.97,2H12.03C14.59,2 17.05,2.3 18.5,2.96C18.5,2.96 21.33,4.23 21.33,8.57C21.33,8.57 21.37,11.78 20.94,14M18,8.91C18,7.83 17.7,7 17.15,6.35C16.59,5.72 15.85,5.39 14.92,5.39C13.86,5.39 13.05,5.8 12.5,6.62L12,7.5L11.5,6.62C10.94,5.8 10.14,5.39 9.07,5.39C8.15,5.39 7.41,5.72 6.84,6.35C6.29,7 6,7.83 6,8.91V14.17H8.1V9.06C8.1,8 8.55,7.44 9.46,7.44C10.46,7.44 10.96,8.09 10.96,9.37V12.16H13.03V9.37C13.03,8.09 13.53,7.44 14.54,7.44C15.44,7.44 15.89,8 15.89,9.06V14.17H18V8.91Z"></path></svg><!----></a></li> <li><a href="https://forge.sciactive.com/sciactive/nymphjs" target="_blank" rel="noreferrer" class="icon brands" title="Repo"><svg style="width: 24px; height: 24px; vertical-align: middle;" viewBox="0 0 24 24"><path fill="currentColor" d="M2.6,10.59L8.38,4.8L10.07,6.5C9.83,7.35 10.22,8.28 11,8.73V14.27C10.4,14.61 10,15.26 10,16A2,2 0 0,0 12,18A2,2 0 0,0 14,16C14,15.26 13.6,14.61 13,14.27V9.41L15.07,11.5C15,11.65 15,11.82 15,12A2,2 0 0,0 17,14A2,2 0 0,0 19,12A2,2 0 0,0 17,10C16.82,10 16.65,10 16.5,10.07L13.93,7.5C14.19,6.57 13.71,5.55 12.78,5.16C12.35,5 11.9,4.96 11.5,5.07L9.8,3.38L10.59,2.6C11.37,1.81 12.63,1.81 13.41,2.6L21.4,10.59C22.19,11.37 22.19,12.63 21.4,13.41L13.41,21.4C12.63,22.19 11.37,22.19 10.59,21.4L2.6,13.41C1.81,12.63 1.81,11.37 2.6,10.59Z"></path></svg><!----></a></li></ul></header><!----> <!--[--><section><header class="major"><h1 style="font-size: 3em;">Defining Entities</h1></header> <p>To create a new type of data object in Nymph, you extend the <code>Entity</code> class. This is equivalent to creating a new table in a relational database.
-    If you are going to use the class on the client side, you also need to create
-    a corresponding client class. Below are two examples, one for Node.js, and one
-    for the client. A more in depth explanation follows the examples.</p> <div><div style="text-align: end;">Extending Entity in Node.js</div> <!--[--><pre data-language="typescript" style="overflow-x: var(--overflow-x, auto); overflow-y: var(--overflow-y, auto); border-radius: var(--border-radius, 0); width: var(--width, auto); max-width: var(--max-width, none);" class="svelte-167dipq"><code class="hljs"><!--[0--><!----><span class="hljs-keyword">import</span> {
-  <span class="hljs-title class_">Entity</span>,
-  <span class="hljs-title class_">EntityUniqueConstraintError</span>,
-  <span class="hljs-title class_">HttpError</span>,
-  nymphValibotProps,
-  sendStateToClient,
-  <span class="hljs-keyword">type</span> <span class="hljs-title class_">EntityConstructor</span>,
-} <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;@nymphjs/nymph&#x27;</span>;
-<span class="hljs-keyword">import</span> { enforceTilmeld, tilmeldValibotProps } <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;@nymphjs/tilmeld&#x27;</span>;
-<span class="hljs-keyword">import</span> * <span class="hljs-keyword">as</span> v <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;valibot&#x27;</span>;
-
-<span class="hljs-comment">// Let&#x27;s define a schema for our entity data.</span>
-<span class="hljs-keyword">const</span> <span class="hljs-title class_">TodoSchema</span> = v.<span class="hljs-title function_">strictObject</span>({
-  <span class="hljs-comment">// This adds the guid, dates, and tags.</span>
-  ...nymphValibotProps,
-  <span class="hljs-comment">// This adds the user, group, access levels, and access control lists.</span>
-  ...tilmeldValibotProps,
-
-  <span class="hljs-comment">// Then we define our own data schema.</span>
-  <span class="hljs-attr">name</span>: v.<span class="hljs-title function_">pipe</span>(v.<span class="hljs-title function_">string</span>(), v.<span class="hljs-title function_">nonEmpty</span>()),
-  <span class="hljs-attr">done</span>: v.<span class="hljs-title function_">boolean</span>(),
-});
-
-<span class="hljs-comment">// Infer the type, leaving out the guid, dates, and tags, which are already</span>
-<span class="hljs-comment">// defined on the Entity class.</span>
-<span class="hljs-keyword">type</span> <span class="hljs-title class_">TodoData</span> = <span class="hljs-title class_">Omit</span>&lt;
-  v.<span class="hljs-property">InferInput</span>&lt;<span class="hljs-keyword">typeof</span> <span class="hljs-title class_">TodoSchema</span>&gt;,
-  <span class="hljs-keyword">keyof</span> <span class="hljs-keyword">typeof</span> nymphValibotProps
-&gt;;
-
-<span class="hljs-keyword">export</span> <span class="hljs-keyword">interface</span> <span class="hljs-title class_">Todo</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_">TodoData</span> {}
-
-<span class="hljs-keyword">export</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">Todo</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_ inherited__">Entity</span>&lt;<span class="hljs-title class_">TodoData</span>&gt; {
-  <span class="hljs-comment">// The ETYPE determines which table(s) the data is stored in.</span>
-  <span class="hljs-keyword">static</span> <span class="hljs-variable constant_">ETYPE</span> = <span class="hljs-string">&#x27;todo&#x27;</span>;
-  <span class="hljs-comment">// The class lets Nymph map entities in the DB and client to their classes.</span>
-  <span class="hljs-keyword">static</span> <span class="hljs-keyword">class</span> = <span class="hljs-string">&#x27;Todo&#x27;</span>;
-
-  <span class="hljs-comment">// Let the client use the $archive method.</span>
-  <span class="hljs-keyword">protected</span> $clientEnabledMethods = [<span class="hljs-string">&#x27;$archive&#x27;</span>];
-  <span class="hljs-comment">// And let the client update the proper data.</span>
-  <span class="hljs-keyword">protected</span> $allowlistData? = [<span class="hljs-string">&#x27;name&#x27;</span>, <span class="hljs-string">&#x27;done&#x27;</span>];
-  <span class="hljs-comment">// Don&#x27;t let the client modify any tags.</span>
-  <span class="hljs-keyword">protected</span> $allowlistTags? = [];
-
-  <span class="hljs-title function_">constructor</span>(<span class="hljs-params"></span>) {
-    <span class="hljs-variable language_">super</span>();
-
-    <span class="hljs-comment">// Data defaults.</span>
-    <span class="hljs-variable language_">this</span>.<span class="hljs-property">name</span> = <span class="hljs-string">&#x27;&#x27;</span>;
-    <span class="hljs-variable language_">this</span>.<span class="hljs-property">done</span> = <span class="hljs-literal">false</span>;
-  }
-
-  <span class="hljs-keyword">async</span> $getUniques() {
-    <span class="hljs-comment">// Make sure this isn&#x27;t a duplicate Todo for this user.</span>
-    <span class="hljs-keyword">return</span> [<span class="hljs-string">`<span class="hljs-subst">${<span class="hljs-variable language_">this</span>.user?.guid}</span>:<span class="hljs-subst">${<span class="hljs-variable language_">this</span>.name}</span>`</span>];
-  }
-
-  <span class="hljs-comment">// Since this method modifies the entity&#x27;s data, send the state to the client</span>
-  <span class="hljs-comment">// after the method runs.</span>
-  <span class="hljs-meta">@sendStateToClient</span>
-  <span class="hljs-keyword">async</span> $archive() {
-    <span class="hljs-keyword">if</span> (<span class="hljs-variable language_">this</span>.$hasTag(<span class="hljs-string">&#x27;archived&#x27;</span>)) {
-      <span class="hljs-keyword">return</span>;
-    }
-    <span class="hljs-variable language_">this</span>.$addTag(<span class="hljs-string">&#x27;archived&#x27;</span>);
-    <span class="hljs-keyword">await</span> <span class="hljs-variable language_">this</span>.$save();
-  }
-
-  <span class="hljs-keyword">public</span> <span class="hljs-keyword">async</span> $validate() {
-    <span class="hljs-comment">// This returns a plain object, which can be used to validate the entity&#x27;s</span>
-    <span class="hljs-comment">// complete data, including guid, dates, and tags.</span>
-    <span class="hljs-keyword">const</span> obj = <span class="hljs-variable language_">this</span>.$getValidatable();
-    <span class="hljs-keyword">try</span> {
-      v.<span class="hljs-title function_">parse</span>(<span class="hljs-title class_">TodoSchema</span>, obj);
-    } <span class="hljs-keyword">catch</span> (<span class="hljs-attr">e</span>: <span class="hljs-built_in">any</span>) {
-      <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">HttpError</span>(
-        <span class="hljs-string">`Invalid <span class="hljs-subst">${(<span class="hljs-variable language_">this</span>.constructor <span class="hljs-keyword">as</span> EntityConstructor).<span class="hljs-keyword">class</span>}</span>: `</span> +
-          (e <span class="hljs-keyword">instanceof</span> v.<span class="hljs-property">ValiError</span>
-            ? <span class="hljs-title class_">Object</span>.<span class="hljs-title function_">entries</span>(v.<span class="hljs-title function_">flatten</span>(e.<span class="hljs-property">issues</span>).<span class="hljs-property">nested</span> || {})
-                .<span class="hljs-title function_">map</span>(<span class="hljs-function">(<span class="hljs-params">[field, messages]</span>) =&gt;</span> <span class="hljs-string">`&quot;<span class="hljs-subst">${field}</span>&quot;: <span class="hljs-subst">${messages}</span>`</span>)
-                .<span class="hljs-title function_">join</span>(<span class="hljs-string">&#x27;, &#x27;</span>)
-            : e?.<span class="hljs-property">message</span>),
-        <span class="hljs-number">400</span>,
-      );
-    }
-  }
-
-  <span class="hljs-keyword">async</span> $save() {
-    <span class="hljs-keyword">const</span> tilmeld = <span class="hljs-title function_">enforceTilmeld</span>(<span class="hljs-variable language_">this</span>);
-    <span class="hljs-keyword">if</span> (!tilmeld.<span class="hljs-title function_">gatekeeper</span>()) {
-      <span class="hljs-comment">// Only allow logged in users to save.</span>
-      <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Error</span>(<span class="hljs-string">&#x27;You are not logged in.&#x27;</span>);
-    }
-
-    <span class="hljs-comment">// Validate the entity&#x27;s data.</span>
-    <span class="hljs-keyword">await</span> <span class="hljs-variable language_">this</span>.$validate();
-
-    <span class="hljs-keyword">try</span> {
-      <span class="hljs-keyword">await</span> <span class="hljs-variable language_">super</span>.$save();
-    } <span class="hljs-keyword">catch</span> (<span class="hljs-attr">e</span>: <span class="hljs-built_in">any</span>) {
-      <span class="hljs-keyword">if</span> (e <span class="hljs-keyword">instanceof</span> <span class="hljs-title class_">EntityUniqueConstraintError</span>) {
-        <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Error</span>(<span class="hljs-string">&#x27;There is already a todo for that.&#x27;</span>);
-      }
-      <span class="hljs-keyword">throw</span> e;
-    }
-  }
-}
-
-<span class="hljs-comment">// Elsewhere, after initializing Nymph.</span>
-<span class="hljs-keyword">import</span> { <span class="hljs-title class_">Todo</span> <span class="hljs-keyword">as</span> <span class="hljs-title class_">TodoClass</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;./Todo.js&#x27;</span>;
-<span class="hljs-comment">// It is important to use the Todo class returned by addEntityClass (or</span>
-<span class="hljs-comment">// getEntityClass) because it has a reference to the instance of Nymph.</span>
-<span class="hljs-keyword">const</span> <span class="hljs-title class_">Todo</span> = nymph.<span class="hljs-title function_">addEntityClass</span>(<span class="hljs-title class_">TodoClass</span>);<!----><!--]--></code></pre><!--]--><!----></div> <div><div style="text-align: end;">Extending Entity in the Client</div> <!--[--><pre data-language="typescript" style="overflow-x: var(--overflow-x, auto); overflow-y: var(--overflow-y, auto); border-radius: var(--border-radius, 0); width: var(--width, auto); max-width: var(--max-width, none);" class="svelte-167dipq"><code class="hljs"><!--[0--><!----><span class="hljs-keyword">import</span> { <span class="hljs-title class_">Entity</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;@nymphjs/client&#x27;</span>;
-
-<span class="hljs-keyword">export</span> <span class="hljs-keyword">interface</span> <span class="hljs-title class_">TodoData</span> {
-  <span class="hljs-attr">name</span>: <span class="hljs-built_in">string</span>;
-  <span class="hljs-attr">done</span>: <span class="hljs-built_in">boolean</span>;
-}
-
-<span class="hljs-keyword">export</span> <span class="hljs-keyword">interface</span> <span class="hljs-title class_">Todo</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_">TodoData</span> {}
-
-<span class="hljs-keyword">export</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">Todo</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_ inherited__">Entity</span>&lt;<span class="hljs-title class_">TodoData</span>&gt; {
-  <span class="hljs-comment">// The name of the server class. It must match.</span>
-  <span class="hljs-keyword">static</span> <span class="hljs-keyword">class</span> = <span class="hljs-string">&#x27;Todo&#x27;</span>;
-
-  <span class="hljs-title function_">constructor</span>(<span class="hljs-params"></span>) {
-    <span class="hljs-variable language_">super</span>();
-
-    <span class="hljs-comment">// Data defaults.</span>
-    <span class="hljs-variable language_">this</span>.<span class="hljs-property">name</span> = <span class="hljs-string">&#x27;&#x27;</span>;
-    <span class="hljs-variable language_">this</span>.<span class="hljs-property">done</span> = <span class="hljs-literal">false</span>;
-    <span class="hljs-comment">// Defining the defaults causes them to be marked dirty. Since they&#x27;re not,</span>
-    <span class="hljs-comment">// we can mark the whole entity as clean.</span>
-    <span class="hljs-variable language_">this</span>.$markClean();
-  }
-
-  <span class="hljs-keyword">async</span> $archive(): <span class="hljs-title class_">Promise</span>&lt;<span class="hljs-built_in">void</span>&gt; {
-    <span class="hljs-comment">// Since this method modifies the entity&#x27;s data, pull the state from the</span>
-    <span class="hljs-comment">// server after the method runs.</span>
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">await</span> <span class="hljs-variable language_">this</span>.$serverCall(<span class="hljs-string">&#x27;$archive&#x27;</span>, [], { <span class="hljs-attr">pullState</span>: <span class="hljs-literal">true</span> });
-  }
-}
-
-<span class="hljs-comment">// Elsewhere, after initializing Nymph.</span>
-<span class="hljs-keyword">import</span> { <span class="hljs-title class_">Todo</span> <span class="hljs-keyword">as</span> <span class="hljs-title class_">TodoClass</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;./Todo.js&#x27;</span>;
-<span class="hljs-comment">// It is important to use the Todo class returned by addEntityClass (or</span>
-<span class="hljs-comment">// getEntityClass) because it has a reference to the instance of Nymph.</span>
-<span class="hljs-keyword">const</span> <span class="hljs-title class_">Todo</span> = nymph.<span class="hljs-title function_">addEntityClass</span>(<span class="hljs-title class_">TodoClass</span>);<!----><!--]--></code></pre><!--]--><!----></div> <p>In both cases, defaults are set in the constructor (the <code>done</code> property is set to false and the <code>name</code> property is set to an
-    empty string). In the client, after you do this, you can mark the entity as
-    clean using <code>$markClean</code> to prevent <code>$isDirty</code> from returning
-    true on brand new entities with default data.</p> <p>When using Nymph from within an entity's methods, there is an instance of
-    Nymph available in <code>this.$nymph</code> (or <code>this.nymph</code> in static methods). In Node.js, these instances will
-    know which user is logged in and add appropriate permission checks, and will
-    maintain a persistent DB connection during a transaction. On the client,
-    these instances will know how to communicate with the configured REST
-    server. Basically, you have to use these instances. You can also use <code>this.$nymph.getEntityClass</code> and <code>this.nymph.getEntityClass</code> to get the right class for calling
-    static methods.</p> <p>In Node.js, the etype is set to <code>"todo"</code>. The etype of an entity
-    determines which table(s) the entity will be placed in. When you search for
-    an entity, you give Nymph a class. Nymph will use that class' etype to
-    determine where to perform the search. If you don't provide a class, the <code>Entity</code> class and the "entity" etype will be used.</p> <p>The <code>$clientEnabledMethods</code> property and the <code>clientEnabledStaticMethods</code> static property in Node.js determine which methods and static methods can be called
-    from the client using <code>$serverCall</code> and <code>serverCallStatic</code>. In the client class, the <code>$serverCall('$archive', ...</code> statement takes advantage of this feature.
-    You can optionally push state to the server and pull state to the client by using
-    the decorators and options for the method. Remember that when you accept state
-    from the client, it could be malicious.</p> <p>You can define a <code>$updateDataProtection()</code> method on your entity. You can then call this method from the <code>constructor()</code> and the <code>$putData()</code> method to update the security related
-    instance properties, <code>$privateData</code>, <code>$protectedData</code>, <code>$allowlistData</code>, <code>$protectedTags</code>, <code>$allowlistTags</code>, and <code>$clientEnabledMethods</code>, based
-    on the currently logged in user.</p> <p>To geth the currently logged in user, you can use <code>enforceTilmeld(this)</code> to get the Tilmeld instance, then <code>tilmeld.currentUser</code>. In the
-    client, you would use <code>await User.current()</code> instead, since there is
-    no Tilmeld instance.</p> <p>On both the Node.js class and the client class, the class name is set in the <code>class</code> static property. This class name should match on each side. It is how Nymph
-    maps the client class to the Node.js class and vice versa.</p> <p>Nymph provides a mechanism to ensure uniqueness among entities. Any strings
-    returned by the <code>$getUniques</code> method will have a uniqueness
-    constraint enforced by the database across this entity's etype. The <code>Todo</code> class returns a string containing both the user's GUID and
-    the todo name. This ensures that the user can't have two todos with the same
-    name. The <code>$save</code> method checks for a thrown <code>EntityUniqueConstraintError</code> when calling the super class' <code>$save</code>.</p> <p>Finally, in Node.js, the <code>Todo</code> class validates all of its data
-    in the <code>$save</code> method using <a href="https://valibot.dev/" target="_blank" rel="noreferrer">Valibot</a>.
-    Without this validation, a malicious user could send invalid data types or
-    even megabytes worth of data in an entity. Any validation library should
-    support validation in Nymph using the <code>$getValidatable</code> method,
-    but Nymph and Tilmeld provide Valibot properties for common entity data. The <code>$allowlistData</code> property will ensure no extra properties are set.</p> <p style="font-size: smaller;"><strong>Caution:</strong> When changing an entity's class name, any entities referencing
-    it must be resaved after setting the reference again using the new class name.</p></section> <section class="page-steps"><a href="../../user-guide/entity-class" class="button" style="margin: .5em;">Previous: Entity Class</a> <a href="../../user-guide/uids" class="button" style="margin: .5em;">Next: UIDs</a></section><!--]--><!----> <footer id="footer"><p class="copyright">© SciActive Inc. All rights reserved. Design by: <a href="https://html5up.net">HTML5 UP</a>.</p></footer></div></div>  <div id="sidebar" role="navigation"><div class="inner"><section id="top-panel" class="alt"><div class="title"><img class="logo" src="../../images/web-logo.png" alt="SciActive"/> <span class="name">SciActive</span></div></section> <nav id="menu"><ul><li><a href="../../">Homepage</a></li> <li><span class="opener static">User Guide</span> <ul><li><a href="../../user-guide/introduction">Introduction</a></li> <li><a href="../../user-guide/creating-entities">Creating Entities</a></li> <li><a href="../../user-guide/entity-querying">Entity Querying</a></li> <li><a href="../../user-guide/subscribing-to-queries">Subscribing to Queries</a></li> <li><a href="../../user-guide/entity-class">Entity Class</a></li> <li><a href="../../user-guide/defining-entities">Defining Entities</a></li> <li><a href="../../user-guide/uids">UIDs</a></li> <li><a href="../../user-guide/transactions">Transactions</a></li> <li><a href="../../user-guide/full-text-search">Full Text Search</a></li> <li><a href="../../user-guide/export-and-import">Export and Import</a></li></ul></li> <li><span class="opener static">Packages</span> <ul><li><a href="../../packages/nymph">Nymph</a></li> <li><a href="../../packages/driver-mysql">MySQL Driver</a></li> <li><a href="../../packages/driver-postgresql">PostgreSQL Driver</a></li> <li><a href="../../packages/driver-sqlite3">SQLite3 Driver</a></li> <li><a href="../../packages/server">REST Server</a></li> <li><a href="../../packages/pubsub">PubSub Server</a></li> <li><a href="../../packages/client">Client</a></li> <li><a href="../../packages/tilmeld">Tilmeld</a></li> <li><a href="../../packages/tilmeld-client">Tilmeld Client</a></li> <li><a href="../../packages/tilmeld-components">Tilmeld Components</a></li> <li><a href="../../packages/tilmeld-setup">Tilmeld Setup</a></li> <li><a href="../../packages/sorter">Entity Sorter</a></li> <li><a href="../../packages/query-parser">Query Parser</a></li> <li><a href="../../packages/guid">GUID / Unique Code Generator</a></li></ul></li></ul></nav> <section><header class="major"><h2>Get in touch</h2></header> <p>Nymph.js is a product of SciActive Inc. You can contact SciActive by
-        email or post, or follow on Mastodon.</p> <ul class="contact"><li class="icon"><svg style="width: 24px; height: 24px; vertical-align: middle;" viewBox="0 0 24 24"><path fill="currentColor" d="M20.94,14C20.66,15.41 18.5,16.96 15.97,17.26C14.66,17.41 13.37,17.56 12,17.5C9.75,17.39 8,16.96 8,16.96V17.58C8.32,19.8 10.22,19.93 12.03,20C13.85,20.05 15.47,19.54 15.47,19.54L15.55,21.19C15.55,21.19 14.27,21.87 12,22C10.75,22.07 9.19,21.97 7.38,21.5C3.46,20.45 2.78,16.26 2.68,12L2.67,8.57C2.67,4.23 5.5,2.96 5.5,2.96C6.95,2.3 9.41,2 11.97,2H12.03C14.59,2 17.05,2.3 18.5,2.96C18.5,2.96 21.33,4.23 21.33,8.57C21.33,8.57 21.37,11.78 20.94,14M18,8.91C18,7.83 17.7,7 17.15,6.35C16.59,5.72 15.85,5.39 14.92,5.39C13.86,5.39 13.05,5.8 12.5,6.62L12,7.5L11.5,6.62C10.94,5.8 10.14,5.39 9.07,5.39C8.15,5.39 7.41,5.72 6.84,6.35C6.29,7 6,7.83 6,8.91V14.17H8.1V9.06C8.1,8 8.55,7.44 9.46,7.44C10.46,7.44 10.96,8.09 10.96,9.37V12.16H13.03V9.37C13.03,8.09 13.53,7.44 14.54,7.44C15.44,7.44 15.89,8 15.89,9.06V14.17H18V8.91Z"></path></svg><!----> <a href="https://port87.social/@hperrin" target="_blank" rel="noreferrer">@hperrin@port87.social on Mastodon</a></li> <li class="icon"><svg style="width: 24px; height: 24px; vertical-align: middle;" viewBox="0 0 24 24"><path fill="currentColor" d="M20,8L12,13L4,8V6L12,11L20,6M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4Z"></path></svg><!----> <a href="mailto:someone@example.com">(loading...)</a></li> <li class="icon"><svg style="width: 24px; height: 24px; vertical-align: middle;" viewBox="0 0 24 24"><path fill="currentColor" d="M12,11.5A2.5,2.5 0 0,1 9.5,9A2.5,2.5 0 0,1 12,6.5A2.5,2.5 0 0,1 14.5,9A2.5,2.5 0 0,1 12,11.5M12,2A7,7 0 0,0 5,9C5,14.25 12,22 12,22C12,22 19,14.25 19,9A7,7 0 0,0 12,2Z"></path></svg><!----> SciActive Inc<br/> 310 S Twin Oaks Valley Rd #107<br/> PMB 422<br/> San Marcos, CA 92078</li></ul></section></div> <!--[-1--><!--]--></div><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+    <!--[--><!--[--><!--[0--><!--[--><div id="main" tabindex="0" role="button"><div class="inner"><header id="header"><div class="logo"><a href="../../" class="logo"><strong style="color: var(--nymph-indigo);">Nymph<span style="color: var(--nymph-teal);">.js</span></strong></a></div> <ul class="icons"><li><a href="https://port87.social/@hperrin" target="_blank" rel="noreferrer" class="icon brands" title="Mastodon"><svg style="width: 24px; height: 24px; vertical-align: middle;" viewBox="0 0 24 24"><path fill="currentColor" d="M20.94,14C20.66,15.41 18.5,16.96 15.97,17.26C14.66,17.41 13.37,17.56 12,17.5C9.75,17.39 8,16.96 8,16.96V17.58C8.32,19.8 10.22,19.93 12.03,20C13.85,20.05 15.47,19.54 15.47,19.54L15.55,21.19C15.55,21.19 14.27,21.87 12,22C10.75,22.07 9.19,21.97 7.38,21.5C3.46,20.45 2.78,16.26 2.68,12L2.67,8.57C2.67,4.23 5.5,2.96 5.5,2.96C6.95,2.3 9.41,2 11.97,2H12.03C14.59,2 17.05,2.3 18.5,2.96C18.5,2.96 21.33,4.23 21.33,8.57C21.33,8.57 21.37,11.78 20.94,14M18,8.91C18,7.83 17.7,7 17.15,6.35C16.59,5.72 15.85,5.39 14.92,5.39C13.86,5.39 13.05,5.8 12.5,6.62L12,7.5L11.5,6.62C10.94,5.8 10.14,5.39 9.07,5.39C8.15,5.39 7.41,5.72 6.84,6.35C6.29,7 6,7.83 6,8.91V14.17H8.1V9.06C8.1,8 8.55,7.44 9.46,7.44C10.46,7.44 10.96,8.09 10.96,9.37V12.16H13.03V9.37C13.03,8.09 13.53,7.44 14.54,7.44C15.44,7.44 15.89,8 15.89,9.06V14.17H18V8.91Z"></path></svg><!----></a></li> <li><a href="https://forge.sciactive.com/sciactive/nymphjs" target="_blank" rel="noreferrer" class="icon brands" title="Repo"><svg style="width: 24px; height: 24px; vertical-align: middle;" viewBox="0 0 24 24"><path fill="currentColor" d="M2.6,10.59L8.38,4.8L10.07,6.5C9.83,7.35 10.22,8.28 11,8.73V14.27C10.4,14.61 10,15.26 10,16A2,2 0 0,0 12,18A2,2 0 0,0 14,16C14,15.26 13.6,14.61 13,14.27V9.41L15.07,11.5C15,11.65 15,11.82 15,12A2,2 0 0,0 17,14A2,2 0 0,0 19,12A2,2 0 0,0 17,10C16.82,10 16.65,10 16.5,10.07L13.93,7.5C14.19,6.57 13.71,5.55 12.78,5.16C12.35,5 11.9,4.96 11.5,5.07L9.8,3.38L10.59,2.6C11.37,1.81 12.63,1.81 13.41,2.6L21.4,10.59C22.19,11.37 22.19,12.63 21.4,13.41L13.41,21.4C12.63,22.19 11.37,22.19 10.59,21.4L2.6,13.41C1.81,12.63 1.81,11.37 2.6,10.59Z"></path></svg><!----></a></li></ul></header><!----> <!--[--><!--[-1--><!--[--><section><!--[0--><header class="major"><h1 style="font-size: 3em;"><!---->Defining Entities<!----></h1></header><!--]--><!----><p>To create a new type of data object in Nymph, you extend the <code>Entity</code> class. This is equivalent to creating a new table in a relational database. If you are going to use the class on the client side, you also need to create a corresponding client class. Below are two examples, one for Node.js, and one for the client. A more in depth explanation follows the examples.</p><div class="code-block" data-language="ts"><!--[0--><div class="code-block-title">Extending Entity in Node.js</div><!--]--> <div class="code-block-body"><!--[0--><div class="code-block-actions"><span class="code-block-status" role="status"></span> <button type="button" class="code-block-copy" aria-label="Copy code of Extending Entity in Node.js">Copy</button></div><!--]--> <pre class="twinkleplop language-ts" data-language="ts"><code><span class="l"><span class="tok keyword">import</span> <span class="tok punctuation">{</span></span>
+<span class="l">  <span class="tok identifier">Entity</span><span class="tok punctuation">,</span></span>
+<span class="l">  <span class="tok identifier">EntityUniqueConstraintError</span><span class="tok punctuation">,</span></span>
+<span class="l">  <span class="tok identifier">HttpError</span><span class="tok punctuation">,</span></span>
+<span class="l">  <span class="tok identifier">nymphValibotProps</span><span class="tok punctuation">,</span></span>
+<span class="l">  <span class="tok identifier">sendStateToClient</span><span class="tok punctuation">,</span></span>
+<span class="l">  <span class="tok keyword">type</span> <span class="tok identifier">EntityConstructor</span><span class="tok punctuation">,</span></span>
+<span class="l"><span class="tok punctuation">}</span> <span class="tok keyword">from</span> <span class="tok string">'@nymphjs/nymph'</span><span class="tok punctuation">;</span></span>
+<span class="l"><span class="tok keyword">import</span> <span class="tok punctuation">{</span> <span class="tok identifier">enforceTilmeld</span><span class="tok punctuation">,</span> <span class="tok identifier">tilmeldValibotProps</span> <span class="tok punctuation">}</span> <span class="tok keyword">from</span> <span class="tok string">'@nymphjs/tilmeld'</span><span class="tok punctuation">;</span></span>
+<span class="l"><span class="tok keyword">import</span> <span class="tok constant">*</span> <span class="tok keyword">as</span> <span class="tok namespace">v</span> <span class="tok keyword">from</span> <span class="tok string">'valibot'</span><span class="tok punctuation">;</span></span>
+<span class="l"></span>
+<span class="l"><span class="tok comment">// Let's define a schema for our entity data.</span></span>
+<span class="l"><span class="tok keyword">const</span> <span class="tok constant">TodoSchema</span> <span class="tok operator">=</span> <span class="tok identifier">v</span><span class="tok punctuation">.</span><span class="tok function">strictObject</span><span class="tok punctuation">({</span></span>
+<span class="l">  <span class="tok comment">// This adds the guid, dates, and tags.</span></span>
+<span class="l">  <span class="tok operator">...</span><span class="tok identifier">nymphValibotProps</span><span class="tok punctuation">,</span></span>
+<span class="l">  <span class="tok comment">// This adds the user, group, access levels, and access control lists.</span></span>
+<span class="l">  <span class="tok operator">...</span><span class="tok identifier">tilmeldValibotProps</span><span class="tok punctuation">,</span></span>
+<span class="l"></span>
+<span class="l">  <span class="tok comment">// Then we define our own data schema.</span></span>
+<span class="l">  <span class="tok property">name</span><span class="tok punctuation">:</span> <span class="tok identifier">v</span><span class="tok punctuation">.</span><span class="tok function">pipe</span><span class="tok punctuation">(</span><span class="tok identifier">v</span><span class="tok punctuation">.</span><span class="tok function">string</span><span class="tok punctuation">(),</span> <span class="tok identifier">v</span><span class="tok punctuation">.</span><span class="tok function">nonEmpty</span><span class="tok punctuation">()),</span></span>
+<span class="l">  <span class="tok property">done</span><span class="tok punctuation">:</span> <span class="tok identifier">v</span><span class="tok punctuation">.</span><span class="tok function">boolean</span><span class="tok punctuation">(),</span></span>
+<span class="l"><span class="tok punctuation">});</span></span>
+<span class="l"></span>
+<span class="l"><span class="tok comment">// Infer the type, leaving out the guid, dates, and tags, which are already</span></span>
+<span class="l"><span class="tok comment">// defined on the Entity class.</span></span>
+<span class="l"><span class="tok keyword">type</span> <span class="tok type">TodoData</span> <span class="tok operator">=</span> <span class="tok type">Omit</span><span class="tok punctuation">&lt;</span></span>
+<span class="l">  <span class="tok type">v</span><span class="tok punctuation">.</span><span class="tok type">InferInput</span><span class="tok punctuation">&lt;</span><span class="tok keyword">typeof</span> <span class="tok type">TodoSchema</span><span class="tok punctuation">>,</span></span>
+<span class="l">  <span class="tok keyword">keyof</span> <span class="tok keyword">typeof</span> <span class="tok type">nymphValibotProps</span></span>
+<span class="l"><span class="tok punctuation">>;</span></span>
+<span class="l"></span>
+<span class="l"><span class="tok keyword">export</span> <span class="tok keyword">interface</span> <span class="tok class_name">Todo</span> <span class="tok keyword">extends</span> <span class="tok class_name">TodoData</span> <span class="tok punctuation">{}</span></span>
+<span class="l"></span>
+<span class="l"><span class="tok keyword">export</span> <span class="tok keyword">class</span> <span class="tok class_name">Todo</span> <span class="tok keyword">extends</span> <span class="tok class_name">Entity</span><span class="tok punctuation">&lt;</span><span class="tok type">TodoData</span><span class="tok punctuation">></span> <span class="tok punctuation">{</span></span>
+<span class="l">  <span class="tok comment">// The ETYPE determines which table(s) the data is stored in.</span></span>
+<span class="l">  <span class="tok keyword">static</span> <span class="tok constant">ETYPE</span> <span class="tok operator">=</span> <span class="tok string">'todo'</span><span class="tok punctuation">;</span></span>
+<span class="l">  <span class="tok comment">// The class lets Nymph map entities in the DB and client to their classes.</span></span>
+<span class="l">  <span class="tok keyword">static</span> <span class="tok keyword">class</span> <span class="tok operator">=</span> <span class="tok string">'Todo'</span><span class="tok punctuation">;</span></span>
+<span class="l"></span>
+<span class="l">  <span class="tok comment">// Let the client use the $archive method.</span></span>
+<span class="l">  <span class="tok keyword">protected</span> <span class="tok identifier">$clientEnabledMethods</span> <span class="tok operator">=</span> <span class="tok punctuation">[</span><span class="tok string">'$archive'</span><span class="tok punctuation">];</span></span>
+<span class="l">  <span class="tok comment">// And let the client update the proper data.</span></span>
+<span class="l">  <span class="tok keyword">protected</span> <span class="tok identifier">$allowlistData</span><span class="tok operator">?</span> <span class="tok operator">=</span> <span class="tok punctuation">[</span><span class="tok string">'name'</span><span class="tok punctuation">,</span> <span class="tok string">'done'</span><span class="tok punctuation">];</span></span>
+<span class="l">  <span class="tok comment">// Don't let the client modify any tags.</span></span>
+<span class="l">  <span class="tok keyword">protected</span> <span class="tok identifier">$allowlistTags</span><span class="tok operator">?</span> <span class="tok operator">=</span> <span class="tok punctuation">[];</span></span>
+<span class="l"></span>
+<span class="l">  <span class="tok function">constructor</span><span class="tok punctuation">()</span> <span class="tok punctuation">{</span></span>
+<span class="l">    <span class="tok keyword">super</span><span class="tok punctuation">();</span></span>
+<span class="l"></span>
+<span class="l">    <span class="tok comment">// Data defaults.</span></span>
+<span class="l">    <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">name</span> <span class="tok operator">=</span> <span class="tok string">''</span><span class="tok punctuation">;</span></span>
+<span class="l">    <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">done</span> <span class="tok operator">=</span> <span class="tok boolean">false</span><span class="tok punctuation">;</span></span>
+<span class="l">  <span class="tok punctuation">}</span></span>
+<span class="l"></span>
+<span class="l">  <span class="tok keyword">async</span> <span class="tok function">$getUniques</span><span class="tok punctuation">()</span> <span class="tok punctuation">{</span></span>
+<span class="l">    <span class="tok comment">// Make sure this isn't a duplicate Todo for this user.</span></span>
+<span class="l">    <span class="tok keyword">return</span> <span class="tok punctuation">[</span><span class="tok template">`</span><span class="tok punctuation">${</span><span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">user</span><span class="tok operator">?.</span><span class="tok identifier">guid</span><span class="tok punctuation">}</span><span class="tok template">:</span><span class="tok punctuation">${</span><span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">name</span><span class="tok punctuation">}</span><span class="tok template">`</span><span class="tok punctuation">];</span></span>
+<span class="l">  <span class="tok punctuation">}</span></span>
+<span class="l"></span>
+<span class="l">  <span class="tok comment">// Since this method modifies the entity's data, send the state to the client</span></span>
+<span class="l">  <span class="tok comment">// after the method runs.</span></span>
+<span class="l">  <span class="tok decorator">@sendStateToClient</span></span>
+<span class="l">  <span class="tok keyword">async</span> <span class="tok function">$archive</span><span class="tok punctuation">()</span> <span class="tok punctuation">{</span></span>
+<span class="l">    <span class="tok keyword">if</span> <span class="tok punctuation">(</span><span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok function">$hasTag</span><span class="tok punctuation">(</span><span class="tok string">'archived'</span><span class="tok punctuation">))</span> <span class="tok punctuation">{</span></span>
+<span class="l">      <span class="tok keyword">return</span><span class="tok punctuation">;</span></span>
+<span class="l">    <span class="tok punctuation">}</span></span>
+<span class="l">    <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok function">$addTag</span><span class="tok punctuation">(</span><span class="tok string">'archived'</span><span class="tok punctuation">);</span></span>
+<span class="l">    <span class="tok keyword">await</span> <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok function">$save</span><span class="tok punctuation">();</span></span>
+<span class="l">  <span class="tok punctuation">}</span></span>
+<span class="l"></span>
+<span class="l">  <span class="tok keyword">public</span> <span class="tok keyword">async</span> <span class="tok function">$validate</span><span class="tok punctuation">()</span> <span class="tok punctuation">{</span></span>
+<span class="l">    <span class="tok comment">// This returns a plain object, which can be used to validate the entity's</span></span>
+<span class="l">    <span class="tok comment">// complete data, including guid, dates, and tags.</span></span>
+<span class="l">    <span class="tok keyword">const</span> <span class="tok constant">obj</span> <span class="tok operator">=</span> <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok function">$getValidatable</span><span class="tok punctuation">();</span></span>
+<span class="l">    <span class="tok keyword">try</span> <span class="tok punctuation">{</span></span>
+<span class="l">      <span class="tok identifier">v</span><span class="tok punctuation">.</span><span class="tok function">parse</span><span class="tok punctuation">(</span><span class="tok identifier">TodoSchema</span><span class="tok punctuation">,</span> <span class="tok identifier">obj</span><span class="tok punctuation">);</span></span>
+<span class="l">    <span class="tok punctuation">}</span> <span class="tok keyword">catch</span> <span class="tok punctuation">(</span><span class="tok identifier">e</span><span class="tok punctuation">:</span> <span class="tok type">any</span><span class="tok punctuation">)</span> <span class="tok punctuation">{</span></span>
+<span class="l">      <span class="tok keyword">throw</span> <span class="tok keyword">new</span> <span class="tok class_name">HttpError</span><span class="tok punctuation">(</span></span>
+<span class="l">        <span class="tok template">`Invalid </span><span class="tok punctuation">${(</span><span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">constructor</span> <span class="tok keyword">as</span> <span class="tok type">EntityConstructor</span><span class="tok punctuation">).</span><span class="tok identifier">class</span><span class="tok punctuation">}</span><span class="tok template">: `</span> <span class="tok operator">+</span></span>
+<span class="l">          <span class="tok punctuation">(</span><span class="tok identifier">e</span> <span class="tok keyword">instanceof</span> <span class="tok identifier">v</span><span class="tok punctuation">.</span><span class="tok class_name">ValiError</span></span>
+<span class="l">            <span class="tok operator">?</span> <span class="tok identifier">Object</span><span class="tok punctuation">.</span><span class="tok function">entries</span><span class="tok punctuation">(</span><span class="tok identifier">v</span><span class="tok punctuation">.</span><span class="tok function">flatten</span><span class="tok punctuation">(</span><span class="tok identifier">e</span><span class="tok punctuation">.</span><span class="tok identifier">issues</span><span class="tok punctuation">).</span><span class="tok identifier">nested</span> <span class="tok operator">||</span> <span class="tok punctuation">{})</span></span>
+<span class="l">                <span class="tok punctuation">.</span><span class="tok function">map</span><span class="tok punctuation">(([</span><span class="tok identifier">field</span><span class="tok punctuation">,</span> <span class="tok identifier">messages</span><span class="tok punctuation">])</span> <span class="tok operator">=></span> <span class="tok template">`"</span><span class="tok punctuation">${</span><span class="tok identifier">field</span><span class="tok punctuation">}</span><span class="tok template">": </span><span class="tok punctuation">${</span><span class="tok identifier">messages</span><span class="tok punctuation">}</span><span class="tok template">`</span><span class="tok punctuation">)</span></span>
+<span class="l">                <span class="tok punctuation">.</span><span class="tok function">join</span><span class="tok punctuation">(</span><span class="tok string">', '</span><span class="tok punctuation">)</span></span>
+<span class="l">            <span class="tok punctuation">:</span> <span class="tok identifier">e</span><span class="tok operator">?.</span><span class="tok identifier">message</span><span class="tok punctuation">),</span></span>
+<span class="l">        <span class="tok number">400</span><span class="tok punctuation">,</span></span>
+<span class="l">      <span class="tok punctuation">);</span></span>
+<span class="l">    <span class="tok punctuation">}</span></span>
+<span class="l">  <span class="tok punctuation">}</span></span>
+<span class="l"></span>
+<span class="l">  <span class="tok keyword">async</span> <span class="tok function">$save</span><span class="tok punctuation">()</span> <span class="tok punctuation">{</span></span>
+<span class="l">    <span class="tok keyword">const</span> <span class="tok constant">tilmeld</span> <span class="tok operator">=</span> <span class="tok function">enforceTilmeld</span><span class="tok punctuation">(</span><span class="tok keyword">this</span><span class="tok punctuation">);</span></span>
+<span class="l">    <span class="tok keyword">if</span> <span class="tok punctuation">(</span><span class="tok operator">!</span><span class="tok identifier">tilmeld</span><span class="tok punctuation">.</span><span class="tok function">gatekeeper</span><span class="tok punctuation">())</span> <span class="tok punctuation">{</span></span>
+<span class="l">      <span class="tok comment">// Only allow logged in users to save.</span></span>
+<span class="l">      <span class="tok keyword">throw</span> <span class="tok keyword">new</span> <span class="tok class_name">Error</span><span class="tok punctuation">(</span><span class="tok string">'You are not logged in.'</span><span class="tok punctuation">);</span></span>
+<span class="l">    <span class="tok punctuation">}</span></span>
+<span class="l"></span>
+<span class="l">    <span class="tok comment">// Validate the entity's data.</span></span>
+<span class="l">    <span class="tok keyword">await</span> <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok function">$validate</span><span class="tok punctuation">();</span></span>
+<span class="l"></span>
+<span class="l">    <span class="tok keyword">try</span> <span class="tok punctuation">{</span></span>
+<span class="l">      <span class="tok keyword">await</span> <span class="tok keyword">super</span><span class="tok punctuation">.</span><span class="tok function">$save</span><span class="tok punctuation">();</span></span>
+<span class="l">    <span class="tok punctuation">}</span> <span class="tok keyword">catch</span> <span class="tok punctuation">(</span><span class="tok identifier">e</span><span class="tok punctuation">:</span> <span class="tok type">any</span><span class="tok punctuation">)</span> <span class="tok punctuation">{</span></span>
+<span class="l">      <span class="tok keyword">if</span> <span class="tok punctuation">(</span><span class="tok identifier">e</span> <span class="tok keyword">instanceof</span> <span class="tok class_name">EntityUniqueConstraintError</span><span class="tok punctuation">)</span> <span class="tok punctuation">{</span></span>
+<span class="l">        <span class="tok keyword">throw</span> <span class="tok keyword">new</span> <span class="tok class_name">Error</span><span class="tok punctuation">(</span><span class="tok string">'There is already a todo for that.'</span><span class="tok punctuation">);</span></span>
+<span class="l">      <span class="tok punctuation">}</span></span>
+<span class="l">      <span class="tok keyword">throw</span> <span class="tok identifier">e</span><span class="tok punctuation">;</span></span>
+<span class="l">    <span class="tok punctuation">}</span></span>
+<span class="l">  <span class="tok punctuation">}</span></span>
+<span class="l"><span class="tok punctuation">}</span></span>
+<span class="l"></span>
+<span class="l"><span class="tok comment">// Elsewhere, after initializing Nymph.</span></span>
+<span class="l"><span class="tok keyword">import</span> <span class="tok punctuation">{</span> <span class="tok identifier">Todo</span> <span class="tok keyword">as</span> <span class="tok identifier">TodoClass</span> <span class="tok punctuation">}</span> <span class="tok keyword">from</span> <span class="tok string">'./Todo.js'</span><span class="tok punctuation">;</span></span>
+<span class="l"><span class="tok comment">// It is important to use the Todo class returned by addEntityClass (or</span></span>
+<span class="l"><span class="tok comment">// getEntityClass) because it has a reference to the instance of Nymph.</span></span>
+<span class="l"><span class="tok keyword">const</span> <span class="tok constant">Todo</span> <span class="tok operator">=</span> <span class="tok identifier">nymph</span><span class="tok punctuation">.</span><span class="tok function">addEntityClass</span><span class="tok punctuation">(</span><span class="tok identifier">TodoClass</span><span class="tok punctuation">);</span></span></code></pre><!----></div> <!--[-1--><!--]--></div><!----><div class="code-block" data-language="ts"><!--[0--><div class="code-block-title">Extending Entity in the Client</div><!--]--> <div class="code-block-body"><!--[0--><div class="code-block-actions"><span class="code-block-status" role="status"></span> <button type="button" class="code-block-copy" aria-label="Copy code of Extending Entity in the Client">Copy</button></div><!--]--> <pre class="twinkleplop language-ts" data-language="ts"><code><span class="l"><span class="tok keyword">import</span> <span class="tok punctuation">{</span> <span class="tok identifier">Entity</span> <span class="tok punctuation">}</span> <span class="tok keyword">from</span> <span class="tok string">'@nymphjs/client'</span><span class="tok punctuation">;</span></span>
+<span class="l"></span>
+<span class="l"><span class="tok keyword">export</span> <span class="tok keyword">interface</span> <span class="tok class_name">TodoData</span> <span class="tok punctuation">{</span></span>
+<span class="l">  <span class="tok property">name</span><span class="tok punctuation">:</span> <span class="tok type">string</span><span class="tok punctuation">;</span></span>
+<span class="l">  <span class="tok property">done</span><span class="tok punctuation">:</span> <span class="tok type">boolean</span><span class="tok punctuation">;</span></span>
+<span class="l"><span class="tok punctuation">}</span></span>
+<span class="l"></span>
+<span class="l"><span class="tok keyword">export</span> <span class="tok keyword">interface</span> <span class="tok class_name">Todo</span> <span class="tok keyword">extends</span> <span class="tok class_name">TodoData</span> <span class="tok punctuation">{}</span></span>
+<span class="l"></span>
+<span class="l"><span class="tok keyword">export</span> <span class="tok keyword">class</span> <span class="tok class_name">Todo</span> <span class="tok keyword">extends</span> <span class="tok class_name">Entity</span><span class="tok punctuation">&lt;</span><span class="tok type">TodoData</span><span class="tok punctuation">></span> <span class="tok punctuation">{</span></span>
+<span class="l">  <span class="tok comment">// The name of the server class. It must match.</span></span>
+<span class="l">  <span class="tok keyword">static</span> <span class="tok keyword">class</span> <span class="tok operator">=</span> <span class="tok string">'Todo'</span><span class="tok punctuation">;</span></span>
+<span class="l"></span>
+<span class="l">  <span class="tok function">constructor</span><span class="tok punctuation">()</span> <span class="tok punctuation">{</span></span>
+<span class="l">    <span class="tok keyword">super</span><span class="tok punctuation">();</span></span>
+<span class="l"></span>
+<span class="l">    <span class="tok comment">// Data defaults.</span></span>
+<span class="l">    <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">name</span> <span class="tok operator">=</span> <span class="tok string">''</span><span class="tok punctuation">;</span></span>
+<span class="l">    <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">done</span> <span class="tok operator">=</span> <span class="tok boolean">false</span><span class="tok punctuation">;</span></span>
+<span class="l">    <span class="tok comment">// Defining the defaults causes them to be marked dirty. Since they're not,</span></span>
+<span class="l">    <span class="tok comment">// we can mark the whole entity as clean.</span></span>
+<span class="l">    <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok function">$markClean</span><span class="tok punctuation">();</span></span>
+<span class="l">  <span class="tok punctuation">}</span></span>
+<span class="l"></span>
+<span class="l">  <span class="tok keyword">async</span> <span class="tok function">$archive</span><span class="tok punctuation">():</span> <span class="tok type">Promise</span><span class="tok punctuation">&lt;</span><span class="tok keyword">void</span><span class="tok punctuation">></span> <span class="tok punctuation">{</span></span>
+<span class="l">    <span class="tok comment">// Since this method modifies the entity's data, pull the state from the</span></span>
+<span class="l">    <span class="tok comment">// server after the method runs.</span></span>
+<span class="l">    <span class="tok keyword">return</span> <span class="tok keyword">await</span> <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok function">$serverCall</span><span class="tok punctuation">(</span><span class="tok string">'$archive'</span><span class="tok punctuation">,</span> <span class="tok punctuation">[],</span> <span class="tok punctuation">{</span> <span class="tok property">pullState</span><span class="tok punctuation">:</span> <span class="tok boolean">true</span> <span class="tok punctuation">});</span></span>
+<span class="l">  <span class="tok punctuation">}</span></span>
+<span class="l"><span class="tok punctuation">}</span></span>
+<span class="l"></span>
+<span class="l"><span class="tok comment">// Elsewhere, after initializing Nymph.</span></span>
+<span class="l"><span class="tok keyword">import</span> <span class="tok punctuation">{</span> <span class="tok identifier">Todo</span> <span class="tok keyword">as</span> <span class="tok identifier">TodoClass</span> <span class="tok punctuation">}</span> <span class="tok keyword">from</span> <span class="tok string">'./Todo.js'</span><span class="tok punctuation">;</span></span>
+<span class="l"><span class="tok comment">// It is important to use the Todo class returned by addEntityClass (or</span></span>
+<span class="l"><span class="tok comment">// getEntityClass) because it has a reference to the instance of Nymph.</span></span>
+<span class="l"><span class="tok keyword">const</span> <span class="tok constant">Todo</span> <span class="tok operator">=</span> <span class="tok identifier">nymph</span><span class="tok punctuation">.</span><span class="tok function">addEntityClass</span><span class="tok punctuation">(</span><span class="tok identifier">TodoClass</span><span class="tok punctuation">);</span></span></code></pre><!----></div> <!--[-1--><!--]--></div><!----><p>In both cases, defaults are set in the constructor (the <code>done</code> property is set to false and the <code>name</code> property is set to an empty string). In the client, after you do this, you can mark the entity as clean using <code>$markClean</code> to prevent <code>$isDirty</code> from returning true on brand new entities with default data.</p><p>When using Nymph from within an entity's methods, there is an instance of Nymph available in <code>this.$nymph</code> (or <code>this.nymph</code> in static methods). In Node.js, these instances will know which user is logged in and add appropriate permission checks, and will maintain a persistent DB connection during a transaction. On the client, these instances will know how to communicate with the configured REST server. Basically, you have to use these instances. You can also use <code>this.$nymph.getEntityClass</code> and <code>this.nymph.getEntityClass</code> to get the right class for calling static methods.</p><p>In Node.js, the etype is set to <code>"todo"</code>. The etype of an entity determines which table(s) the entity will be placed in. When you search for an entity, you give Nymph a class. Nymph will use that class' etype to determine where to perform the search. If you don't provide a class, the <code>Entity</code> class and the "entity" etype will be used.</p><p>The <code>$clientEnabledMethods</code> property and the <code>clientEnabledStaticMethods</code> static property in Node.js determine which methods and static methods can be called from the client using <code>$serverCall</code> and <code>serverCallStatic</code>. In the client class, the <code>$serverCall('$archive', ...</code> statement takes advantage of this feature. You can optionally push state to the server and pull state to the client by using the decorators and options for the method. Remember that when you accept state from the client, it could be malicious.</p><p>You can define a <code>$updateDataProtection()</code> method on your entity. You can then call this method from the <code>constructor()</code> and the <code>$putData()</code> method to update the security related instance properties, <code>$privateData</code>, <code>$protectedData</code>, <code>$allowlistData</code>, <code>$protectedTags</code>, <code>$allowlistTags</code>, and <code>$clientEnabledMethods</code>, based on the currently logged in user.</p><p>To geth the currently logged in user, you can use <code>enforceTilmeld(this)</code> to get the Tilmeld instance, then <code>tilmeld.currentUser</code>. In the client, you would use <code>await User.current()</code> instead, since there is no Tilmeld instance.</p><p>On both the Node.js class and the client class, the class name is set in the <code>class</code> static property. This class name should match on each side. It is how Nymph maps the client class to the Node.js class and vice versa.</p><p>Nymph provides a mechanism to ensure uniqueness among entities. Any strings returned by the <code>$getUniques</code> method will have a uniqueness constraint enforced by the database across this entity's etype. The <code>Todo</code> class returns a string containing both the user's GUID and the todo name. This ensures that the user can't have two todos with the same name. The <code>$save</code> method checks for a thrown <code>EntityUniqueConstraintError</code> when calling the super class' <code>$save</code>.</p><p>Finally, in Node.js, the <code>Todo</code> class validates all of its data in the <code>$save</code> method using <a href="https://valibot.dev/" target="_blank"><!---->Valibot<!----></a><!---->. Without this validation, a malicious user could send invalid data types or even megabytes worth of data in an entity. Any validation library should support validation in Nymph using the <code>$getValidatable</code> method, but Nymph and Tilmeld provide Valibot properties for common entity data. The <code>$allowlistData</code> property will ensure no extra properties are set.</p><p><strong><strong>Caution:</strong></strong> When changing an entity's class name, any entities referencing it must be resaved after setting the reference again using the new class name.</p><!----><!----></section> <section class="page-steps"><a href="../../user-guide/entity-class/" class="button" style="margin: .5em;">Previous: Entity Class</a> <a href="../../user-guide/uids/" class="button" style="margin: .5em;">Next: UIDs</a></section><!--]--><!--]--><!--]--><!----> <footer id="footer"><p class="copyright">© SciActive Inc. All rights reserved. Design by: <a href="https://html5up.net">HTML5 UP</a>.</p></footer></div></div>  <div id="sidebar" role="navigation"><div class="inner"><section id="top-panel" class="alt"><div class="title"><img class="logo" src="../../images/web-logo.png" alt="SciActive"/> <span class="name">SciActive</span></div></section> <nav id="menu"><ul><li><a href="../../">Homepage</a></li> <li><span class="opener static">User Guide</span> <ul><li><a href="../../user-guide/introduction/">Introduction</a></li> <li><a href="../../user-guide/creating-entities/">Creating Entities</a></li> <li><a href="../../user-guide/entity-querying/">Entity Querying</a></li> <li><a href="../../user-guide/subscribing-to-queries/">Subscribing to Queries</a></li> <li><a href="../../user-guide/entity-class/">Entity Class</a></li> <li><a href="../../user-guide/defining-entities/">Defining Entities</a></li> <li><a href="../../user-guide/uids/">UIDs</a></li> <li><a href="../../user-guide/transactions/">Transactions</a></li> <li><a href="../../user-guide/full-text-search/">Full Text Search</a></li> <li><a href="../../user-guide/export-and-import/">Export and Import</a></li></ul></li> <li><span class="opener static">Packages</span> <ul><li><a href="../../packages/nymph/">Nymph</a></li> <li><a href="../../packages/driver-mysql/">MySQL Driver</a></li> <li><a href="../../packages/driver-postgresql/">PostgreSQL Driver</a></li> <li><a href="../../packages/driver-sqlite3/">SQLite3 Driver</a></li> <li><a href="../../packages/server/">REST Server</a></li> <li><a href="../../packages/pubsub/">PubSub Server</a></li> <li><a href="../../packages/client/">Client</a></li> <li><a href="../../packages/tilmeld/">Tilmeld</a></li> <li><a href="../../packages/tilmeld-client/">Tilmeld Client</a></li> <li><a href="../../packages/tilmeld-components/">Tilmeld Components</a></li> <li><a href="../../packages/tilmeld-setup/">Tilmeld Setup</a></li> <li><a href="../../packages/sorter/">Entity Sorter</a></li> <li><a href="../../packages/query-parser/">Query Parser</a></li> <li><a href="../../packages/guid/">GUID / Unique Code Generator</a></li></ul></li></ul></nav> <section><header class="major"><h2>Get in touch</h2></header> <p>Nymph.js is a product of SciActive Inc. You can contact SciActive by
+        email or post, or follow on Mastodon.</p> <ul class="contact"><li class="icon"><svg style="width: 24px; height: 24px; vertical-align: middle;" viewBox="0 0 24 24"><path fill="currentColor" d="M20.94,14C20.66,15.41 18.5,16.96 15.97,17.26C14.66,17.41 13.37,17.56 12,17.5C9.75,17.39 8,16.96 8,16.96V17.58C8.32,19.8 10.22,19.93 12.03,20C13.85,20.05 15.47,19.54 15.47,19.54L15.55,21.19C15.55,21.19 14.27,21.87 12,22C10.75,22.07 9.19,21.97 7.38,21.5C3.46,20.45 2.78,16.26 2.68,12L2.67,8.57C2.67,4.23 5.5,2.96 5.5,2.96C6.95,2.3 9.41,2 11.97,2H12.03C14.59,2 17.05,2.3 18.5,2.96C18.5,2.96 21.33,4.23 21.33,8.57C21.33,8.57 21.37,11.78 20.94,14M18,8.91C18,7.83 17.7,7 17.15,6.35C16.59,5.72 15.85,5.39 14.92,5.39C13.86,5.39 13.05,5.8 12.5,6.62L12,7.5L11.5,6.62C10.94,5.8 10.14,5.39 9.07,5.39C8.15,5.39 7.41,5.72 6.84,6.35C6.29,7 6,7.83 6,8.91V14.17H8.1V9.06C8.1,8 8.55,7.44 9.46,7.44C10.46,7.44 10.96,8.09 10.96,9.37V12.16H13.03V9.37C13.03,8.09 13.53,7.44 14.54,7.44C15.44,7.44 15.89,8 15.89,9.06V14.17H18V8.91Z"></path></svg><!----> <a href="https://port87.social/@hperrin" target="_blank" rel="noreferrer">@hperrin@port87.social on Mastodon</a></li> <li class="icon"><svg style="width: 24px; height: 24px; vertical-align: middle;" viewBox="0 0 24 24"><path fill="currentColor" d="M20,8L12,13L4,8V6L12,11L20,6M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4Z"></path></svg><!----> <a href="mailto:someone@example.com">(loading...)</a></li> <li class="icon"><svg style="width: 24px; height: 24px; vertical-align: middle;" viewBox="0 0 24 24"><path fill="currentColor" d="M12,11.5A2.5,2.5 0 0,1 9.5,9A2.5,2.5 0 0,1 12,6.5A2.5,2.5 0 0,1 14.5,9A2.5,2.5 0 0,1 12,11.5M12,2A7,7 0 0,0 5,9C5,14.25 12,22 12,22C12,22 19,14.25 19,9A7,7 0 0,0 12,2Z"></path></svg><!----> SciActive Inc<br/> 310 S Twin Oaks Valley Rd #107<br/> PMB 422<br/> San Marcos, CA 92078</li></ul></section></div> <!--[-1--><!--]--></div><!--]--><!--]--><!--]--><!----> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_3wf82d = {
-						base: new URL("../..", location).pathname.slice(0, -1)
+					__sveltekit_1illuvm = {
+						base: new URL("../..", location).pathname.slice(0, -1),
+						version: "1796691251978"
 					};
 
 					const element = document.currentScript.parentElement;
 
-					Promise.all([
-						import("../../_app/immutable/entry/start.DVsddNJW.js"),
-						import("../../_app/immutable/entry/app.C3M9Jl3A.js")
-					]).then(([kit, app]) => {
+					import("../../_app/immutable/entry/start.MDR1H_Oh.js").then(async (kit) => {
+						kit.init(__sveltekit_1illuvm);
+						const app = await import("../../_app/immutable/entry/app.hdJFTnox.js");
 						kit.start(app, element, {
 							node_ids: [0, 19],
 							data: [null,null],
