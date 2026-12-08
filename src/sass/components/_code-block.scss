@@ -10,6 +10,10 @@
   border-radius: 0 0 _size(border-radius) _size(border-radius);
 }
 
+.code-block-body {
+  position: relative;
+}
+
 .code-block-actions {
   position: absolute;
   z-index: 1;
