@@ -1,0 +1,185 @@
+<!DOCTYPE html><html class="default" lang="en" data-base="./"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>Nymph.js 1.0.0-rc.1</title><meta name="description" content="Documentation for Nymph.js 1.0.0-rc.1"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="assets/style.css"/><link rel="stylesheet" href="assets/highlight.css"/><script defer src="assets/main.js"></script><script async src="assets/icons.js" id="tsd-icons-script"></script><script async src="assets/search.js" id="tsd-search-script"></script><script async src="assets/navigation.js" id="tsd-nav-script"></script><script async src="assets/hierarchy.js" id="tsd-hierarchy-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
+<div class="tsd-toolbar-contents container"><a href="index.html" class="title">Nymph.js 1.0.0-rc.1</a>
+<div id="tsd-toolbar-links"></div><button id="tsd-search-trigger" class="tsd-widget" aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg></button><dialog id="tsd-search" aria-label="Search"><input role="combobox" id="tsd-search-input" aria-controls="tsd-search-results" aria-autocomplete="list" aria-expanded="true" autocapitalize="off" autocomplete="off" placeholder="Search the docs" maxLength="100"/>
+<ul role="listbox" id="tsd-search-results"></ul>
+<div id="tsd-search-status" aria-live="polite" aria-atomic="true">
+<div>Preparing search index...</div></div></dialog><a href="#" class="tsd-widget menu" id="tsd-toolbar-menu-trigger" data-toggle="menu" aria-label="Menu"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-menu"></use></svg></a></div></header>
+<div class="container container-main">
+<div class="col-content">
+<div class="tsd-page-title">
+<h1>Nymph.js 1.0.0-rc.1</h1></div>
+<div class="tsd-panel tsd-typography"><div align="center"><img src="https://nymph.io/images/logo.png" width="400" height="400" alt="Nymph.js" /></div>
+<p>Application Data and Access Framework for Node.js and the browser.</p>
+<p><a href="https://nymph.io/">https://nymph.io/</a></p>
+<p>Nymph.js is</p>
+<ul>
+<li>An Object Graph Persistence Layer (Nymph)
+<ul>
+<li>on MySQL</li>
+<li>PostgreSQL</li>
+<li>or SQLite3</li>
+<li>with an HTTP API Server</li>
+<li>a PubSub Server</li>
+<li>and a front end client library</li>
+</ul>
+</li>
+<li>An Identity Management System (Tilmeld)
+<ul>
+<li>with granular access controls</li>
+<li>ability based permissions</li>
+<li>two factor authentication</li>
+<li>and LDAP integration</li>
+</ul>
+</li>
+<li>A Querying System (NymphQL)
+<ul>
+<li>with a powerful, programmatic query language</li>
+<li>atomic, nested transactions</li>
+<li>and full text search</li>
+<li>that can be used from the browser</li>
+<li>with a client-safe query parser</li>
+</ul>
+</li>
+</ul>
+<p>Nymph.js is the framework that powers the <a href="https://port87.com">Port87</a> email service. It also powers <a href="https://forge.sciactive.com/sciactive/nephele">Nephele</a>'s deduplication adapter.</p>
+<h1 id="features" class="tsd-anchor-link">Features<a href="#features" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h1>
+<p>Write simple JSON search queries, with automatic access control built right in, and get updated on the client automatically with any changes. You work with the data the same way on both the server and the client.</p>
+<ul>
+<li>
+<p>Fast</p>
+<p>Nymph.js is blazing fast. Not just in processing, but Nymph.js can be used for rapid prototyping.</p>
+</li>
+<li>
+<p>Secure</p>
+<p>Nymph.js provides an optional user and group manager called Tilmeld that secures your app based on granular permission controls.</p>
+</li>
+<li>
+<p>Reactive</p>
+<p>Nymph.js' publish/subscribe server makes it easy to build collaborative apps. Subscribe to queries from the client and be updated when the data changes.</p>
+</li>
+<li>
+<p>Consistent</p>
+<p>Nymph.js supports atomic, nested transactions to ensure data integrity. Nothing is actually written to the database until the top level transaction is committed.</p>
+</li>
+<li>
+<p>Powerful</p>
+<p>Nymph.js provides a robust query language with a full text search engine to provide fast results when searching through millions of entities.</p>
+</li>
+<li>
+<p>Open Source</p>
+<p>Nymph.js is licensed under the Apache License 2.0. It's what you need to build the data layer in your app, and can never be taken away from you.</p>
+</li>
+</ul>
+<h1 id="getting-started" class="tsd-anchor-link">Getting Started<a href="#getting-started" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h1>
+<p>You can start using Nymph.js with just the <code>@nymphjs/nymph</code> package and one of the drivers, <code>@nymphjs/driver-mysql</code>, <code>@nymphjs/driver-postgresql</code>, or <code>@nymphjs/driver-sqlite3</code>. Check out the <a href="modules/_nymphjs_nymph.html">readme for the Nymph package</a>.</p>
+<p>You can also set up an <a href="modules/_nymphjs_server.html">API Server</a> to use Nymph on the client, a <a href="modules/_nymphjs_pubsub.html">PubSub Server</a> to receive updates for queries, and an <a href="modules/_nymphjs_tilmeld.html">identity management system</a> to provide user registration and access controls.</p>
+<p>Check out the user guide, available both <a href="media/01-Introduction.md">here</a> and <a href="https://nymph.io/user-guide/introduction">online</a>, for information about how to use Nymph.js.</p>
+<h1 id="nymphjs-packages" class="tsd-anchor-link">Nymph.js Packages<a href="#nymphjs-packages" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h1>
+<ul>
+<li>
+<p><a href="modules/_nymphjs_nymph.html">Nymph</a></p>
+<p>The Nymph package provides the base level classes and utilities to query the database, save data to it, and define different data types.</p>
+<ul>
+<li>
+<p>Drivers</p>
+<ul>
+<li>
+<p><a href="modules/_nymphjs_driver-mysql.html">MySQL Driver</a></p>
+<p>The MySQL driver lets you configure Nymph to query and save data to a MySQL database.</p>
+</li>
+<li>
+<p><a href="modules/_nymphjs_driver-postgresql.html">PostgreSQL Driver</a></p>
+<p>The PostgreSQL driver lets you configure Nymph to query and save data to a Postgres database.</p>
+</li>
+<li>
+<p><a href="modules/_nymphjs_driver-sqlite3.html">SQLite3 Driver</a></p>
+<p>The SQLite3 driver lets you configure Nymph to query and save data to a SQLite3 database. This includes an in memory SQLite3 database.</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Servers</p>
+<ul>
+<li>
+<p><a href="modules/_nymphjs_server.html">HTTP API Server</a></p>
+<p>The API server lets you configure an endpoint for the Nymph.js Client to query and push data to. The server provides this endpoint as an Express middleware, which can be used in a new or existing Express (or compatible) server.</p>
+</li>
+<li>
+<p><a href="modules/_nymphjs_pubsub.html">PubSub Server</a></p>
+<p>The PubSub server provides a WebSocket server that allows Nymph to publish changes and the Nymph.js Client to subscribe to those changes. You can subscribe to individual entities, entity queries, or UIDs.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><a href="modules/_nymphjs_client.html">Client</a></p>
+<p>The Nymph.js Client allows you to query and push data to a Nymph API server from the browser or Node.js. You can also subscribe to entities and queries on a Nymph PubSub server and be notified of changes.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><a href="modules/_nymphjs_tilmeld.html">Tilmeld</a></p>
+<p>Tilmeld (the d is silent) is an identity management, access control, and authentication system for Nymph. It allows creation and management of users and groups, including the ability to manage multiple domains. It provides strict access controls to protect entities from unauthorized access/modification. It allows for granting and revoking ad hoc abilities to users and groups, then checking for those abilities. It provides authentication services, with support for two factor auth and LDAP, and features protection against XSRF attacks.</p>
+<ul>
+<li>
+<p><a href="modules/_nymphjs_tilmeld-client.html">Tilmeld Client</a></p>
+<p>The Tilmeld Client lets you register, login, and perform user account related functions remotely on a Nymph.js API server.</p>
+</li>
+<li>
+<p><a href="modules/_nymphjs_tilmeld-components.html">Tilmeld Components</a></p>
+<p>The Tilmeld Components are front end registration/login, account recovery, account details, and password change components built with <a href="https://svelte.dev/">Svelte</a> and <a href="https://sveltematerialui.com/">SMUI</a>.</p>
+</li>
+<li>
+<p><a href="modules/_nymphjs_tilmeld-setup.html">Tilmeld Setup</a></p>
+<p>The Tilmeld Setup App allows administrators to create, modify, and delete users and groups and configure how Tilmeld works. It also acts as the endpoint for email address verification.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><a href="modules/_nymphjs_sorter.html">Entity Sorter</a></p>
+<p>The Entity Sorter lets you sort entities by their properties, including hierarchically.</p>
+</li>
+<li>
+<p><a href="modules/_nymphjs_query-parser.html">Query Parser</a></p>
+<p>The Query Parser is a utility for creating complex NymphQL queries from a simple text input. Essentially, it turns a string into a NymphQL query.</p>
+</li>
+<li>
+<p><a href="modules/_nymphjs_guid.html">GUID / Unique Code Generator</a></p>
+<p>The GUID and unique code generators are used to generate new GUIDs for entities and various random unique strings.</p>
+</li>
+</ul>
+<h1 id="human-authorship" class="tsd-anchor-link">Human Authorship<a href="#human-authorship" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h1>
+<p><a href="https://sciactive.com/human-contribution-policy/"><img src="https://sciactive.com/wp-content/uploads/2026/03/Seal-of-Human-Authorship-300.png" alt="Seal of Human Authorship"></a></p>
+<h1 id="license" class="tsd-anchor-link">License<a href="#license" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h1>
+<p>Copyright 2021-2026 SciActive Inc</p>
+<p>Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at</p>
+<pre><code>http://www.apache.org/licenses/LICENSE-2.0
+</code></pre>
+<p>Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.</p>
+</div></div>
+<div class="col-sidebar">
+<div class="page-menu">
+<div class="tsd-navigation settings">
+<details class="tsd-accordion"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-chevronDown"></use></svg>
+<h3>Settings</h3></summary>
+<div class="tsd-accordion-details">
+<div class="tsd-filter-visibility"><span class="settings-label">Member Visibility</span>
+<ul id="tsd-filter-options">
+<li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-protected" name="protected"/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>Protected</span></label></li>
+<li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-inherited" name="inherited" checked/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>Inherited</span></label></li>
+<li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-external" name="external"/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>External</span></label></li></ul></div>
+<div class="tsd-theme-toggle"><label class="settings-label" for="tsd-theme">Theme</label><select id="tsd-theme"><option value="os">OS</option><option value="light">Light</option><option value="dark">Dark</option></select></div></div></details></div>
+<details open class="tsd-accordion tsd-page-navigation"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-chevronDown"></use></svg>
+<h3>On This Page</h3></summary>
+<div class="tsd-accordion-details"><a href="#features"><span>Features</span></a><a href="#getting-started"><span>Getting <wbr/>Started</span></a><a href="#nymphjs-packages"><span>Nymph.js <wbr/>Packages</span></a><a href="#human-authorship"><span>Human <wbr/>Authorship</span></a><a href="#license"><span>License</span></a></div></details></div>
+<div class="site-menu">
+<nav class="tsd-navigation"><a href="modules.html">Nymph.js 1.0.0-rc.1</a>
+<ul class="tsd-small-nested-navigation" id="tsd-nav-container">
+<li>Loading...</li></ul></nav></div></div></div><footer>
+<p class="tsd-generator">Generated using <a href="https://typedoc.org/" target="_blank">TypeDoc</a></p></footer>
+<div class="overlay"></div></body></html>
