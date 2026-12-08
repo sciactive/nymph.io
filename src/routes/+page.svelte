@@ -35,13 +35,13 @@
             <li>
               <span style="display: flex; justify-content: space-between;">
                 <span>a <strong>PubSub</strong> Server</span>
-                <span
-                  ><span
+                <span>
+                  <span
                     class="pubsub-animation"
                     aria-hidden="true"
                     title="Real time server push"
-                  ></span></span
-                >
+                  ></span>
+                </span>
               </span>
             </li>
             <li>and a <strong>front end client library</strong></li>
@@ -81,20 +81,24 @@
     <p style="text-align: center; max-width: 980px; margin: 1.5rem auto;">
       Nymph.js is the framework that powers the <a
         href="https://port87.com"
-        target="_blank">Port87</a
+        target="_blank"
       >
+        Port87
+      </a>
       email service. It also powers
-      <a href="https://forge.sciactive.com/sciactive/nephele" target="_blank"
-        >Nephele</a
-      >'s deduplication adapter.
+      <a href="https://forge.sciactive.com/sciactive/nephele" target="_blank">
+        Nephele
+      </a>'s deduplication adapter.
     </p>
     <p style="text-align: center; max-width: 980px; margin: 1.5rem auto;">
       <a
         href="https://forge.sciactive.com/sciactive/nymphjs"
         target="_blank"
         rel="noreferrer"
-        class="button big">Nymph.js on SciActive Forge</a
+        class="button big"
       >
+        Nymph.js on SciActive Forge
+      </a>
     </p>
   </div>
 </section>
@@ -205,8 +209,10 @@
   <p>
     If you want to really dive deep into Nymph.js, you can also browse the <a
       href="/api/latest/"
-      rel="external">API docs</a
-    >, which covers every part of Nymph.js' API.
+      rel="external"
+    >
+      API docs
+    </a>, which covers every part of Nymph.js' API.
   </p>
 </section>
 
@@ -218,8 +224,10 @@
   <p>
     Nymph was <a
       href="https://github.com/sciactive/pines-components/blob/144ce877e1ec9af7fa34c8eb8b11aeb7ae0efb5e/com_entity/common.php"
-      target="_blank">started in 2009</a
+      target="_blank"
     >
+      started in 2009
+    </a>
     as part of a framework called
     <a href="https://sourceforge.net/projects/pines/" target="_blank">Pines</a>.
     In 2012, it was spun off into its own project, and in 2021, it was migrated
@@ -228,17 +236,19 @@
   </p>
 
   <p>
-    Nymph.js now powers the <a href="https://port87.com" target="_blank"
-      >Port87</a
-    >
+    Nymph.js now powers the <a href="https://port87.com" target="_blank">
+      Port87
+    </a>
     email service, and is maintained by SciActive Inc.
   </p>
 
   <p>
     Nymph.js adheres to the <a
       href="https://sciactive.com/human-contribution-policy/version-2-ne/"
-      target="_blank">SciActive Human Contribution Policy</a
-    >.
+      target="_blank"
+    >
+      SciActive Human Contribution Policy
+    </a>.
   </p>
 
   <div style="display: flex; justify-content: center; align-items: center;">
@@ -256,9 +266,9 @@
 </section>
 
 <section class="page-steps">
-  <a href={resolve('user-guide/introduction/')} class="button"
-    >Next: User Guide</a
-  >
+  <a href={resolve('user-guide/introduction/')} class="button">
+    Next: User Guide
+  </a>
 </section>
 
 <script lang="ts">

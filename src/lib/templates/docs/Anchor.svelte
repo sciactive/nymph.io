@@ -2,8 +2,10 @@
   href={myHref}
   target={myHref.startsWith('https://') && !href.startsWith('https://nymph.io/')
     ? '_blank'
-    : '_self'}>{@render children()}</a
+    : '_self'}
 >
+  {@render children()}
+</a>
 
 <script>
   import { resolve } from '$app/paths';

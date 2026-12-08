@@ -1,11 +1,11 @@
 <!-- Header -->
 <header id="header">
   <div class="logo">
-    <a href={resolve('/')} class="logo"
-      ><strong style="color: var(--nymph-indigo);"
-        >Nymph<span style="color: var(--nymph-teal);">.js</span></strong
-      ></a
-    >
+    <a href={resolve('/')} class="logo">
+      <strong style="color: var(--nymph-indigo);">
+        Nymph<span style="color: var(--nymph-teal);">.js</span>
+      </strong>
+    </a>
   </div>
   <ul class="icons">
     <li>
@@ -14,8 +14,10 @@
         target="_blank"
         rel="noreferrer"
         class="icon brands"
-        title="Mastodon"><Icon path={mdiMastodon} /></a
+        title="Mastodon"
       >
+        <Icon path={mdiMastodon} />
+      </a>
     </li>
     <li>
       <a
@@ -23,8 +25,10 @@
         target="_blank"
         rel="noreferrer"
         class="icon brands"
-        title="Repo"><Icon path={mdiGit} /></a
+        title="Repo"
       >
+        <Icon path={mdiGit} />
+      </a>
     </li>
   </ul>
 </header>

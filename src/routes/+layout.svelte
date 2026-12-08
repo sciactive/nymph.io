@@ -78,7 +78,7 @@
     <!-- Menu -->
     <nav id="menu">
       <ul>
-        <li><a href={resolve('/', {})}>Homepage</a></li>
+        <li><a href={resolve('/')}>Homepage</a></li>
         <li>
           <span class="opener static">User Guide</span>
           <ul>
@@ -86,27 +86,27 @@
               <a href={resolve('user-guide/introduction/')}>Introduction</a>
             </li>
             <li>
-              <a href={resolve('user-guide/creating-entities/')}
-                >Creating Entities</a
-              >
+              <a href={resolve('user-guide/creating-entities/')}>
+                Creating Entities
+              </a>
             </li>
             <li>
-              <a href={resolve('user-guide/entity-querying/')}
-                >Entity Querying</a
-              >
+              <a href={resolve('user-guide/entity-querying/')}>
+                Entity Querying
+              </a>
             </li>
             <li>
-              <a href={resolve('user-guide/subscribing-to-queries/')}
-                >Subscribing to Queries</a
-              >
+              <a href={resolve('user-guide/subscribing-to-queries/')}>
+                Subscribing to Queries
+              </a>
             </li>
             <li>
               <a href={resolve('user-guide/entity-class/')}>Entity Class</a>
             </li>
             <li>
-              <a href={resolve('user-guide/defining-entities/')}
-                >Defining Entities</a
-              >
+              <a href={resolve('user-guide/defining-entities/')}>
+                Defining Entities
+              </a>
             </li>
             <li>
               <a href={resolve('user-guide/uids/')}>UIDs</a>
@@ -115,14 +115,14 @@
               <a href={resolve('user-guide/transactions/')}>Transactions</a>
             </li>
             <li>
-              <a href={resolve('user-guide/full-text-search/')}
-                >Full Text Search</a
-              >
+              <a href={resolve('user-guide/full-text-search/')}>
+                Full Text Search
+              </a>
             </li>
             <li>
-              <a href={resolve('user-guide/export-and-import/')}
-                >Export and Import</a
-              >
+              <a href={resolve('user-guide/export-and-import/')}>
+                Export and Import
+              </a>
             </li>
           </ul>
         </li>
@@ -136,9 +136,9 @@
               <a href={resolve('packages/driver-mysql/')}>MySQL Driver</a>
             </li>
             <li>
-              <a href={resolve('packages/driver-postgresql/')}
-                >PostgreSQL Driver</a
-              >
+              <a href={resolve('packages/driver-postgresql/')}>
+                PostgreSQL Driver
+              </a>
             </li>
             <li>
               <a href={resolve('packages/driver-sqlite3/')}>SQLite3 Driver</a>
@@ -159,9 +159,9 @@
               <a href={resolve('packages/tilmeld-client/')}>Tilmeld Client</a>
             </li>
             <li>
-              <a href={resolve('packages/tilmeld-components/')}
-                >Tilmeld Components</a
-              >
+              <a href={resolve('packages/tilmeld-components/')}>
+                Tilmeld Components
+              </a>
             </li>
             <li>
               <a href={resolve('packages/tilmeld-setup/')}>Tilmeld Setup</a>
@@ -173,9 +173,9 @@
               <a href={resolve('packages/query-parser/')}>Query Parser</a>
             </li>
             <li>
-              <a href={resolve('packages/guid/')}
-                >GUID / Unique Code Generator</a
-              >
+              <a href={resolve('packages/guid/')}>
+                GUID / Unique Code Generator
+              </a>
             </li>
           </ul>
         </li>
@@ -197,13 +197,16 @@
           <a
             href="https://port87.social/@hperrin"
             target="_blank"
-            rel="noreferrer">@hperrin@port87.social on Mastodon</a
+            rel="noreferrer"
           >
+            @hperrin@port87.social on Mastodon
+          </a>
         </li>
         <li class="icon">
           <Icon path={mdiEmail} />
-          <a href="mailto:someone@example.com" bind:this={email}>(loading...)</a
-          >
+          <a href="mailto:someone@example.com" bind:this={email}>
+            (loading...)
+          </a>
         </li>
         <li class="icon">
           <Icon path={mdiMapMarker} />
@@ -228,8 +231,10 @@
         // Toggle.
         sidebarInactive = !sidebarInactive;
       }}
-      title="Toggle Sidebar"><Icon path={mdiMenu} /></a
+      title="Toggle Sidebar"
     >
+      <Icon path={mdiMenu} />
+    </a>
   {/if}
 </div>
 

@@ -10,8 +10,10 @@
   <a
     href={resolve('user-guide/full-text-search/')}
     class="button"
-    style="margin: .5em;">Previous: Full Text Search</a
+    style="margin: .5em;"
   >
+    Previous: Full Text Search
+  </a>
   <span></span>
 </section>
 

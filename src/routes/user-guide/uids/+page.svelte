@@ -10,13 +10,17 @@
   <a
     href={resolve('user-guide/defining-entities/')}
     class="button"
-    style="margin: .5em;">Previous: Defining Entities</a
+    style="margin: .5em;"
   >
+    Previous: Defining Entities
+  </a>
   <a
     href={resolve('user-guide/transactions/')}
     class="button"
-    style="margin: .5em;">Next: Transactions</a
+    style="margin: .5em;"
   >
+    Next: Transactions
+  </a>
 </section>
 
 <script lang="ts">

@@ -10,13 +10,17 @@
   <a
     href={resolve('user-guide/subscribing-to-queries/')}
     class="button"
-    style="margin: .5em;">Previous: Subscribing to Queries</a
+    style="margin: .5em;"
   >
+    Previous: Subscribing to Queries
+  </a>
   <a
     href={resolve('user-guide/defining-entities/')}
     class="button"
-    style="margin: .5em;">Next: Defining Entities</a
+    style="margin: .5em;"
   >
+    Next: Defining Entities
+  </a>
 </section>
 
 <script lang="ts">

@@ -11,8 +11,10 @@
   <a
     href={resolve('user-guide/creating-entities/')}
     class="button"
-    style="margin: .5em;">Next: Creating Entities</a
+    style="margin: .5em;"
   >
+    Next: Creating Entities
+  </a>
 </section>
 
 <script lang="ts">

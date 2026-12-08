@@ -10,13 +10,17 @@
   <a
     href={resolve('user-guide/transactions/')}
     class="button"
-    style="margin: .5em;">Previous: Transactions</a
+    style="margin: .5em;"
   >
+    Previous: Transactions
+  </a>
   <a
     href={resolve('user-guide/export-and-import/')}
     class="button"
-    style="margin: .5em;">Next: Export and Import</a
+    style="margin: .5em;"
   >
+    Next: Export and Import
+  </a>
 </section>
 
 <script lang="ts">

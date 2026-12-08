@@ -6,3 +6,5 @@ node_modules
 /docs
 /static/3.0
 /static/api
+/static/legacy
+/static/css

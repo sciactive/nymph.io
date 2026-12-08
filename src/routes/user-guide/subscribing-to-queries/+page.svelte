@@ -10,13 +10,17 @@
   <a
     href={resolve('user-guide/entity-querying/')}
     class="button"
-    style="margin: .5em;">Previous: Entity Querying</a
+    style="margin: .5em;"
   >
+    Previous: Entity Querying
+  </a>
   <a
     href={resolve('user-guide/entity-class/')}
     class="button"
-    style="margin: .5em;">Next: Entity Class</a
+    style="margin: .5em;"
   >
+    Next: Entity Class
+  </a>
 </section>
 
 <script lang="ts">
