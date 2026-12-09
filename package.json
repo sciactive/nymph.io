@@ -23,6 +23,7 @@
     "@twinkleplop/theme-github": "^0.2.7",
     "@types/node": "^26.6.11",
     "mdsvex": "^1.2.0",
+    "mermaid": "^12.4.1",
     "prettier": "~3.10.2",
     "prettier-plugin-svelte": "^4.2.0",
     "sass": "^1.108.2",

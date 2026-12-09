@@ -12,9 +12,7 @@
           style="width: 100%; max-width: 500px;"
         />
       </h1>
-      <p style="font-size: 1.3em;">
-        Application Data and Access Framework for Node.js and the browser.
-      </p>
+      <p style="font-size: 1.3em;">Application Data and Access Framework</p>
     </header>
     <div class="definition-box" style="max-width: 800px; margin: 2.5rem auto;">
       <p>Nymph<span class="name-teal">.js</span> is</p>
@@ -184,6 +182,81 @@
 
 <section>
   <header class="major">
+    <h2>The Object Graph</h2>
+  </header>
+
+  <pre
+    class="mermaid"
+    style="display: flex; justify-content: center;"
+    title="Example Object Graph">
+flowchart TB
+    Project["<b>Project Entity</b><br />name: 'Website Redesign'<br
+    />status: 'active'<br />tags: ['q4']"]
+
+    Task1["<b>Task Entity #1</b><br />title: 'Wireframe home'<br />done: true"]
+    Task2["<b>Task Entity #2</b><br />title: 'Build API'<br />done: false"]
+    Task3["<b>Task Entity #3</b><br />title: 'QA & launch'<br />done: false"]
+
+    Attach1["<b>Attachment Entity</b><br />file: 'home-wireframe.fig'<br
+    />sizeKB: 420<br />s3Key: '...'"]
+
+    UserA["<b>User Entity</b><br />username: 'alex'<br />role: 'designer'"]
+    UserB["<b>User Entity</b><br />username: 'sam'<br />role: 'backend'"]
+
+    tasksSplit@{`{ shape: fork }`}
+
+    Project -->|"tasks: [task1, task2, task3]"| tasksSplit
+    tasksSplit --> Task1
+    tasksSplit --> Task2
+    tasksSplit --> Task3
+
+    Task1 -->|"attachments: [attach1]"| Attach1
+
+    Task1 -->|"assignee: alex"| UserA
+    Task3 -->|"assignee: alex"| UserA
+    Task2 -->|"assignee: sam"| UserB
+</pre>
+
+  <p>
+    Data in Nymph.js applications are stored in objects called <em>
+      entities
+    </em>. Entities can contain any data representable in JSON <em>and</em>
+    other entities. <em>Connecting entities</em> by storing them inside the data
+    of other entities creates the <strong>object graph</strong>. Nymph is the
+    application <strong>layer</strong> that <strong>persists</strong>
+    this object graph to the underlying database.
+  </p>
+  <p>
+    Nymph is an <a href="https://en.wikipedia.org/wiki/ACID" target="_blank">
+      ACID compliant
+    </a> data layer. It supports nested, atomic transactions, ensuring database consistency.
+  </p>
+  <p>
+    <strong>NymphQL</strong> is the query language that Nymph.js applications use
+    to select entities from the object graph. Nearly any application that could use
+    a relational database to store its data could just as easily use an object graph.
+  </p>
+  <p>
+    NymphQL features a Full-Text-Search engine, that works consistently across
+    all of its database drivers, with a simple, intuitive syntax.
+  </p>
+  <p>
+    <!--
+      I don't know what these – characters are. I copied this from Wikipedia, so
+      I don't want to change them to hyphens, but they light up in my IDE and
+      that concerns me. Whatever ¯\_(ツ)_/¯
+
+      I looked it up. It's an en-dash apparently. https://unicodeplus.com/U+2013
+    -->
+    Nymph uses the entity–attribute–value model to map the object graph into relational
+    data without requiring strict schemas and can use SQLite3, MySQL, or PostgreSQL
+    as its database backend. Nymph works anywhere Node.js does, from highly-available
+    data center hosted apps to using SQLite in an Electron app.
+  </p>
+</section>
+
+<section>
+  <header class="major">
     <h2>Framework Agnostic</h2>
     <p>Integrate with React, Svelte, Angular, Vue, and more.</p>
   </header>
@@ -272,6 +345,8 @@
 </section>
 
 <script lang="ts">
+  import { onMount } from 'svelte';
+  import mermaid from 'mermaid';
   import Icon from '#lib/Icon.svelte';
   import {
     mdiAtom,
@@ -283,6 +358,12 @@
   } from '@mdi/js';
 
   import { resolve, asset } from '$app/paths';
+
+  onMount(() => {
+    mermaid.run({
+      querySelector: '.mermaid'
+    });
+  });
 </script>
 
 <style>
