@@ -200,8 +200,8 @@ flowchart TB
     Attach1["<b>Attachment Entity</b><br />file: 'home-wireframe.fig'<br
     />sizeKB: 420<br />s3Key: '...'"]
 
-    UserA["<b>User Entity</b><br />username: 'alex'<br />role: 'designer'"]
-    UserB["<b>User Entity</b><br />username: 'sam'<br />role: 'backend'"]
+    UserA["<b>User Entity</b><br />username: 'jenna'<br />role: 'designer'"]
+    UserB["<b>User Entity</b><br />username: 'matt'<br />role: 'backend'"]
 
     tasksSplit@{`{ shape: fork }`}
 
@@ -212,9 +212,9 @@ flowchart TB
 
     Task1 -->|"attachments: [attach1]"| Attach1
 
-    Task1 -->|"assignee: alex"| UserA
-    Task3 -->|"assignee: alex"| UserA
-    Task2 -->|"assignee: sam"| UserB
+    Task1 -->|"assignee: jenna"| UserA
+    Task3 -->|"assignee: jenna"| UserA
+    Task2 -->|"assignee: matt"| UserB
 </pre>
 
   <p>
