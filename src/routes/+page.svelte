@@ -20,7 +20,7 @@
         <li class="card">
           <span style="display: flex; justify-content: space-between;">
             <span>An <em>Object Graph</em> Persistence Layer</span>
-            <span>Nymph</span>
+            <span style="opacity: .6;">Nymph</span>
           </span>
 
           <ul>
@@ -48,7 +48,7 @@
         <li class="card">
           <span style="display: flex; justify-content: space-between;">
             <span>An <em>Identity</em> Management System</span>
-            <span>Tilmeld</span>
+            <span style="opacity: .6;">Tilmeld</span>
           </span>
 
           <ul>
@@ -61,7 +61,7 @@
         <li class="card">
           <span style="display: flex; justify-content: space-between;">
             <span>A <em>Querying</em> System</span>
-            <span>NymphQL</span>
+            <span style="opacity: .6;">NymphQL</span>
           </span>
 
           <ul>

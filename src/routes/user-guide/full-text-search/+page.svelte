@@ -15,11 +15,11 @@
     Previous: Transactions
   </a>
   <a
-    href={resolve('user-guide/export-and-import/')}
+    href={resolve('user-guide/client-server-security/')}
     class="button"
     style="margin: .5em;"
   >
-    Next: Export and Import
+    Next: Client-Server Security
   </a>
 </section>
 

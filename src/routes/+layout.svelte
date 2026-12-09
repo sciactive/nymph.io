@@ -120,6 +120,16 @@
               </a>
             </li>
             <li>
+              <a href={resolve('user-guide/client-server-security/')}>
+                Client-Server Security
+              </a>
+            </li>
+            <li>
+              <a href={resolve('user-guide/access-controls/')}>
+                Access Controls
+              </a>
+            </li>
+            <li>
               <a href={resolve('user-guide/export-and-import/')}>
                 Export and Import
               </a>

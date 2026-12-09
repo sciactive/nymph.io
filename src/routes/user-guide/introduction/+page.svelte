@@ -7,7 +7,9 @@
 </section>
 
 <section class="page-steps">
-  <span></span>
+  <a href={resolve('/')} class="button" style="margin: .5em;">
+    Previous: Homepage
+  </a>
   <a
     href={resolve('user-guide/creating-entities/')}
     class="button"
