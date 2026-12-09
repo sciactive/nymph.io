@@ -32,8 +32,8 @@ flowchart TB
 
     Attach1["<b class="svelte-1uha8ag">Attachment Entity</b><br class="svelte-1uha8ag"/>file: 'home-wireframe.fig'<br class="svelte-1uha8ag"/>sizeKB: 420<br class="svelte-1uha8ag"/>s3Key: '...'"]
 
-    UserA["<b class="svelte-1uha8ag">User Entity</b><br class="svelte-1uha8ag"/>username: 'alex'<br class="svelte-1uha8ag"/>role: 'designer'"]
-    UserB["<b class="svelte-1uha8ag">User Entity</b><br class="svelte-1uha8ag"/>username: 'sam'<br class="svelte-1uha8ag"/> </pre> <p class="svelte-1uha8ag">Data in Nymph.js applications are stored in objects called <em class="svelte-1uha8ag">entities</em>. Entities can contain any data representable in JSON <em class="svelte-1uha8ag">and</em> other entities. <em class="svelte-1uha8ag">Connecting entities</em> by storing them inside the data
+    UserA["<b class="svelte-1uha8ag">User Entity</b><br class="svelte-1uha8ag"/>username: 'jenna'<br class="svelte-1uha8ag"/>role: 'designer'"]
+    UserB["<b class="svelte-1uha8ag">User Entity</b><br class="svelte-1uha8ag"/>username: 'matt'<br class="svelte-1uha8ag"/> </pre> <p class="svelte-1uha8ag">Data in Nymph.js applications are stored in objects called <em class="svelte-1uha8ag">entities</em>. Entities can contain any data representable in JSON <em class="svelte-1uha8ag">and</em> other entities. <em class="svelte-1uha8ag">Connecting entities</em> by storing them inside the data
     of other entities creates the <strong class="svelte-1uha8ag">object graph</strong>. Nymph is the
     application <strong class="svelte-1uha8ag">layer</strong> that <strong class="svelte-1uha8ag">persists</strong> this object graph to the underlying database.</p> <p class="svelte-1uha8ag">Nymph is an <a href="https://en.wikipedia.org/wiki/ACID" target="_blank" class="svelte-1uha8ag">ACID compliant</a> data layer. It supports nested, atomic transactions, ensuring database consistency.</p> <p class="svelte-1uha8ag"><strong class="svelte-1uha8ag">NymphQL</strong> is the query language that Nymph.js applications use
     to select entities from the object graph. Nearly any application that could use
@@ -59,7 +59,7 @@ flowchart TB
 
     Task1 -->|"attachments: [attach1]"| Attach1
 
-    Task1 -->|"assignee: alex"| UserA
-    Task3 -->|"assignee: alex"| UserA
-    Task2 -->|"assignee: sam"| UserB
+    Task1 -->|"assignee: jenna"| UserA
+    Task3 -->|"assignee: jenna"| UserA
+    Task2 -->|"assignee: matt"| UserB
 `,h(he),d(10),h(me);var _e=r(me,8),ve=n(_e);u((e,t)=>{v(ee,`src`,e),v(ve,`href`,t)},[()=>g(`images/logo.png`),()=>p(`user-guide/introduction/`)]),i(t,b),_()}export{ni as component};

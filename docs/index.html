@@ -36,12 +36,12 @@
 		<link href="./_app/immutable/chunks/DehoQwW4.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/DHoFqgLN.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/DBGpjZ6y.js" rel="modulepreload">
-		<link href="./_app/immutable/entry/app.CwutmE_H.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/app.CGiIWkTH.js" rel="modulepreload">
 		<link href="./_app/immutable/nodes/0.DeXsytqf.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/9C0vUP4u.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/WWvAmpQm.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/DSOcP94Q.js" rel="modulepreload">
-		<link href="./_app/immutable/nodes/2.Dg8wbwC4.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/2.wiD5evSp.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/x8F9rl9C.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/Dkmk4eUq.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/CIxxzWHJ.js" rel="modulepreload">
@@ -89,8 +89,8 @@ flowchart TB
 
     Attach1["<b class="svelte-1uha8ag">Attachment Entity</b><br class="svelte-1uha8ag"/>file: 'home-wireframe.fig'<br class="svelte-1uha8ag"/>sizeKB: 420<br class="svelte-1uha8ag"/>s3Key: '...'"]
 
-    UserA["<b class="svelte-1uha8ag">User Entity</b><br class="svelte-1uha8ag"/>username: 'alex'<br class="svelte-1uha8ag"/>role: 'designer'"]
-    UserB["<b class="svelte-1uha8ag">User Entity</b><br class="svelte-1uha8ag"/>username: 'sam'<br class="svelte-1uha8ag"/>role: 'backend'"]
+    UserA["<b class="svelte-1uha8ag">User Entity</b><br class="svelte-1uha8ag"/>username: 'jenna'<br class="svelte-1uha8ag"/>role: 'designer'"]
+    UserB["<b class="svelte-1uha8ag">User Entity</b><br class="svelte-1uha8ag"/>username: 'matt'<br class="svelte-1uha8ag"/>role: 'backend'"]
 
     tasksSplit@{ shape: fork }
 
@@ -101,9 +101,9 @@ flowchart TB
 
     Task1 -->|"attachments: [attach1]"| Attach1
 
-    Task1 -->|"assignee: alex"| UserA
-    Task3 -->|"assignee: alex"| UserA
-    Task2 -->|"assignee: sam"| UserB
+    Task1 -->|"assignee: jenna"| UserA
+    Task3 -->|"assignee: jenna"| UserA
+    Task2 -->|"assignee: matt"| UserB
 </pre> <p class="svelte-1uha8ag">Data in Nymph.js applications are stored in objects called <em class="svelte-1uha8ag">entities</em>. Entities can contain any data representable in JSON <em class="svelte-1uha8ag">and</em> other entities. <em class="svelte-1uha8ag">Connecting entities</em> by storing them inside the data
     of other entities creates the <strong class="svelte-1uha8ag">object graph</strong>. Nymph is the
     application <strong class="svelte-1uha8ag">layer</strong> that <strong class="svelte-1uha8ag">persists</strong> this object graph to the underlying database.</p> <p class="svelte-1uha8ag">Nymph is an <a href="https://en.wikipedia.org/wiki/ACID" target="_blank" class="svelte-1uha8ag">ACID compliant</a> data layer. It supports nested, atomic transactions, ensuring database consistency.</p> <p class="svelte-1uha8ag"><strong class="svelte-1uha8ag">NymphQL</strong> is the query language that Nymph.js applications use
@@ -124,16 +124,16 @@ flowchart TB
 			
 			<script>
 				{
-					__sveltekit_t5xxit = {
+					__sveltekit_69d96 = {
 						base: new URL(".", location).pathname.slice(0, -1),
-						version: "1796774512029"
+						version: "1796774726133"
 					};
 
 					const element = document.currentScript.parentElement;
 
 					import("./_app/immutable/entry/start.MDR1H_Oh.js").then(async (kit) => {
-						kit.init(__sveltekit_t5xxit);
-						const app = await import("./_app/immutable/entry/app.CwutmE_H.js");
+						kit.init(__sveltekit_69d96);
+						const app = await import("./_app/immutable/entry/app.CGiIWkTH.js");
 						kit.start(app, element, {
 							node_ids: [0, 2],
 							data: [null,null],
