@@ -1,0 +1,133 @@
+<!doctype html>
+<!--
+	Editorial by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      href="/images/favicon-96x96.png"
+      sizes="96x96"
+    />
+    <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/images/apple-touch-icon.png"
+    />
+    <meta name="apple-mobile-web-app-title" content="Nymph.js" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link href="../../_app/immutable/entry/start.MDR1H_Oh.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DUTjbZNf.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DehoQwW4.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DHoFqgLN.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DBGpjZ6y.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.qHlpQdun.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/0.DRtgLfzq.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/9C0vUP4u.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/WWvAmpQm.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DSOcP94Q.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/19.B13gbMNt.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/C_7nGMVz.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/4kkIXCpV.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DuMvpDJF.js" rel="modulepreload">
+		<!--12qhfyh--><meta name="description" content="Application Data and Access Framework for Node.js and the browser."/> <meta property="og:title" content="Nymph.js"/> <meta property="og:type" content="website"/> <meta property="og:url" content="http://nymph.io/"/> <meta property="og:site_name" content="Nymph.js"/> <meta property="og:description" content="Application Data and Access Framework for Node.js and the browser."/> <link rel="icon" href="../../images/cropped-logo-32x32.png" sizes="32x32"/> <link rel="icon" href="../../images/cropped-logo-192x192.png" sizes="192x192"/> <link rel="apple-touch-icon" href="../../images/cropped-logo-180x180.png"/> <meta name="msapplication-TileImage" content="../../images/cropped-logo-270x270.png"/> <link rel="stylesheet" href="../../css/main.css"/><!----><!--1bjofx6--><!----><title>Client-Server Security - User Guide - Nymph.js</title>
+		<link href="../../_app/immutable/assets/0.BjBFeJXM.css" rel="stylesheet">
+  </head>
+  <body class="is-preload">
+    <!--[--><!--[--><!--[0--><!--[--><div id="main" tabindex="0" role="button"><div class="inner"><header id="header"><div class="logo"><a href="../../" class="logo"><strong style="color: var(--nymph-indigo);">Nymph<span style="color: var(--nymph-teal);">.js</span></strong></a></div> <ul class="icons"><li><a href="https://port87.social/@hperrin" target="_blank" rel="noreferrer" class="icon brands" title="Mastodon"><svg style="width: 24px; height: 24px; vertical-align: middle;" viewBox="0 0 24 24"><path fill="currentColor" d="M20.94,14C20.66,15.41 18.5,16.96 15.97,17.26C14.66,17.41 13.37,17.56 12,17.5C9.75,17.39 8,16.96 8,16.96V17.58C8.32,19.8 10.22,19.93 12.03,20C13.85,20.05 15.47,19.54 15.47,19.54L15.55,21.19C15.55,21.19 14.27,21.87 12,22C10.75,22.07 9.19,21.97 7.38,21.5C3.46,20.45 2.78,16.26 2.68,12L2.67,8.57C2.67,4.23 5.5,2.96 5.5,2.96C6.95,2.3 9.41,2 11.97,2H12.03C14.59,2 17.05,2.3 18.5,2.96C18.5,2.96 21.33,4.23 21.33,8.57C21.33,8.57 21.37,11.78 20.94,14M18,8.91C18,7.83 17.7,7 17.15,6.35C16.59,5.72 15.85,5.39 14.92,5.39C13.86,5.39 13.05,5.8 12.5,6.62L12,7.5L11.5,6.62C10.94,5.8 10.14,5.39 9.07,5.39C8.15,5.39 7.41,5.72 6.84,6.35C6.29,7 6,7.83 6,8.91V14.17H8.1V9.06C8.1,8 8.55,7.44 9.46,7.44C10.46,7.44 10.96,8.09 10.96,9.37V12.16H13.03V9.37C13.03,8.09 13.53,7.44 14.54,7.44C15.44,7.44 15.89,8 15.89,9.06V14.17H18V8.91Z"></path></svg><!----></a></li> <li><a href="https://forge.sciactive.com/sciactive/nymphjs" target="_blank" rel="noreferrer" class="icon brands" title="Repo"><svg style="width: 24px; height: 24px; vertical-align: middle;" viewBox="0 0 24 24"><path fill="currentColor" d="M2.6,10.59L8.38,4.8L10.07,6.5C9.83,7.35 10.22,8.28 11,8.73V14.27C10.4,14.61 10,15.26 10,16A2,2 0 0,0 12,18A2,2 0 0,0 14,16C14,15.26 13.6,14.61 13,14.27V9.41L15.07,11.5C15,11.65 15,11.82 15,12A2,2 0 0,0 17,14A2,2 0 0,0 19,12A2,2 0 0,0 17,10C16.82,10 16.65,10 16.5,10.07L13.93,7.5C14.19,6.57 13.71,5.55 12.78,5.16C12.35,5 11.9,4.96 11.5,5.07L9.8,3.38L10.59,2.6C11.37,1.81 12.63,1.81 13.41,2.6L21.4,10.59C22.19,11.37 22.19,12.63 21.4,13.41L13.41,21.4C12.63,22.19 11.37,22.19 10.59,21.4L2.6,13.41C1.81,12.63 1.81,11.37 2.6,10.59Z"></path></svg><!----></a></li></ul></header><!----> <!--[--><!--[-1--><!--[--><section><!--[0--><header class="major"><h1 style="font-size: 3em;"><!---->Client-Server Security<!----></h1></header><!--]--><!----><p>Nymph provides a robust security model to allow entities to be safely and easily used on the client.</p><p>Entities are accessible by default to the client through both the API server and the PubSub server. You can control this with the following static properties on your entity classes:</p><ul><li><code>clientEnabled</code> - Whether the entity class should be accessible on the frontend through the API and PubSub servers. If this is false, any request from the client that attempts to use the class will fail.</li> <li><code>pubSubEnabled</code> - Whether this entity class should publish changes to PubSub servers. If this is false, but clientEnabled is true, then PubSub subscriptions for this entity class can be requested, but will never be updated.</li></ul><p>Entities that are accessible can then control what properties and methods are accessible to the client in a few different ways with the following properties.</p><!--[-1--><!----><h3><!---->Data<!----><!----></h3><!----><!--]--><!----><ul><li><p><code>searchRestrictedData</code> static property</p><p>Properties that will not be searchable from the frontend. If the frontend includes any of these properties in any of their clauses or the sort option, they will be filtered out before the search is executed.</p></li> <li><p><code>$privateData</code> instance property</p><p>Properties that will not be serialized into JSON with toJSON(). This can be considered a denylist, because these properties will not be set with incoming JSON.</p><p>Clients <strong><strong>CAN</strong></strong> still determine what is in these properties, unless they are also listed in searchRestrictedData.</p></li> <li><p><code>$protectedData</code> instance property</p><p>Properties that can only be modified by server side code. They will still be visible on the frontend, unlike $privateData, but any changes to them that come from the frontend will be ignored.</p><p>In addition to what's listed here, all of the access control properties will be included when Tilmeld is being used. These are:</p><ul><li>acUser</li> <li>acGroup</li> <li>acOther</li> <li>acRead</li> <li>acWrite</li> <li>acFull</li> <li>user</li> <li>group</li></ul><p>If you need to let the client modify these, you should modify them through client enabled methods instead, for safety.</p></li> <li><p><code>$allowlistData</code> instance property</p><p>If this is defined, then it lists the only properties that will be accepted from the client. Any other properties will be ignored.</p><p>If you use an allowlist, you don't need to use $protectedData, since you can simply leave those entries out of $allowlistData.</p></li></ul><!--[-1--><!----><h3><!---->Tags<!----><!----></h3><!----><!--]--><!----><ul><li><p><code>$protectedTags</code> instance property</p><p>Tags that can only be added/removed by server side code. They will still be visible on the frontend, but any changes to them that come from the frontend will be ignored.</p></li> <li><p><code>$allowlistTags</code> instance property</p><p>If this is defined, then it lists the only tags that will be accepted from the client. Any other tags will be ignored.</p><p>If you use an allowlist, you don't need to use $protectedTags, since you can simply leave those entries out of $allowlistTags.</p></li></ul><!--[-1--><!----><h3><!---->Methods<!----><!----></h3><!----><!--]--><!----><ul><li><p><code>clientEnabledStaticMethods</code> static property</p><p>The names of static methods allowed to be called by the frontend with serverCallStatic.</p></li> <li><p><code>$clientEnabledMethods</code> instance property</p><p>The names of methods allowed to be called by the frontend with serverCall.</p></li></ul><!--[1--><header class="major"><h2><!---->In Practice<!----></h2></header><!--]--><!----><p>By default, nothing is restricted, protected, or private other than the access control properties, so the client is free to set whatever data it wants. This is not safe, so you should define these properties as needed to be the most restrictive you can.</p><p>One common pattern to conditionally define these properties is to define an <code>$updateDataProtection</code> method that is called directly after data is filled.</p><div class="code-block" data-language="ts"><!--[-1--><!--]--> <div class="code-block-body"><!--[0--><div class="code-block-actions"><span class="code-block-status" role="status"></span> <button type="button" class="code-block-copy" aria-label="Copy code">Copy</button></div><!--]--> <pre class="twinkleplop language-ts" data-language="ts"><code><span class="l"><span class="tok comment">// ...</span></span>
+<span class="l"></span>
+<span class="l"><span class="tok keyword">class</span> <span class="tok class_name">MyEntity</span> <span class="tok keyword">extends</span> <span class="tok class_name">Entity</span><span class="tok punctuation">&lt;</span><span class="tok type">MyEntityData</span><span class="tok punctuation">></span> <span class="tok punctuation">{</span></span>
+<span class="l">  <span class="tok comment">// ...</span></span>
+<span class="l"></span>
+<span class="l">  <span class="tok comment">// Don't let the client determine what's in secret by clever search queries.</span></span>
+<span class="l">  <span class="tok keyword">public</span> <span class="tok keyword">static</span> <span class="tok identifier">searchRestrictedData</span> <span class="tok operator">=</span> <span class="tok punctuation">[</span><span class="tok string">'secret'</span><span class="tok punctuation">];</span></span>
+<span class="l">  <span class="tok comment">// By default, keep secret private.</span></span>
+<span class="l">  <span class="tok keyword">protected</span> <span class="tok identifier">$privateData</span> <span class="tok operator">=</span> <span class="tok punctuation">[</span><span class="tok string">'secret'</span><span class="tok punctuation">];</span></span>
+<span class="l">  <span class="tok comment">// By default, let the user modify the name.</span></span>
+<span class="l">  <span class="tok keyword">protected</span> <span class="tok identifier">$allowlistData</span> <span class="tok operator">=</span> <span class="tok punctuation">[</span><span class="tok string">'name'</span><span class="tok punctuation">];</span></span>
+<span class="l">  <span class="tok comment">// By default, don't allow the user to set any tags.</span></span>
+<span class="l">  <span class="tok keyword">protected</span> <span class="tok identifier">$allowlistTags</span> <span class="tok operator">=</span> <span class="tok punctuation">[];</span></span>
+<span class="l">  <span class="tok comment">// By default, don't allow any methods.</span></span>
+<span class="l">  <span class="tok keyword">protected</span> <span class="tok identifier">$clientEnabledMethods</span> <span class="tok operator">=</span> <span class="tok punctuation">[];</span></span>
+<span class="l"></span>
+<span class="l">  <span class="tok comment">// ...</span></span>
+<span class="l"></span>
+<span class="l">  <span class="tok keyword">public</span> <span class="tok function">$putData</span><span class="tok punctuation">(</span><span class="tok parameter">data</span><span class="tok punctuation">:</span> <span class="tok type">MyEntityData</span><span class="tok punctuation">,</span> <span class="tok parameter">sdata</span><span class="tok operator">?</span><span class="tok punctuation">:</span> <span class="tok type">SerializedEntityData</span><span class="tok punctuation">)</span> <span class="tok punctuation">{</span></span>
+<span class="l">    <span class="tok keyword">super</span><span class="tok punctuation">.</span><span class="tok function">$putData</span><span class="tok punctuation">(</span><span class="tok identifier">data</span><span class="tok punctuation">,</span> <span class="tok identifier">sdata</span><span class="tok punctuation">);</span></span>
+<span class="l">    <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok function">$updateDataProtection</span><span class="tok punctuation">();</span></span>
+<span class="l">  <span class="tok punctuation">}</span></span>
+<span class="l"></span>
+<span class="l">  <span class="tok comment">/**</span></span>
+<span class="l"><span class="tok comment">   * Update the data protection arrays.</span></span>
+<span class="l"><span class="tok comment">   */</span></span>
+<span class="l">  <span class="tok keyword">public</span> <span class="tok function">$updateDataProtection</span><span class="tok punctuation">()</span> <span class="tok punctuation">{</span></span>
+<span class="l">    <span class="tok keyword">const</span> <span class="tok constant">tilmeld</span> <span class="tok operator">=</span> <span class="tok function">enforceTilmeld</span><span class="tok punctuation">(</span><span class="tok keyword">this</span><span class="tok punctuation">);</span></span>
+<span class="l"></span>
+<span class="l">    <span class="tok comment">// Start off with the defaults. (Ideally these would be defined elsewhere so</span></span>
+<span class="l">    <span class="tok comment">// you don't have to repeat yourself.)</span></span>
+<span class="l">    <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">$privateData</span> <span class="tok operator">=</span> <span class="tok punctuation">[</span><span class="tok string">'secret'</span><span class="tok punctuation">];</span></span>
+<span class="l">    <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">$allowlistData</span> <span class="tok operator">=</span> <span class="tok punctuation">[</span><span class="tok string">'name'</span><span class="tok punctuation">];</span></span>
+<span class="l">    <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">$allowlistTags</span> <span class="tok operator">=</span> <span class="tok punctuation">[];</span></span>
+<span class="l">    <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">$clientEnabledMethods</span> <span class="tok operator">=</span> <span class="tok punctuation">[];</span></span>
+<span class="l"></span>
+<span class="l">    <span class="tok keyword">if</span> <span class="tok punctuation">(</span><span class="tok identifier">tilmeld</span><span class="tok punctuation">.</span><span class="tok function">gatekeeper</span><span class="tok punctuation">(</span><span class="tok string">'givesecrets'</span><span class="tok punctuation">))</span> <span class="tok punctuation">{</span></span>
+<span class="l">      <span class="tok comment">// Secret givers can see the secret prop.</span></span>
+<span class="l">      <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">$privateData</span> <span class="tok operator">=</span> <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">$privateData</span><span class="tok punctuation">.</span><span class="tok function">filter</span><span class="tok punctuation">((</span><span class="tok parameter">prop</span><span class="tok punctuation">)</span> <span class="tok operator">=></span> <span class="tok identifier">prop</span> <span class="tok operator">!==</span> <span class="tok string">'secret'</span><span class="tok punctuation">);</span></span>
+<span class="l">      <span class="tok comment">// And edit it.</span></span>
+<span class="l">      <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">$allowlistData</span><span class="tok punctuation">.</span><span class="tok function">push</span><span class="tok punctuation">(</span><span class="tok string">'secret'</span><span class="tok punctuation">);</span></span>
+<span class="l">    <span class="tok punctuation">}</span></span>
+<span class="l"></span>
+<span class="l">    <span class="tok keyword">if</span> <span class="tok punctuation">(</span><span class="tok identifier">tilmeld</span><span class="tok punctuation">.</span><span class="tok function">gatekeeper</span><span class="tok punctuation">(</span><span class="tok string">'projectmanager'</span><span class="tok punctuation">))</span> <span class="tok punctuation">{</span></span>
+<span class="l">      <span class="tok comment">// Project managers can archive the entity.</span></span>
+<span class="l">      <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">$allowlistTags</span><span class="tok punctuation">.</span><span class="tok function">push</span><span class="tok punctuation">(</span><span class="tok string">'archive'</span><span class="tok punctuation">);</span></span>
+<span class="l">    <span class="tok punctuation">}</span></span>
+<span class="l"></span>
+<span class="l">    <span class="tok keyword">if</span> <span class="tok punctuation">(</span><span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">guid</span> <span class="tok operator">!=</span> <span class="tok keyword">null</span> <span class="tok operator">&amp;&amp;</span> <span class="tok identifier">tilmeld</span><span class="tok punctuation">.</span><span class="tok identifier">currentUser</span><span class="tok operator">?.</span><span class="tok function">$is</span><span class="tok punctuation">(</span><span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">user</span><span class="tok punctuation">))</span> <span class="tok punctuation">{</span></span>
+<span class="l">      <span class="tok comment">// The owner of the entity can use the $submit method.</span></span>
+<span class="l">      <span class="tok keyword">this</span><span class="tok punctuation">.</span><span class="tok identifier">$clientEnabledMethods</span><span class="tok punctuation">.</span><span class="tok function">push</span><span class="tok punctuation">(</span><span class="tok string">'$submit'</span><span class="tok punctuation">);</span></span>
+<span class="l">    <span class="tok punctuation">}</span></span>
+<span class="l">  <span class="tok punctuation">}</span></span>
+<span class="l"></span>
+<span class="l">  <span class="tok comment">// ...</span></span>
+<span class="l"><span class="tok punctuation">}</span></span></code></pre><!----></div> <!--[-1--><!--]--></div><!----><!----><!----></section> <section class="page-steps"><a href="../../user-guide/full-text-search/" class="button" style="margin: .5em;">Previous: Full Text Search</a> <a href="../../user-guide/access-controls/" class="button" style="margin: .5em;">Next: Access Controls</a></section><!--]--><!--]--><!--]--><!----> <footer id="footer"><p class="copyright">© SciActive Inc. All rights reserved. Design by: <a href="https://html5up.net">HTML5 UP</a>.</p></footer></div></div>  <div id="sidebar" role="navigation"><div class="inner"><section id="top-panel" class="alt"><div class="title"><img class="logo" src="../../images/web-logo.png" alt="SciActive"/> <span class="name">SciActive</span></div></section> <nav id="menu"><ul><li><a href="../../">Homepage</a></li> <li><span class="opener static">User Guide</span> <ul><li><a href="../../user-guide/introduction/">Introduction</a></li> <li><a href="../../user-guide/creating-entities/">Creating Entities</a></li> <li><a href="../../user-guide/entity-querying/">Entity Querying</a></li> <li><a href="../../user-guide/subscribing-to-queries/">Subscribing to Queries</a></li> <li><a href="../../user-guide/entity-class/">Entity Class</a></li> <li><a href="../../user-guide/defining-entities/">Defining Entities</a></li> <li><a href="../../user-guide/uids/">UIDs</a></li> <li><a href="../../user-guide/transactions/">Transactions</a></li> <li><a href="../../user-guide/full-text-search/">Full Text Search</a></li> <li><a href="../../user-guide/client-server-security/">Client-Server Security</a></li> <li><a href="../../user-guide/access-controls/">Access Controls</a></li> <li><a href="../../user-guide/export-and-import/">Export and Import</a></li></ul></li> <li><span class="opener static">Packages</span> <ul><li><a href="../../packages/nymph/">Nymph</a></li> <li><a href="../../packages/driver-mysql/">MySQL Driver</a></li> <li><a href="../../packages/driver-postgresql/">PostgreSQL Driver</a></li> <li><a href="../../packages/driver-sqlite3/">SQLite3 Driver</a></li> <li><a href="../../packages/server/">API Server</a></li> <li><a href="../../packages/pubsub/">PubSub Server</a></li> <li><a href="../../packages/client/">Client</a></li> <li><a href="../../packages/tilmeld/">Tilmeld</a></li> <li><a href="../../packages/tilmeld-client/">Tilmeld Client</a></li> <li><a href="../../packages/tilmeld-components/">Tilmeld Components</a></li> <li><a href="../../packages/tilmeld-setup/">Tilmeld Setup</a></li> <li><a href="../../packages/sorter/">Entity Sorter</a></li> <li><a href="../../packages/query-parser/">Query Parser</a></li> <li><a href="../../packages/guid/">GUID Generator</a></li></ul></li></ul></nav> <section><header class="major"><h2>Get in touch</h2></header> <p>Nymph.js is a product of SciActive Inc. You can contact SciActive by
+        email or post, or follow on Mastodon.</p> <ul class="contact"><li class="icon"><svg style="width: 24px; height: 24px; vertical-align: middle;" viewBox="0 0 24 24"><path fill="currentColor" d="M20.94,14C20.66,15.41 18.5,16.96 15.97,17.26C14.66,17.41 13.37,17.56 12,17.5C9.75,17.39 8,16.96 8,16.96V17.58C8.32,19.8 10.22,19.93 12.03,20C13.85,20.05 15.47,19.54 15.47,19.54L15.55,21.19C15.55,21.19 14.27,21.87 12,22C10.75,22.07 9.19,21.97 7.38,21.5C3.46,20.45 2.78,16.26 2.68,12L2.67,8.57C2.67,4.23 5.5,2.96 5.5,2.96C6.95,2.3 9.41,2 11.97,2H12.03C14.59,2 17.05,2.3 18.5,2.96C18.5,2.96 21.33,4.23 21.33,8.57C21.33,8.57 21.37,11.78 20.94,14M18,8.91C18,7.83 17.7,7 17.15,6.35C16.59,5.72 15.85,5.39 14.92,5.39C13.86,5.39 13.05,5.8 12.5,6.62L12,7.5L11.5,6.62C10.94,5.8 10.14,5.39 9.07,5.39C8.15,5.39 7.41,5.72 6.84,6.35C6.29,7 6,7.83 6,8.91V14.17H8.1V9.06C8.1,8 8.55,7.44 9.46,7.44C10.46,7.44 10.96,8.09 10.96,9.37V12.16H13.03V9.37C13.03,8.09 13.53,7.44 14.54,7.44C15.44,7.44 15.89,8 15.89,9.06V14.17H18V8.91Z"></path></svg><!----> <a href="https://port87.social/@hperrin" target="_blank" rel="noreferrer">@hperrin@port87.social on Mastodon</a></li> <li class="icon"><svg style="width: 24px; height: 24px; vertical-align: middle;" viewBox="0 0 24 24"><path fill="currentColor" d="M20,8L12,13L4,8V6L12,11L20,6M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4Z"></path></svg><!----> <a href="mailto:someone@example.com">(loading...)</a></li> <li class="icon"><svg style="width: 24px; height: 24px; vertical-align: middle;" viewBox="0 0 24 24"><path fill="currentColor" d="M12,11.5A2.5,2.5 0 0,1 9.5,9A2.5,2.5 0 0,1 12,6.5A2.5,2.5 0 0,1 14.5,9A2.5,2.5 0 0,1 12,11.5M12,2A7,7 0 0,0 5,9C5,14.25 12,22 12,22C12,22 19,14.25 19,9A7,7 0 0,0 12,2Z"></path></svg><!----> SciActive Inc<br/> 310 S Twin Oaks Valley Rd #107<br/> PMB 422<br/> San Marcos, CA 92078</li></ul></section></div> <!--[-1--><!--]--></div><!--]--><!--]--><!--]--><!----> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_270cft = {
+						base: new URL("../..", location).pathname.slice(0, -1),
+						version: "1796858392822"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("../../_app/immutable/entry/start.MDR1H_Oh.js").then(async (kit) => {
+						kit.init(__sveltekit_270cft);
+						const app = await import("../../_app/immutable/entry/app.qHlpQdun.js");
+						kit.start(app, element, {
+							node_ids: [0, 19],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		
+  </body>
+</html>
