@@ -9,7 +9,7 @@
     content="Nymph.js - Application Data and Access Framework"
   />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="http://nymph.io/" />
+  <meta property="og:url" content="https://nymph.io/" />
   <meta property="og:site_name" content="Nymph.js" />
   <meta
     property="og:description"
