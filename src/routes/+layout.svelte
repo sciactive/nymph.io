@@ -2,16 +2,23 @@
 <svelte:head>
   <meta
     name="description"
-    content="Application Data and Access Framework for Node.js and the browser."
+    content="Data and Access Framework for Node.js applications featuring the Nymph object graph persistence layer, NymphQL queries, PubSub sync, and Tilmeld identity management."
   />
-  <meta property="og:title" content="Nymph.js" />
+  <meta
+    property="og:title"
+    content="Nymph.js - Application Data and Access Framework"
+  />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="http://nymph.io/" />
   <meta property="og:site_name" content="Nymph.js" />
   <meta
     property="og:description"
-    content="Application Data and Access Framework for Node.js and the browser."
+    content="Data and Access Framework for Node.js applications featuring the Nymph object graph persistence layer, NymphQL queries, PubSub sync, and Tilmeld identity management."
   />
+  <meta property="og:image" content="https://nymph.io/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/jpeg" />
 
   <link
     rel="icon"
