@@ -23,7 +23,6 @@
     width: calc(50% - #{$gutter});
     background: _palette(bg-alt);
     border: 1px solid _palette(border);
-    border-left: 4px solid var(--nymph-indigo);
     border-radius: 10px;
     padding: 1.1rem 1.25rem;
     font-weight: 600;
@@ -140,7 +139,6 @@
     .card {
       background: _palette(bg-alt);
       border: 1px solid _palette(border);
-      border-left: 4px solid var(--nymph-indigo);
       border-radius: 10px;
       padding: 1.1rem 1.25rem;
       font-weight: 600;

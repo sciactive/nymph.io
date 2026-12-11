@@ -2248,7 +2248,6 @@ button:disabled,
   width: calc(50% - 3em);
   background: #f5f6f7;
   border: 1px solid rgba(127, 136, 143, 0.75);
-  border-left: 4px solid var(--nymph-indigo);
   border-radius: 10px;
   padding: 1.1rem 1.25rem;
   font-weight: 600;
@@ -2366,7 +2365,6 @@ button:disabled,
 .definition-box .cards .card {
   background: #f5f6f7;
   border: 1px solid rgba(127, 136, 143, 0.75);
-  border-left: 4px solid var(--nymph-indigo);
   border-radius: 10px;
   padding: 1.1rem 1.25rem;
   font-weight: 600;
