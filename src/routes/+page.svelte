@@ -233,12 +233,14 @@ flowchart TB
   </p>
   <p>
     <strong>NymphQL</strong> is the query language that Nymph.js applications use
-    to select entities from the object graph. Nearly any application that could use
-    a relational database to store its data could just as easily use an object graph.
+    to select entities from the object graph. With NymphQL, nearly any application
+    that could use a relational database to store its data could just as easily use
+    an object graph.
   </p>
   <p>
-    NymphQL features a Full-Text-Search engine, that works consistently across
-    all of its database drivers, with a simple, intuitive syntax.
+    NymphQL features a <strong>Full-Text-Search engine</strong>, that works
+    consistently across all of its database drivers, with a simple, intuitive
+    syntax.
   </p>
   <p>
     <!--
