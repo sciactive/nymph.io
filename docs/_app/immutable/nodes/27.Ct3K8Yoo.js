@@ -1,8 +1,6 @@
 import{F as e,K as t,L as n,N as r,S as i,U as a,V as o,W as s,X as c,Z as l,at as u,g as d,h as f,m as p,n as m,nt as h,ot as g,tt as _,y as v}from"../chunks/DHoFqgLN.js";import"../chunks/DSOcP94Q.js";import{i as y,n as b,t as x}from"../chunks/C_7nGMVz.js";import{t as S}from"../chunks/DuMvpDJF.js";var C=new Set([`$$slots`,`$$events`,`$$legacy`]),w=e(`<pre class="twinkleplop language-ts" data-language="ts"><code><span class="l"><span class="tok keyword">let</span> <span class="tok identifier">smiths</span><span class="tok punctuation">:</span> <span class="tok type">User</span><span class="tok punctuation">[]</span> <span class="tok operator">=</span> <span class="tok punctuation">[];</span></span>
 <span class="l"><span class="tok identifier">pubsub</span><span class="tok punctuation">.</span><span class="tok function">subscribeEntities</span><span class="tok punctuation">(</span></span>
-<span class="l">  <span class="tok punctuation">&#123;</span></span>
-<span class="l">    <span class="tok property">class</span><span class="tok punctuation">:</span> <span class="tok identifier">User</span><span class="tok punctuation">,</span></span>
-<span class="l">  <span class="tok punctuation">&#125;,</span></span>
+<span class="l">  <span class="tok punctuation">&#123;</span> <span class="tok property">class</span><span class="tok punctuation">:</span> <span class="tok identifier">User</span> <span class="tok punctuation">&#125;,</span></span>
 <span class="l">  <span class="tok punctuation">&#123;</span></span>
 <span class="l">    <span class="tok property">type</span><span class="tok punctuation">:</span> <span class="tok string">&#39;&amp;&#39;</span><span class="tok punctuation">,</span></span>
 <span class="l">    <span class="tok property">like</span><span class="tok punctuation">:</span> <span class="tok punctuation">[</span><span class="tok string">&#39;name&#39;</span><span class="tok punctuation">,</span> <span class="tok string">&#39;% Smith&#39;</span><span class="tok punctuation">],</span></span>
@@ -22,9 +20,7 @@ import{F as e,K as t,L as n,N as r,S as i,U as a,V as o,W as s,X as c,Z as l,at 
 <span class="l">  <span class="tok punctuation">&#125;,</span></span>
 <span class="l"><span class="tok punctuation">);</span></span></code></pre>`),T=e(`<pre class="twinkleplop language-ts" data-language="ts"><code><span class="l"><span class="tok keyword">let</span> <span class="tok identifier">smiths</span><span class="tok punctuation">:</span> <span class="tok type">User</span><span class="tok punctuation">[]</span> <span class="tok operator">=</span> <span class="tok punctuation">[];</span></span>
 <span class="l"><span class="tok identifier">pubsub</span><span class="tok punctuation">.</span><span class="tok function">subscribeEntities</span><span class="tok punctuation">(</span></span>
-<span class="l">  <span class="tok punctuation">&#123;</span></span>
-<span class="l">    <span class="tok property">class</span><span class="tok punctuation">:</span> <span class="tok identifier">User</span><span class="tok punctuation">,</span></span>
-<span class="l">  <span class="tok punctuation">&#125;,</span></span>
+<span class="l">  <span class="tok punctuation">&#123;</span> <span class="tok property">class</span><span class="tok punctuation">:</span> <span class="tok identifier">User</span> <span class="tok punctuation">&#125;,</span></span>
 <span class="l">  <span class="tok punctuation">&#123;</span></span>
 <span class="l">    <span class="tok property">type</span><span class="tok punctuation">:</span> <span class="tok string">&#39;&amp;&#39;</span><span class="tok punctuation">,</span></span>
 <span class="l">    <span class="tok property">like</span><span class="tok punctuation">:</span> <span class="tok punctuation">[</span><span class="tok string">&#39;name&#39;</span><span class="tok punctuation">,</span> <span class="tok string">&#39;% Smith&#39;</span><span class="tok punctuation">],</span></span>
@@ -43,9 +39,7 @@ import{F as e,K as t,L as n,N as r,S as i,U as a,V as o,W as s,X as c,Z as l,at 
 <span class="l">  <span class="tok punctuation">&#125;,</span></span>
 <span class="l"><span class="tok punctuation">);</span></span></code></pre>`),E=e(`<pre class="twinkleplop language-ts" data-language="ts"><code><span class="l"><span class="tok keyword">let</span> <span class="tok identifier">smiths</span><span class="tok punctuation">:</span> <span class="tok type">User</span><span class="tok punctuation">[]</span> <span class="tok operator">=</span> <span class="tok punctuation">[];</span></span>
 <span class="l"><span class="tok keyword">let</span> <span class="tok identifier">subscription</span> <span class="tok operator">=</span> <span class="tok identifier">pubsub</span><span class="tok punctuation">.</span><span class="tok function">subscribeEntities</span><span class="tok punctuation">(</span></span>
-<span class="l">  <span class="tok punctuation">&#123;</span></span>
-<span class="l">    <span class="tok property">class</span><span class="tok punctuation">:</span> <span class="tok identifier">User</span><span class="tok punctuation">,</span></span>
-<span class="l">  <span class="tok punctuation">&#125;,</span></span>
+<span class="l">  <span class="tok punctuation">&#123;</span> <span class="tok property">class</span><span class="tok punctuation">:</span> <span class="tok identifier">User</span> <span class="tok punctuation">&#125;,</span></span>
 <span class="l">  <span class="tok punctuation">&#123;</span></span>
 <span class="l">    <span class="tok property">type</span><span class="tok punctuation">:</span> <span class="tok string">&#39;&amp;&#39;</span><span class="tok punctuation">,</span></span>
 <span class="l">    <span class="tok property">like</span><span class="tok punctuation">:</span> <span class="tok punctuation">[</span><span class="tok string">&#39;name&#39;</span><span class="tok punctuation">,</span> <span class="tok string">&#39;% Smith&#39;</span><span class="tok punctuation">],</span></span>
@@ -79,9 +73,7 @@ import{F as e,K as t,L as n,N as r,S as i,U as a,V as o,W as s,X as c,Z as l,at 
 <span class="l">  <span class="tok identifier">subscription</span><span class="tok punctuation">.</span><span class="tok function">unsubscribe</span><span class="tok punctuation">();</span></span>
 <span class="l"><span class="tok punctuation">&#125;);</span></span></code></pre>`),O=e(`<!><p>Subscribing to a query lets you receive updates to that query. This is a powerful tool for collaborative apps. It's also just as easy as making a regular entity query.</p><p>Before we get started, you can follow the <!> page to set up a PubSub server.</p><p>You can use the <code>subscribeEntities</code> method on PubSub to subscribe to a query. It will return a function you can call to subscribe to the query. That function accepts a resolve and reject callback, similar to a promise. The resolve function will receive an update, which will at first be an array of entities, then will be an update object with instructions that <code>updateArray</code> uses to update the original array. One thing to note is that this is <strong><strong>not</strong></strong> the same as a promise, because the resolve callback will be called multiple times, and you cannot use it with the <code>await</code> keyword.</p><!><p>You can also receive a count of how many subscribers there are to that query (if the option has been enabled on the server). The count is given to a third callback. It's probably a bad idea to enable this option for most applications, which is why it is disabled by default.</p><!><p>To unsubscribe from the query, use the <code>unsubscribe</code> method on the <code>PubSubSubscription</code> object returned by the function.</p><!><p>You can subscribe to changes to an entity with the <code>subscribeWith</code> method. This method accepts the callbacks directly and returns a <code>PubSubSubscription</code> object.</p><!><p><strong><strong>Warning:</strong></strong> Subscriptions can lead to resource leaks if left open. Take care to unsubscribe to every query you are no longer watching.</p><p><strong><strong>Warning:</strong></strong> The PubSub server is smart about removing entities that no longer match a query, but there are some queries that can have changes in their matching entities without any change to their data (like relative time queries). These queries won't necessarily be updated correctly in due time by the PubSub server.</p>`,1);function k(e,i){let o=p(i,C);x(e,f(()=>o,{children:(e,i)=>{var o=O(),c=s(o);y(c,{level:1,children:(e,t)=>{u();var i=n(`Subscribing to Queries`);r(e,i)},$$slots:{default:!0}});var l=t(c,2),d=t(a(l));b(d,{href:`/packages/pubsub/`,children:(e,t)=>{u();var i=n(`PubSub Server Package`);r(e,i)},$$slots:{default:!0}}),u(),g(l);var f=t(l,2);S(f,{lang:`ts`,code:`let smiths: User[] = [];
 pubsub.subscribeEntities(
-  {
-    class: User,
-  },
+  { class: User },
   {
     type: '&',
     like: ['name', '% Smith'],
@@ -101,9 +93,7 @@ pubsub.subscribeEntities(
   },
 );`,children:(e,t)=>{var n=w();r(e,n)},$$slots:{default:!0}});var p=t(f,2);S(p,{lang:`ts`,code:`let smiths: User[] = [];
 pubsub.subscribeEntities(
-  {
-    class: User,
-  },
+  { class: User },
   {
     type: '&',
     like: ['name', '% Smith'],
@@ -122,9 +112,7 @@ pubsub.subscribeEntities(
   },
 );`,children:(e,t)=>{var n=T();r(e,n)},$$slots:{default:!0}});var m=t(p,2);S(m,{lang:`ts`,code:`let smiths: User[] = [];
 let subscription = pubsub.subscribeEntities(
-  {
-    class: User,
-  },
+  { class: User },
   {
     type: '&',
     like: ['name', '% Smith'],
