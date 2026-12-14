@@ -185,38 +185,6 @@
     <h2>The Object Graph</h2>
   </header>
 
-  <pre
-    class="mermaid"
-    style="display: flex; justify-content: center;"
-    title="Example Object Graph">
-flowchart TB
-    Project["<b>Project Entity</b><br />name: 'Website Redesign'<br
-    />status: 'active'<br />tags: ['q4']"]
-
-    Task1["<b>Task Entity #1</b><br />title: 'Wireframe home'<br />done: true"]
-    Task2["<b>Task Entity #2</b><br />title: 'Build API'<br />done: false"]
-    Task3["<b>Task Entity #3</b><br />title: 'QA & launch'<br />done: false"]
-
-    Attach1["<b>Attachment Entity</b><br />file: 'home-wireframe.fig'<br
-    />sizeKB: 420<br />s3Key: '...'"]
-
-    UserA["<b>User Entity</b><br />username: 'jenna'<br />role: 'designer'"]
-    UserB["<b>User Entity</b><br />username: 'matt'<br />role: 'backend'"]
-
-    tasksSplit@{`{ shape: fork }`}
-
-    Project -->|"tasks: [task1, task2, task3]"| tasksSplit
-    tasksSplit --> Task1
-    tasksSplit --> Task2
-    tasksSplit --> Task3
-
-    Task1 -->|"attachments: [attach1]"| Attach1
-
-    Task1 -->|"assignee: jenna"| UserA
-    Task3 -->|"assignee: jenna"| UserA
-    Task2 -->|"assignee: matt"| UserB
-</pre>
-
   <p>
     Data in Nymph.js applications are stored in objects called <em>
       entities
@@ -227,9 +195,82 @@ flowchart TB
     this object graph to the underlying database.
   </p>
   <p>
-    Nymph is an <a href="https://en.wikipedia.org/wiki/ACID" target="_blank">
+    The object graph for a team's task manager app might look something like
+    this:
+  </p>
+  <pre
+    class="mermaid"
+    style="display: flex; justify-content: center;"
+    title="Example Object Graph">
+flowchart TB
+    subgraph projectGraph["Project"]
+      Project1@{`{ shape: rect, label: "<b>Project Entity #1</b><br />name: 'Website Redesign'<br />status: 'active'<br />tags: ['q4']" }`}
+    end
+
+    subgraph taskGraph["Task"]
+      Task1@{`{ shape: rect, label: "<b>Task Entity #1</b><br />title: 'Wireframe home'<br />done: true" }`}
+      Task2@{`{ shape: rect, label: "<b>Task Entity #2</b><br />title: 'Build API'<br />done: false" }`}
+      Task3@{`{ shape: rect, label: "<b>Task Entity #3</b><br />title: 'QA & launch'<br />done: false" }`}
+    end
+
+    projectGraph ~~~ taskGraph
+
+    subgraph attachGraph["Attachment"]
+      Attach1@{`{ shape: rect, label: "<b>Attachment Entity #1</b><br />file: 'home-wireframe.fig'<br />sizeKB: 420<br />s3Key: '...'" }`}
+      Attach2@{`{ shape: rect, label: "<b>Attachment Entity #2</b><br />file: 'api-contract.docx'<br />sizeKB: 1307<br />s3Key: '...'" }`}
+    end
+
+    taskGraph ~~~ attachGraph
+
+    subgraph commentGraph["Comment"]
+      Comment1@{`{ shape: rect, label: "<b>Comment Entity #1</b><br />text: 'Looks great!'" }`}
+      Comment2@{`{ shape: rect, label: "<b>Comment Entity #2</b><br />text: 'API Contract is ready, Matt.'" }`}
+      Comment3@{`{ shape: rect, label: "<b>Comment Entity #3</b><br />text: 'Thanks, Ryan.'" }`}
+      Comment2 ~~~ Comment3
+    end
+
+    attachGraph ~~~ commentGraph
+
+    subgraph userGraph["User"]
+      UserRyan@{`{ shape: rect, label: "<b>User Entity</b><br />username: 'ryan'<br />role: 'project-lead'" }`}
+      UserJenna@{`{ shape: rect, label: "<b>User Entity</b><br />username: 'jenna'<br />role: 'designer'" }`}
+      UserMatt@{`{ shape: rect, label: "<b>User Entity</b><br />username: 'matt'<br />role: 'backend'" }`}
+    end
+
+    commentGraph ~~~ userGraph
+
+    tasksSplit@{`{ shape: fork }`}
+
+    Project1 -->|"lead: ryan"| UserRyan
+
+    Project1 -->|"tasks: [task1, task2, task3]"| tasksSplit
+    tasksSplit --> Task1
+    tasksSplit --> Task3
+    tasksSplit --> Task2
+
+    Task1 -->|"attachments: [attach1]"| Attach1
+    Task2 -->|"attachments: [attach2]"| Attach2
+
+    Comment1 -->|"commenter: ryan"| UserRyan
+    Comment2 -->|"commenter: ryan"| UserRyan
+    Comment3 -->|"commenter: matt"| UserMatt
+
+    Comment1 -->|"target: attach1"| Attach1
+    Comment2 -->|"target: task2"| Task2
+    Comment3 -->|"target: comment2"| Comment2
+
+    Task1 -->|"assignee: jenna"| UserJenna
+    Task3 -->|"assignee: jenna"| UserJenna
+    Task2 -->|"assignee: matt"| UserMatt
+
+    Attach1 -->|"uploader: jenna"| UserJenna
+    Attach2 -->|"uploader: ryan"| UserRyan
+</pre>
+  <p>
+    Nymph is <a href="https://en.wikipedia.org/wiki/ACID" target="_blank">
       ACID compliant
-    </a> data layer. It supports nested, atomic transactions, ensuring database consistency.
+    </a>. It supports nested, atomic transactions, ensuring database
+    consistency.
   </p>
   <p>
     <strong>NymphQL</strong> is the query language that Nymph.js applications use
