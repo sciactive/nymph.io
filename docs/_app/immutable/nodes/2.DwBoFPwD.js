@@ -22,23 +22,16 @@ import{D as e,F as t,G as n,K as r,N as i,S as a,U as o,V as s,W as c,X as l,Z a
           with a full text search engine to provide fast results when searching through
           millions of entities.</p></div></article> <article class="svelte-1uha8ag"><span class="icon svelte-1uha8ag"><!></span> <div class="content svelte-1uha8ag"><h3 class="svelte-1uha8ag">Open Source</h3> <p class="svelte-1uha8ag">Nymph<span class="name-teal svelte-1uha8ag">.js</span> is licensed under the Apache License
           2.0. It's what you need to build the data layer in your app, and can never
-          be taken away from you.</p></div></article></div></section> <section class="svelte-1uha8ag"><header class="major svelte-1uha8ag"><h2 class="svelte-1uha8ag">The Object Graph</h2></header> <pre class="mermaid svelte-1uha8ag" style="display: flex; justify-content: center;" title="Example Object Graph">
-flowchart TB
-    Project["<b class="svelte-1uha8ag">Project Entity</b><br class="svelte-1uha8ag"/>name: 'Website Redesign'<br class="svelte-1uha8ag"/>status: 'active'<br class="svelte-1uha8ag"/>tags: ['q4']"]
-
-    Task1["<b class="svelte-1uha8ag">Task Entity #1</b><br class="svelte-1uha8ag"/>title: 'Wireframe home'<br class="svelte-1uha8ag"/>done: true"]
-    Task2["<b class="svelte-1uha8ag">Task Entity #2</b><br class="svelte-1uha8ag"/>title: 'Build API'<br class="svelte-1uha8ag"/>done: false"]
-    Task3["<b class="svelte-1uha8ag">Task Entity #3</b><br class="svelte-1uha8ag"/>title: 'QA & launch'<br class="svelte-1uha8ag"/>done: false"]
-
-    Attach1["<b class="svelte-1uha8ag">Attachment Entity</b><br class="svelte-1uha8ag"/>file: 'home-wireframe.fig'<br class="svelte-1uha8ag"/>sizeKB: 420<br class="svelte-1uha8ag"/>s3Key: '...'"]
-
-    UserA["<b class="svelte-1uha8ag">User Entity</b><br class="svelte-1uha8ag"/>username: 'jenna'<br class="svelte-1uha8ag"/>role: 'designer'"]
-    UserB["<b class="svelte-1uha8ag">User Entity</b><br class="svelte-1uha8ag"/>username: 'matt'<br class="svelte-1uha8ag"/> </pre> <p class="svelte-1uha8ag">Data in Nymph.js applications are stored in objects called <em class="svelte-1uha8ag">entities</em>. Entities can contain any data representable in JSON <em class="svelte-1uha8ag">and</em> other entities. <em class="svelte-1uha8ag">Connecting entities</em> by storing them inside the data
+          be taken away from you.</p></div></article></div></section> <section class="svelte-1uha8ag"><header class="major svelte-1uha8ag"><h2 class="svelte-1uha8ag">The Object Graph</h2></header> <p class="svelte-1uha8ag">Data in Nymph.js applications are stored in objects called <em class="svelte-1uha8ag">entities</em>. Entities can contain any data representable in JSON <em class="svelte-1uha8ag">and</em> other entities. <em class="svelte-1uha8ag">Connecting entities</em> by storing them inside the data
     of other entities creates the <strong class="svelte-1uha8ag">object graph</strong>. Nymph is the
-    application <strong class="svelte-1uha8ag">layer</strong> that <strong class="svelte-1uha8ag">persists</strong> this object graph to the underlying database.</p> <p class="svelte-1uha8ag">Nymph is an <a href="https://en.wikipedia.org/wiki/ACID" target="_blank" class="svelte-1uha8ag">ACID compliant</a> data layer. It supports nested, atomic transactions, ensuring database consistency.</p> <p class="svelte-1uha8ag"><strong class="svelte-1uha8ag">NymphQL</strong> is the query language that Nymph.js applications use
-    to select entities from the object graph. Nearly any application that could use
-    a relational database to store its data could just as easily use an object graph.</p> <p class="svelte-1uha8ag">NymphQL features a Full-Text-Search engine, that works consistently across
-    all of its database drivers, with a simple, intuitive syntax.</p> <p class="svelte-1uha8ag">Nymph uses the entity–attribute–value model to map the object graph into relational
+    application <strong class="svelte-1uha8ag">layer</strong> that <strong class="svelte-1uha8ag">persists</strong> this object graph to the underlying database.</p> <p class="svelte-1uha8ag">The object graph for a team's task manager app might look something like
+    this:</p> <pre class="mermaid svelte-1uha8ag" style="display: flex; justify-content: center;" title="Example Object Graph"></pre> <p class="svelte-1uha8ag">Nymph is <a href="https://en.wikipedia.org/wiki/ACID" target="_blank" class="svelte-1uha8ag">ACID compliant</a>. It supports nested, atomic transactions, ensuring database
+    consistency.</p> <p class="svelte-1uha8ag"><strong class="svelte-1uha8ag">NymphQL</strong> is the query language that Nymph.js applications use
+    to select entities from the object graph. With NymphQL, nearly any application
+    that could use a relational database to store its data could just as easily use
+    an object graph.</p> <p class="svelte-1uha8ag">NymphQL features a <strong class="svelte-1uha8ag">Full-Text-Search engine</strong>, that works
+    consistently across all of its database drivers, with a simple, intuitive
+    syntax.</p> <p class="svelte-1uha8ag">Nymph uses the entity–attribute–value model to map the object graph into relational
     data without requiring strict schemas and can use SQLite3, MySQL, or PostgreSQL
     as its database backend. Nymph works anywhere Node.js does, from highly-available
     data center hosted apps to using SQLite in an Electron app.</p></section> <section class="svelte-1uha8ag"><header class="major svelte-1uha8ag"><h2 class="svelte-1uha8ag">Framework Agnostic</h2> <p class="svelte-1uha8ag">Integrate with React, Svelte, Angular, Vue, and more.</p></header> <p class="svelte-1uha8ag">Querying on the server <em class="svelte-1uha8ag">and</em> client makes it perfect for building complex
@@ -48,18 +41,74 @@ flowchart TB
     updates immediately.</p></section> <section class="svelte-1uha8ag"><header class="major svelte-1uha8ag"><h2 class="svelte-1uha8ag">Full API Docs</h2></header> <p class="svelte-1uha8ag">If you want to really dive deep into Nymph.js, you can also browse the <a href="/api/latest/" rel="external" class="svelte-1uha8ag">API docs</a>, which covers every part of Nymph.js' API.</p></section> <section class="svelte-1uha8ag"><header class="major svelte-1uha8ag"><h2 class="svelte-1uha8ag">Made by People</h2></header> <p class="svelte-1uha8ag">Nymph was <a href="https://github.com/sciactive/pines-components/blob/144ce877e1ec9af7fa34c8eb8b11aeb7ae0efb5e/com_entity/common.php" target="_blank" class="svelte-1uha8ag">started in 2009</a> as part of a framework called <a href="https://sourceforge.net/projects/pines/" target="_blank" class="svelte-1uha8ag">Pines</a>.
     In 2012, it was spun off into its own project, and in 2021, it was migrated
     to Node.js and renamed Nymph.js. As part of Pines, it powered TECHsmart's
-    entire ERP system for over a decade.</p> <p class="svelte-1uha8ag">Nymph.js now powers the <a href="https://port87.com" target="_blank" class="svelte-1uha8ag">Port87</a> email service, and is maintained by SciActive Inc.</p> <p class="svelte-1uha8ag">Nymph.js adheres to the <a href="https://sciactive.com/human-contribution-policy/version-2-ne/" target="_blank" class="svelte-1uha8ag">SciActive Human Contribution Policy</a>.</p> <div style="display: flex; justify-content: center; align-items: center;" class="svelte-1uha8ag"><a href="https://sciactive.com/human-contribution-policy/version-2-ne/" target="_blank" style="text-decoration: none; border-bottom: 0;" class="svelte-1uha8ag"><img src="https://sciactive.com/wp-content/uploads/2026/03/Seal-of-Human-Authorship-300.png" alt="Seal of Human Authorship" class="svelte-1uha8ag"/></a></div></section> <section class="page-steps svelte-1uha8ag"><a class="button svelte-1uha8ag">Next: User Guide</a></section>`,1);function ni(t,y){m(y,!1),e(()=>{ei.run({querySelector:`.mermaid`})}),f();var b=ti();a(`1uha8ag`,e=>{l(()=>{s.title=`Nymph.js - Application Data and Access Framework`})});var x=c(b),S=o(x),C=o(S),w=o(C),ee=n(w);d(2),h(C),d(6),h(S),h(x);var T=r(x,2),te=r(o(T),4),ne=o(te),re=o(ne),ie=o(re);L(ie,{get path(){return Pe}}),h(re),d(2),h(ne);var E=r(ne,2),ae=o(E),oe=o(ae);L(oe,{get path(){return Le}}),h(ae),d(2),h(E);var D=r(E,2),se=o(D),ce=o(se);L(ce,{get path(){return Ie}}),h(se),d(2),h(D);var O=r(D,2),k=o(O),le=o(k);L(le,{get path(){return Re}}),h(k),d(2),h(O);var A=r(O,2),ue=o(A),de=o(ue);L(de,{get path(){return Fe}}),h(ue),d(2),h(A);var j=r(A,2),fe=o(j),pe=o(fe);L(pe,{get path(){return ze}}),h(fe),d(2),h(j),h(te),h(T);var me=r(T,2),he=r(o(me),2),ge=r(o(he),39);ge.nodeValue=`role: 'backend'"]
+    entire ERP system for over a decade.</p> <p class="svelte-1uha8ag">Nymph.js now powers the <a href="https://port87.com" target="_blank" class="svelte-1uha8ag">Port87</a> email service, and is maintained by SciActive Inc.</p> <p class="svelte-1uha8ag">Nymph.js adheres to the <a href="https://sciactive.com/human-contribution-policy/version-2-ne/" target="_blank" class="svelte-1uha8ag">SciActive Human Contribution Policy</a>.</p> <div style="display: flex; justify-content: center; align-items: center;" class="svelte-1uha8ag"><a href="https://sciactive.com/human-contribution-policy/version-2-ne/" target="_blank" style="text-decoration: none; border-bottom: 0;" class="svelte-1uha8ag"><img src="https://sciactive.com/wp-content/uploads/2026/03/Seal-of-Human-Authorship-300.png" alt="Seal of Human Authorship" class="svelte-1uha8ag"/></a></div></section> <section class="page-steps svelte-1uha8ag"><a class="button svelte-1uha8ag">Next: User Guide</a></section>`,1);function ni(t,y){m(y,!1),e(()=>{ei.run({querySelector:`.mermaid`})}),f();var b=ti();a(`1uha8ag`,e=>{l(()=>{s.title=`Nymph.js - Application Data and Access Framework`})});var x=c(b),S=o(x),C=o(S),w=o(C),ee=n(w);d(2),h(C),d(6),h(S),h(x);var T=r(x,2),te=r(o(T),4),ne=o(te),re=o(ne),ie=o(re);L(ie,{get path(){return Pe}}),h(re),d(2),h(ne);var E=r(ne,2),ae=o(E),oe=o(ae);L(oe,{get path(){return Le}}),h(ae),d(2),h(E);var D=r(E,2),se=o(D),ce=o(se);L(ce,{get path(){return Ie}}),h(se),d(2),h(D);var O=r(D,2),k=o(O),le=o(k);L(le,{get path(){return Re}}),h(k),d(2),h(O);var A=r(O,2),ue=o(A),de=o(ue);L(de,{get path(){return Fe}}),h(ue),d(2),h(A);var j=r(A,2),fe=o(j),pe=o(fe);L(pe,{get path(){return ze}}),h(fe),d(2),h(j),h(te),h(T);var me=r(T,2),he=r(o(me),6);he.textContent=`
+---
+config:
+  flowchart:
+    look: neo
+    theme: redux-color
+---
+flowchart TB
+    subgraph projectGraph["Project"]
+      Project1@{ shape: rect, label: "<b>Project Entity #1</b><br />name: 'Website Redesign'<br />status: 'active'<br />tags: ['q4']" }
+    end
+
+    subgraph taskGraph["Task"]
+      Task1@{ shape: rect, label: "<b>Task Entity #1</b><br />title: 'Wireframe home'<br />done: true" }
+      Task2@{ shape: rect, label: "<b>Task Entity #2</b><br />title: 'Build API'<br />done: false" }
+      Task3@{ shape: rect, label: "<b>Task Entity #3</b><br />title: 'QA & launch'<br />done: false" }
+    end
+
+    projectGraph ~~~ taskGraph
+
+    subgraph attachGraph["Attachment"]
+      Attach1@{ shape: rect, label: "<b>Attachment Entity #1</b><br />file: 'home-wireframe.fig'<br />sizeKB: 420<br />s3Key: '...'" }
+      Attach2@{ shape: rect, label: "<b>Attachment Entity #2</b><br />file: 'api-contract.docx'<br />sizeKB: 1307<br />s3Key: '...'" }
+    end
+
+    taskGraph ~~~ attachGraph
+
+    subgraph commentGraph["Comment"]
+      Comment1@{ shape: rect, label: "<b>Comment Entity #1</b><br />text: 'Looks great!'" }
+      Comment2@{ shape: rect, label: "<b>Comment Entity #2</b><br />text: 'API Contract is ready, Matt.'" }
+      Comment3@{ shape: rect, label: "<b>Comment Entity #3</b><br />text: 'Thanks, Ryan.'" }
+      Comment2 ~~~ Comment3
+    end
+
+    attachGraph ~~~ commentGraph
+
+    subgraph userGraph["User"]
+      UserRyan@{ shape: rect, label: "<b>User Entity</b><br />username: 'ryan'<br />role: 'project-lead'" }
+      UserJenna@{ shape: rect, label: "<b>User Entity</b><br />username: 'jenna'<br />role: 'designer'" }
+      UserMatt@{ shape: rect, label: "<b>User Entity</b><br />username: 'matt'<br />role: 'backend'" }
+    end
+
+    commentGraph ~~~ userGraph
 
     tasksSplit@{ shape: fork }
 
-    Project -->|"tasks: [task1, task2, task3]"| tasksSplit
+    Project1 -->|"lead: ryan"| UserRyan
+
+    Project1 -->|"tasks: [task1, task2, task3]"| tasksSplit
     tasksSplit --> Task1
-    tasksSplit --> Task2
     tasksSplit --> Task3
+    tasksSplit --> Task2
 
     Task1 -->|"attachments: [attach1]"| Attach1
+    Task2 -->|"attachments: [attach2]"| Attach2
 
-    Task1 -->|"assignee: jenna"| UserA
-    Task3 -->|"assignee: jenna"| UserA
-    Task2 -->|"assignee: matt"| UserB
-`,h(he),d(10),h(me);var _e=r(me,8),ve=n(_e);u((e,t)=>{v(ee,`src`,e),v(ve,`href`,t)},[()=>g(`images/logo.png`),()=>p(`user-guide/introduction/`)]),i(t,b),_()}export{ni as component};
+    Comment1 -->|"commenter: ryan"| UserRyan
+    Comment2 -->|"commenter: ryan"| UserRyan
+    Comment3 -->|"commenter: matt"| UserMatt
+
+    Comment1 -->|"target: attach1"| Attach1
+    Comment2 -->|"target: task2"| Task2
+    Comment3 -->|"target: comment2"| Comment2
+
+    Task1 -->|"assignee: jenna"| UserJenna
+    Task3 -->|"assignee: jenna"| UserJenna
+    Task2 -->|"assignee: matt"| UserMatt
+
+    Attach1 -->|"uploader: jenna"| UserJenna
+    Attach2 -->|"uploader: ryan"| UserRyan
+`,d(8),h(me);var ge=r(me,8),_e=n(ge);u((e,t)=>{v(ee,`src`,e),v(_e,`href`,t)},[()=>g(`images/logo.png`),()=>p(`user-guide/introduction/`)]),i(t,b),_()}export{ni as component};

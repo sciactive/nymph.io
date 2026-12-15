@@ -36,12 +36,12 @@
 		<link href="./_app/immutable/chunks/DehoQwW4.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/DHoFqgLN.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/DBGpjZ6y.js" rel="modulepreload">
-		<link href="./_app/immutable/entry/app.DN9TbtPw.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/app.CjvamsjH.js" rel="modulepreload">
 		<link href="./_app/immutable/nodes/0.Dpqjm6-1.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/9C0vUP4u.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/WWvAmpQm.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/DSOcP94Q.js" rel="modulepreload">
-		<link href="./_app/immutable/nodes/2.BtqkqTyc.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/2.DwBoFPwD.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/x8F9rl9C.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/Dkmk4eUq.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/CIxxzWHJ.js" rel="modulepreload">
@@ -79,37 +79,86 @@
           with a full text search engine to provide fast results when searching through
           millions of entities.</p></div></article> <article class="svelte-1uha8ag"><span class="icon svelte-1uha8ag"><svg style="width: 24px; height: 24px; vertical-align: middle;" viewBox="0 0 24 24"><path fill="currentColor" d="M6,2H18A2,2 0 0,1 20,4V20A2,2 0 0,1 18,22H6A2,2 0 0,1 4,20V4A2,2 0 0,1 6,2M12.75,13.5C15.5,13.5 16.24,11.47 16.43,10.4C17.34,10.11 18,9.26 18,8.25C18,7 17,6 15.75,6C14.5,6 13.5,7 13.5,8.25C13.5,9.19 14.07,10 14.89,10.33C14.67,11 14,12 12,12C10.62,12 9.66,12.35 9,12.84V8.87C9.87,8.56 10.5,7.73 10.5,6.75C10.5,5.5 9.5,4.5 8.25,4.5C7,4.5 6,5.5 6,6.75C6,7.73 6.63,8.56 7.5,8.87V15.13C6.63,15.44 6,16.27 6,17.25C6,18.5 7,19.5 8.25,19.5C9.5,19.5 10.5,18.5 10.5,17.25C10.5,16.32 9.94,15.5 9.13,15.18C9.41,14.5 10.23,13.5 12.75,13.5M8.25,16.5A0.75,0.75 0 0,1 9,17.25A0.75,0.75 0 0,1 8.25,18A0.75,0.75 0 0,1 7.5,17.25A0.75,0.75 0 0,1 8.25,16.5M8.25,6A0.75,0.75 0 0,1 9,6.75A0.75,0.75 0 0,1 8.25,7.5A0.75,0.75 0 0,1 7.5,6.75A0.75,0.75 0 0,1 8.25,6M15.75,7.5A0.75,0.75 0 0,1 16.5,8.25A0.75,0.75 0 0,1 15.75,9A0.75,0.75 0 0,1 15,8.25A0.75,0.75 0 0,1 15.75,7.5Z"></path></svg><!----></span> <div class="content svelte-1uha8ag"><h3 class="svelte-1uha8ag">Open Source</h3> <p class="svelte-1uha8ag">Nymph<span class="name-teal svelte-1uha8ag">.js</span> is licensed under the Apache License
           2.0. It's what you need to build the data layer in your app, and can never
-          be taken away from you.</p></div></article></div></section> <section class="svelte-1uha8ag"><header class="major svelte-1uha8ag"><h2 class="svelte-1uha8ag">The Object Graph</h2></header> <pre class="mermaid svelte-1uha8ag" style="display: flex; justify-content: center;" title="Example Object Graph">
+          be taken away from you.</p></div></article></div></section> <section class="svelte-1uha8ag"><header class="major svelte-1uha8ag"><h2 class="svelte-1uha8ag">The Object Graph</h2></header> <p class="svelte-1uha8ag">Data in Nymph.js applications are stored in objects called <em class="svelte-1uha8ag">entities</em>. Entities can contain any data representable in JSON <em class="svelte-1uha8ag">and</em> other entities. <em class="svelte-1uha8ag">Connecting entities</em> by storing them inside the data
+    of other entities creates the <strong class="svelte-1uha8ag">object graph</strong>. Nymph is the
+    application <strong class="svelte-1uha8ag">layer</strong> that <strong class="svelte-1uha8ag">persists</strong> this object graph to the underlying database.</p> <p class="svelte-1uha8ag">The object graph for a team's task manager app might look something like
+    this:</p> <pre class="mermaid svelte-1uha8ag" style="display: flex; justify-content: center;" title="Example Object Graph">
+---
+config:
+  flowchart:
+    look: neo
+    theme: redux-color
+---
 flowchart TB
-    Project["<b class="svelte-1uha8ag">Project Entity</b><br class="svelte-1uha8ag"/>name: 'Website Redesign'<br class="svelte-1uha8ag"/>status: 'active'<br class="svelte-1uha8ag"/>tags: ['q4']"]
+    subgraph projectGraph["Project"]
+      Project1@{ shape: rect, label: "&lt;b>Project Entity #1&lt;/b>&lt;br />name: 'Website Redesign'&lt;br />status: 'active'&lt;br />tags: ['q4']" }
+    end
 
-    Task1["<b class="svelte-1uha8ag">Task Entity #1</b><br class="svelte-1uha8ag"/>title: 'Wireframe home'<br class="svelte-1uha8ag"/>done: true"]
-    Task2["<b class="svelte-1uha8ag">Task Entity #2</b><br class="svelte-1uha8ag"/>title: 'Build API'<br class="svelte-1uha8ag"/>done: false"]
-    Task3["<b class="svelte-1uha8ag">Task Entity #3</b><br class="svelte-1uha8ag"/>title: 'QA &amp; launch'<br class="svelte-1uha8ag"/>done: false"]
+    subgraph taskGraph["Task"]
+      Task1@{ shape: rect, label: "&lt;b>Task Entity #1&lt;/b>&lt;br />title: 'Wireframe home'&lt;br />done: true" }
+      Task2@{ shape: rect, label: "&lt;b>Task Entity #2&lt;/b>&lt;br />title: 'Build API'&lt;br />done: false" }
+      Task3@{ shape: rect, label: "&lt;b>Task Entity #3&lt;/b>&lt;br />title: 'QA &amp; launch'&lt;br />done: false" }
+    end
 
-    Attach1["<b class="svelte-1uha8ag">Attachment Entity</b><br class="svelte-1uha8ag"/>file: 'home-wireframe.fig'<br class="svelte-1uha8ag"/>sizeKB: 420<br class="svelte-1uha8ag"/>s3Key: '...'"]
+    projectGraph ~~~ taskGraph
 
-    UserA["<b class="svelte-1uha8ag">User Entity</b><br class="svelte-1uha8ag"/>username: 'jenna'<br class="svelte-1uha8ag"/>role: 'designer'"]
-    UserB["<b class="svelte-1uha8ag">User Entity</b><br class="svelte-1uha8ag"/>username: 'matt'<br class="svelte-1uha8ag"/>role: 'backend'"]
+    subgraph attachGraph["Attachment"]
+      Attach1@{ shape: rect, label: "&lt;b>Attachment Entity #1&lt;/b>&lt;br />file: 'home-wireframe.fig'&lt;br />sizeKB: 420&lt;br />s3Key: '...'" }
+      Attach2@{ shape: rect, label: "&lt;b>Attachment Entity #2&lt;/b>&lt;br />file: 'api-contract.docx'&lt;br />sizeKB: 1307&lt;br />s3Key: '...'" }
+    end
+
+    taskGraph ~~~ attachGraph
+
+    subgraph commentGraph["Comment"]
+      Comment1@{ shape: rect, label: "&lt;b>Comment Entity #1&lt;/b>&lt;br />text: 'Looks great!'" }
+      Comment2@{ shape: rect, label: "&lt;b>Comment Entity #2&lt;/b>&lt;br />text: 'API Contract is ready, Matt.'" }
+      Comment3@{ shape: rect, label: "&lt;b>Comment Entity #3&lt;/b>&lt;br />text: 'Thanks, Ryan.'" }
+      Comment2 ~~~ Comment3
+    end
+
+    attachGraph ~~~ commentGraph
+
+    subgraph userGraph["User"]
+      UserRyan@{ shape: rect, label: "&lt;b>User Entity&lt;/b>&lt;br />username: 'ryan'&lt;br />role: 'project-lead'" }
+      UserJenna@{ shape: rect, label: "&lt;b>User Entity&lt;/b>&lt;br />username: 'jenna'&lt;br />role: 'designer'" }
+      UserMatt@{ shape: rect, label: "&lt;b>User Entity&lt;/b>&lt;br />username: 'matt'&lt;br />role: 'backend'" }
+    end
+
+    commentGraph ~~~ userGraph
 
     tasksSplit@{ shape: fork }
 
-    Project -->|"tasks: [task1, task2, task3]"| tasksSplit
+    Project1 -->|"lead: ryan"| UserRyan
+
+    Project1 -->|"tasks: [task1, task2, task3]"| tasksSplit
     tasksSplit --> Task1
-    tasksSplit --> Task2
     tasksSplit --> Task3
+    tasksSplit --> Task2
 
     Task1 -->|"attachments: [attach1]"| Attach1
+    Task2 -->|"attachments: [attach2]"| Attach2
 
-    Task1 -->|"assignee: jenna"| UserA
-    Task3 -->|"assignee: jenna"| UserA
-    Task2 -->|"assignee: matt"| UserB
-</pre> <p class="svelte-1uha8ag">Data in Nymph.js applications are stored in objects called <em class="svelte-1uha8ag">entities</em>. Entities can contain any data representable in JSON <em class="svelte-1uha8ag">and</em> other entities. <em class="svelte-1uha8ag">Connecting entities</em> by storing them inside the data
-    of other entities creates the <strong class="svelte-1uha8ag">object graph</strong>. Nymph is the
-    application <strong class="svelte-1uha8ag">layer</strong> that <strong class="svelte-1uha8ag">persists</strong> this object graph to the underlying database.</p> <p class="svelte-1uha8ag">Nymph is an <a href="https://en.wikipedia.org/wiki/ACID" target="_blank" class="svelte-1uha8ag">ACID compliant</a> data layer. It supports nested, atomic transactions, ensuring database consistency.</p> <p class="svelte-1uha8ag"><strong class="svelte-1uha8ag">NymphQL</strong> is the query language that Nymph.js applications use
-    to select entities from the object graph. Nearly any application that could use
-    a relational database to store its data could just as easily use an object graph.</p> <p class="svelte-1uha8ag">NymphQL features a Full-Text-Search engine, that works consistently across
-    all of its database drivers, with a simple, intuitive syntax.</p> <p class="svelte-1uha8ag">Nymph uses the entity–attribute–value model to map the object graph into relational
+    Comment1 -->|"commenter: ryan"| UserRyan
+    Comment2 -->|"commenter: ryan"| UserRyan
+    Comment3 -->|"commenter: matt"| UserMatt
+
+    Comment1 -->|"target: attach1"| Attach1
+    Comment2 -->|"target: task2"| Task2
+    Comment3 -->|"target: comment2"| Comment2
+
+    Task1 -->|"assignee: jenna"| UserJenna
+    Task3 -->|"assignee: jenna"| UserJenna
+    Task2 -->|"assignee: matt"| UserMatt
+
+    Attach1 -->|"uploader: jenna"| UserJenna
+    Attach2 -->|"uploader: ryan"| UserRyan
+</pre> <p class="svelte-1uha8ag">Nymph is <a href="https://en.wikipedia.org/wiki/ACID" target="_blank" class="svelte-1uha8ag">ACID compliant</a>. It supports nested, atomic transactions, ensuring database
+    consistency.</p> <p class="svelte-1uha8ag"><strong class="svelte-1uha8ag">NymphQL</strong> is the query language that Nymph.js applications use
+    to select entities from the object graph. With NymphQL, nearly any application
+    that could use a relational database to store its data could just as easily use
+    an object graph.</p> <p class="svelte-1uha8ag">NymphQL features a <strong class="svelte-1uha8ag">Full-Text-Search engine</strong>, that works
+    consistently across all of its database drivers, with a simple, intuitive
+    syntax.</p> <p class="svelte-1uha8ag">Nymph uses the entity–attribute–value model to map the object graph into relational
     data without requiring strict schemas and can use SQLite3, MySQL, or PostgreSQL
     as its database backend. Nymph works anywhere Node.js does, from highly-available
     data center hosted apps to using SQLite in an Electron app.</p></section> <section class="svelte-1uha8ag"><header class="major svelte-1uha8ag"><h2 class="svelte-1uha8ag">Framework Agnostic</h2> <p class="svelte-1uha8ag">Integrate with React, Svelte, Angular, Vue, and more.</p></header> <p class="svelte-1uha8ag">Querying on the server <em class="svelte-1uha8ag">and</em> client makes it perfect for building complex
@@ -124,16 +173,16 @@ flowchart TB
 			
 			<script>
 				{
-					__sveltekit_16640eo = {
+					__sveltekit_gm7zlc = {
 						base: new URL(".", location).pathname.slice(0, -1),
-						version: "1797190634994"
+						version: "1797293400203"
 					};
 
 					const element = document.currentScript.parentElement;
 
 					import("./_app/immutable/entry/start.MDR1H_Oh.js").then(async (kit) => {
-						kit.init(__sveltekit_16640eo);
-						const app = await import("./_app/immutable/entry/app.DN9TbtPw.js");
+						kit.init(__sveltekit_gm7zlc);
+						const app = await import("./_app/immutable/entry/app.CjvamsjH.js");
 						kit.start(app, element, {
 							node_ids: [0, 2],
 							data: [null,null],
