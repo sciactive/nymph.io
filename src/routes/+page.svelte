@@ -106,22 +106,11 @@
     <h2>Features</h2>
   </header>
   <p>
-    Write simple JSON search queries, with automatic access control built right
-    in, and get updated on the client automatically with any changes. You work
-    with the data the same way on both the server and the client.
+    Write search queries in code, with automatic access control built right in,
+    and get updated on the client automatically with any changes. You work with
+    the data the same way on both the server and the client.
   </p>
   <div class="features">
-    <article>
-      <span class="icon"><Icon path={mdiSpeedometer} /></span>
-      <div class="content">
-        <h3>Fast</h3>
-        <p>
-          Nymph<span class="name-teal">.js</span> is blazing fast. Not just in
-          processing, but Nymph<span class="name-teal">.js</span> can be used for
-          rapid prototyping.
-        </p>
-      </div>
-    </article>
     <article>
       <span class="icon"><Icon path={mdiShield} /></span>
       <div class="content">
@@ -150,30 +139,19 @@
         <h3>Consistent</h3>
         <p>
           Nymph<span class="name-teal">.js</span> supports atomic, nested transactions
-          to ensure data integrity. Nothing is actually written to the database until
-          the top level transaction is committed.
+          to ensure data integrity. Either the whole transaction is written to the
+          database, or none of it is.
         </p>
       </div>
     </article>
     <article>
-      <span class="icon"><Icon path={mdiTextSearch} /></span>
+      <span class="icon"><Icon path={mdiPuzzle} /></span>
       <div class="content">
-        <h3>Powerful</h3>
+        <h3>Modular</h3>
         <p>
-          Nymph<span class="name-teal">.js</span> provides a robust query language
-          with a full text search engine to provide fast results when searching through
-          millions of entities.
-        </p>
-      </div>
-    </article>
-    <article>
-      <span class="icon"><Icon path={mdiSourceRepository} /></span>
-      <div class="content">
-        <h3>Open Source</h3>
-        <p>
-          Nymph<span class="name-teal">.js</span> is licensed under the Apache License
-          2.0. It's what you need to build the data layer in your app, and can never
-          be taken away from you.
+          Nymph<span class="name-teal">.js</span> comes with as little or as much
+          as you need. Whether you just want the object graph layer, or you want a
+          whole setup with the API/PubSub servers, access controls, and client.
         </p>
       </div>
     </article>
@@ -273,12 +251,6 @@ flowchart TB
     Attach2 -->|"uploader: ryan"| UserRyan
 </pre>
   <p>
-    Nymph is <a href="https://en.wikipedia.org/wiki/ACID" target="_blank">
-      ACID compliant
-    </a>. It supports nested, atomic transactions, ensuring database
-    consistency.
-  </p>
-  <p>
     <strong>NymphQL</strong> is the query language that Nymph.js applications use
     to select entities from the object graph. With NymphQL, nearly any application
     that could use a relational database to store its data could just as easily use
@@ -288,6 +260,12 @@ flowchart TB
     NymphQL features a <strong>Full-Text-Search engine</strong>, that works
     consistently across all of its database drivers, with a simple, intuitive
     syntax.
+  </p>
+  <p>
+    Nymph is <a href="https://en.wikipedia.org/wiki/ACID" target="_blank">
+      ACID compliant
+    </a>. It supports nested, atomic transactions, ensuring your object graph
+    stays consistent.
   </p>
   <p>
     <!--
@@ -397,14 +375,7 @@ flowchart TB
   import { onMount } from 'svelte';
   import mermaid from 'mermaid';
   import Icon from '#lib/Icon.svelte';
-  import {
-    mdiAtom,
-    mdiForum,
-    mdiShield,
-    mdiSourceRepository,
-    mdiSpeedometer,
-    mdiTextSearch
-  } from '@mdi/js';
+  import { mdiAtom, mdiForum, mdiShield, mdiPuzzle } from '@mdi/js';
 
   import { resolve, asset } from '$app/paths';
 
