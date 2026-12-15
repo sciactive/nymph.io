@@ -1,5 +1,5 @@
-<!DOCTYPE html><html class="default" lang="en" data-base="../"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>LDAPSource | Nymph.js 1.0.0-rc.1</title><meta name="description" content="Documentation for Nymph.js 1.0.0-rc.1"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="../assets/style.css"/><link rel="stylesheet" href="../assets/highlight.css"/><script defer src="../assets/main.js"></script><script async src="../assets/icons.js" id="tsd-icons-script"></script><script async src="../assets/search.js" id="tsd-search-script"></script><script async src="../assets/navigation.js" id="tsd-nav-script"></script><script async src="../assets/hierarchy.js" id="tsd-hierarchy-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
-<div class="tsd-toolbar-contents container"><a href="../index.html" class="title">Nymph.js 1.0.0-rc.1</a>
+<!DOCTYPE html><html class="default" lang="en" data-base="../"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>LDAPSource | Nymph.js</title><meta name="description" content="Documentation for Nymph.js"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="../assets/style.css"/><link rel="stylesheet" href="../assets/highlight.css"/><script defer src="../assets/main.js"></script><script async src="../assets/icons.js" id="tsd-icons-script"></script><script async src="../assets/search.js" id="tsd-search-script"></script><script async src="../assets/navigation.js" id="tsd-nav-script"></script><script async src="../assets/hierarchy.js" id="tsd-hierarchy-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
+<div class="tsd-toolbar-contents container"><a href="../index.html" class="title">Nymph.js</a>
 <div id="tsd-toolbar-links"></div><button id="tsd-search-trigger" class="tsd-widget" aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-search"></use></svg></button><dialog id="tsd-search" aria-label="Search"><input role="combobox" id="tsd-search-input" aria-controls="tsd-search-results" aria-autocomplete="list" aria-expanded="true" autocapitalize="off" autocomplete="off" placeholder="Search the docs" maxLength="100"/>
 <ul role="listbox" id="tsd-search-results"></ul>
 <div id="tsd-search-status" aria-live="polite" aria-atomic="true">
@@ -196,9 +196,9 @@ after it is changed on the LDAP server.</p>
 <h3 class="tsd-anchor-link" id="allowlistdata"><code class="tsd-tag">Protected</code> <code class="tsd-tag">Optional</code><span>$allowlist<wbr/>Data</span><a href="#allowlistdata" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">$allowlistData</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> = ...</span></div>
 <div class="tsd-comment tsd-typography"><p>If this is defined, then it lists the only properties that will be
-accepted from incoming JSON. Any other properties will be ignored.</p>
-<p>If you use an allowlist, you don't need to use protectedData, since you
-can simply leave those entries out of allowlistData.</p>
+accepted from the client. Any other properties will be ignored.</p>
+<p>If you use an allowlist, you don't need to use <code>$protectedData</code>, since you
+can simply leave those entries out of <code>$allowlistData</code>.</p>
 </div><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#allowlistdata">$allowlistData</a></p>
 <ul>
@@ -207,7 +207,9 @@ can simply leave those entries out of allowlistData.</p>
 <h3 class="tsd-anchor-link" id="allowlisttags"><code class="tsd-tag">Protected</code> <code class="tsd-tag">Optional</code><span>$allowlist<wbr/>Tags</span><a href="#allowlisttags" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">$allowlistTags</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> = []</span></div>
 <div class="tsd-comment tsd-typography"><p>If this is defined, then it lists the only tags that will be accepted from
-incoming JSON. Any other tags will be ignored.</p>
+the client. Any other tags will be ignored.</p>
+<p>If you use an allowlist, you don't need to use <code>$protectedTags</code>, since you
+can simply leave those entries out of <code>$allowlistTags</code>.</p>
 </div><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#allowlisttags">$allowlistTags</a></p>
 <ul>
@@ -215,7 +217,8 @@ incoming JSON. Any other tags will be ignored.</p>
 <section class="tsd-panel tsd-member tsd-is-protected">
 <h3 class="tsd-anchor-link" id="clientenabledmethods"><code class="tsd-tag">Protected</code><span>$client<wbr/>Enabled<wbr/>Methods</span><a href="#clientenabledmethods" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">$clientEnabledMethods</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> = ...</span></div>
-<div class="tsd-comment tsd-typography"><p>The names of methods allowed to be called by the frontend with serverCall.</p>
+<div class="tsd-comment tsd-typography"><p>The names of methods allowed to be called by the frontend with
+<code>serverCall</code>.</p>
 </div><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#clientenabledmethods">$clientEnabledMethods</a></p>
 <ul>
@@ -263,11 +266,11 @@ incoming JSON. Any other tags will be ignored.</p>
 <section class="tsd-panel tsd-member tsd-is-protected">
 <h3 class="tsd-anchor-link" id="privatedata"><code class="tsd-tag">Protected</code><span>$private<wbr/>Data</span><a href="#privatedata" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">$privateData</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> = ...</span></div>
-<div class="tsd-comment tsd-typography"><p>Properties that will not be serialized into JSON with toJSON(). This
+<div class="tsd-comment tsd-typography"><p>Properties that will not be serialized into JSON with <code>toJSON()</code>. This
 can be considered a denylist, because these properties will not be set
 with incoming JSON.</p>
-<p>Clients CAN still determine what is in these properties, unless they are
-also listed in searchRestrictedData.</p>
+<p>Clients <strong>CAN</strong> still determine what is in these properties, unless they
+are also listed in <code>searchRestrictedData</code>.</p>
 </div><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#privatedata">$privateData</a></p>
 <ul>
@@ -276,26 +279,26 @@ also listed in searchRestrictedData.</p>
 <h3 class="tsd-anchor-link" id="protecteddata"><code class="tsd-tag">Protected</code><span>$protected<wbr/>Data</span><a href="#protecteddata" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">$protectedData</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span></div>
 <div class="tsd-comment tsd-typography"><p>Properties that can only be modified by server side code. They will still
-be visible on the frontend, unlike $privateData, but any changes to them
+be visible on the frontend, unlike <code>$privateData</code>, but any changes to them
 that come from the frontend will be ignored.</p>
 <p>In addition to what's listed here, all of the access control properties
 will be included when Tilmeld is being used. These are:</p>
 <ul>
-<li>acUser</li>
-<li>acGroup</li>
-<li>acOther</li>
-<li>acRead</li>
-<li>acWrite</li>
-<li>acFull</li>
-<li>user</li>
-<li>group</li>
+<li><code>acUser</code></li>
+<li><code>acGroup</code></li>
+<li><code>acOther</code></li>
+<li><code>acRead</code></li>
+<li><code>acWrite</code></li>
+<li><code>acFull</code></li>
+<li><code>user</code></li>
+<li><code>group</code></li>
 </ul>
-<p>You should modify these through client enabled methods or the $save method
-instead, for safety.</p>
+<p>If you need to let the client modify these, you should modify them through
+client enabled methods instead, for safety.</p>
 </div><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#protecteddata">$protectedData</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:175</li></ul></aside></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:178</li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-protected">
 <h3 class="tsd-anchor-link" id="protectedtags"><code class="tsd-tag">Protected</code><span>$protected<wbr/>Tags</span><a href="#protectedtags" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">$protectedTags</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span></div>
@@ -305,7 +308,7 @@ frontend will be ignored.</p>
 </div><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#protectedtags">$protectedTags</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:189</li></ul></aside></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:192</li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-protected">
 <h3 class="tsd-anchor-link" id="sdata"><code class="tsd-tag">Protected</code><span>$sdata</span><a href="#sdata" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">$sdata</span><span class="tsd-signature-symbol">:</span> <a href="../types/_nymphjs_nymph.SerializedEntityData.html" class="tsd-signature-type tsd-kind-type-alias">SerializedEntityData</a></div>
@@ -475,8 +478,10 @@ they log in.</p>
 <h3 class="tsd-anchor-link" id="guid"><span>guid</span><a href="#guid" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">guid</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">null</span></div>
 <div class="tsd-comment tsd-typography"><p>The entity's Globally Unique ID.</p>
-<p>This is a 12 byte number represented as a lower case HEX string (24
-characters).</p>
+<p>This GUID is a random 12 byte number represented as a 24 character
+lowercase HEX string. The first two bytes are the same for all GUIDs
+generated during the same calendar week.</p>
+<p>If the GUID is null, it means the entity is not saved in the database.</p>
 </div><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#guid">guid</a></p>
 <ul>
@@ -542,6 +547,7 @@ register an account through this LDAP source.</p>
 <h3 class="tsd-anchor-link" id="tags-1"><span>tags</span><a href="#tags-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">tags</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span></div>
 <div class="tsd-comment tsd-typography"><p>Array of the entity's tags.</p>
+<p>Tags are an easy way to organize entities.</p>
 </div><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#tags">tags</a></p>
 <ul>
@@ -593,19 +599,19 @@ requests.</p>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="clientenabled"><code class="tsd-tag">Static</code><span>client<wbr/>Enabled</span><a href="#clientenabled" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">clientEnabled</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
-<div class="tsd-comment tsd-typography"><p>Whether this entity should be accessible on the frontend through the API
-server.</p>
+<div class="tsd-comment tsd-typography"><p>Whether this entity class should be accessible on the frontend through the
+API and PubSub servers.</p>
 <p>If this is false, any request from the client that attempts to use this
 entity will fail.</p>
 </div><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#clientenabled">clientEnabled</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:148</li></ul></aside></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:151</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="clientenabledstaticmethods"><code class="tsd-tag">Static</code><span>client<wbr/>Enabled<wbr/>Static<wbr/>Methods</span><a href="#clientenabledstaticmethods" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">clientEnabledStaticMethods</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> = ...</span></div>
 <div class="tsd-comment tsd-typography"><p>The names of static methods allowed to be called by the frontend with
-serverCallStatic.</p>
+<code>serverCallStatic</code>.</p>
 </div><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#clientenabledstaticmethods">clientEnabledStaticMethods</a></p>
 <ul>
@@ -630,17 +636,19 @@ types of entities in the database.</p>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="pubsubenabled"><code class="tsd-tag">Static</code><span>pub<wbr/>Sub<wbr/>Enabled</span><a href="#pubsubenabled" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">pubSubEnabled</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
-<div class="tsd-comment tsd-typography"><p>Whether this entity should publish changes to PubSub servers.</p>
+<div class="tsd-comment tsd-typography"><p>Whether this entity class should publish changes to PubSub servers.</p>
+<p>If this is false, but <code>clientEnabled</code> is true, then PubSub subscriptions
+for this entity class can be requested, but will never be updated.</p>
 </div><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#pubsubenabled">pubSubEnabled</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:140</li></ul></aside></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:143</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="searchrestricteddata"><code class="tsd-tag">Static</code><span>search<wbr/>Restricted<wbr/>Data</span><a href="#searchrestricteddata" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">searchRestrictedData</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> = ...</span></div>
 <div class="tsd-comment tsd-typography"><p>Properties that will not be searchable from the frontend. If the frontend
-includes any of these properties in any of their clauses, they will be
-filtered out before the search is executed.</p>
+includes any of these properties in any of their clauses or the sort
+option, they will be filtered out before the search is executed.</p>
 </div><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#searchrestricteddata">searchRestrictedData</a></p>
 <ul>
@@ -665,7 +673,7 @@ filtered out before the search is executed.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#addtag">$addTag</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:298</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:305</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="arraysearch"><span>$array<wbr/>Search</span><a href="#arraysearch" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -689,7 +697,7 @@ filtered out before the search is executed.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#arraysearch">$arraySearch</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:299</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:306</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="asleep"><span>$asleep</span><a href="#asleep" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -701,7 +709,7 @@ filtered out before the search is executed.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#asleep">$asleep</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:339</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:346</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="authenticate"><span>$authenticate</span><a href="#authenticate" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -736,7 +744,7 @@ filtered out before the search is executed.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#check">$check</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:335</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:342</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="clearcache"><span>$clear<wbr/>Cache</span><a href="#clearcache" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -749,7 +757,7 @@ filtered out before the search is executed.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#clearcache">$clearCache</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:300</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:307</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="delete"><span>$delete</span><a href="#delete" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -781,7 +789,7 @@ filtered out before the search is executed.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#equals">$equals</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:303</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:310</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="filluser"><span>$fill<wbr/>User</span><a href="#filluser" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -813,7 +821,7 @@ filtered out before the search is executed.</p>
 <h4 class="tsd-returns-title">Returns (<span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">null</span>)<span class="tsd-signature-symbol">[]</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">null</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#getacfullids">$getAcFullIds</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:313</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:320</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getacgid"><span>$get<wbr/>Ac<wbr/>Gid</span><a href="#getacgid" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -823,7 +831,7 @@ filtered out before the search is executed.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">any</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#getacgid">$getAcGid</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:310</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:317</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getacreadids"><span>$get<wbr/>Ac<wbr/>Read<wbr/>Ids</span><a href="#getacreadids" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -833,7 +841,7 @@ filtered out before the search is executed.</p>
 <h4 class="tsd-returns-title">Returns (<span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">null</span>)<span class="tsd-signature-symbol">[]</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">null</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#getacreadids">$getAcReadIds</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:311</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:318</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getacuid"><span>$get<wbr/>Ac<wbr/>Uid</span><a href="#getacuid" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -843,7 +851,7 @@ filtered out before the search is executed.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">any</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#getacuid">$getAcUid</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:309</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:316</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getacwriteids"><span>$get<wbr/>Ac<wbr/>Write<wbr/>Ids</span><a href="#getacwriteids" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -853,7 +861,7 @@ filtered out before the search is executed.</p>
 <h4 class="tsd-returns-title">Returns (<span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">null</span>)<span class="tsd-signature-symbol">[]</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">null</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#getacwriteids">$getAcWriteIds</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:312</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:319</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getclient"><span>$get<wbr/>Client</span><a href="#getclient" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -880,7 +888,7 @@ serverCall.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#getclientenabledmethods">$getClientEnabledMethods</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:301</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:308</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getcurrentacvalues"><span>$get<wbr/>Current<wbr/>Ac<wbr/>Values</span><a href="#getcurrentacvalues" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -893,7 +901,7 @@ serverCall.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#getcurrentacvalues">$getCurrentAcValues</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:308</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:315</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getdata"><span>$get<wbr/>Data</span><a href="#getdata" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -913,7 +921,7 @@ serverCall.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#getdata">$getData</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:304</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:311</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getguaranteedguid"><span>$get<wbr/>Guaranteed<wbr/>GUID</span><a href="#getguaranteedguid" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -930,7 +938,7 @@ into the database, this GUID will be used.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#getguaranteedguid">$getGuaranteedGUID</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:297</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:304</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getoriginalacvalues"><span>$get<wbr/>Original<wbr/>Ac<wbr/>Values</span><a href="#getoriginalacvalues" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -943,7 +951,7 @@ into the database, this GUID will be used.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#getoriginalacvalues">$getOriginalAcValues</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:307</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:314</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getsdata"><span>$get<wbr/>S<wbr/>Data</span><a href="#getsdata" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -960,7 +968,7 @@ requested yet.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#getsdata">$getSData</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:305</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:312</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="gettags"><span>$get<wbr/>Tags</span><a href="#gettags" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -975,7 +983,7 @@ references.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#gettags">$getTags</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:320</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:327</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getuniques"><span>$get<wbr/>Uniques</span><a href="#getuniques" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -992,7 +1000,7 @@ there are no uniqueness constraints applied to its etype.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#getuniques">$getUniques</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:306</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:313</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getusers"><span>$get<wbr/>Users</span><a href="#getusers" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1036,7 +1044,7 @@ there are no uniqueness constraints applied to its etype.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#getvalidatable">$getValidatable</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:314</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:321</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="hastag"><span>$has<wbr/>Tag</span><a href="#hastag" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1055,7 +1063,7 @@ there are no uniqueness constraints applied to its etype.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#hastag">$hasTag</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:321</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:328</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="inarray"><span>$in<wbr/>Array</span><a href="#inarray" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1079,7 +1087,7 @@ there are no uniqueness constraints applied to its etype.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#inarray">$inArray</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:322</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:329</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="is"><span>$is</span><a href="#is" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1098,7 +1106,7 @@ there are no uniqueness constraints applied to its etype.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#is">$is</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:323</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:330</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="jsonacceptdata"><span>$json<wbr/>Accept<wbr/>Data</span><a href="#jsonacceptdata" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1130,7 +1138,7 @@ data.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#jsonacceptdata">$jsonAcceptData</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:324</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:331</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="jsonacceptpatch"><span>$json<wbr/>Accept<wbr/>Patch</span><a href="#jsonacceptpatch" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1162,7 +1170,7 @@ data.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#jsonacceptpatch">$jsonAcceptPatch</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:325</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:332</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-protected">
 <h3 class="tsd-anchor-link" id="proxy"><code class="tsd-tag">Protected</code><span>$proxy</span><a href="#proxy" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-protected">
@@ -1172,7 +1180,7 @@ data.</p>
 <h4 class="tsd-returns-title">Returns <a href="" class="tsd-signature-type tsd-kind-class">LDAPSource</a> <span class="tsd-signature-symbol">&amp;</span> <span class="tsd-signature-type">LDAPSourceData</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#proxy">$proxy</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:228</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:235</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="putdata"><span>$put<wbr/>Data</span><a href="#putdata" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1220,7 +1228,7 @@ assume the data is coming from the client and can't be trusted.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#referencesleep">$referenceSleep</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:331</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:338</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="refresh"><span>$refresh</span><a href="#refresh" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1234,7 +1242,7 @@ thrown on failure.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#refresh">$refresh</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:342</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:349</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="removetag"><span>$remove<wbr/>Tag</span><a href="#removetag" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1252,7 +1260,7 @@ thrown on failure.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#removetag">$removeTag</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:343</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:350</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="save"><span>$save</span><a href="#save" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1292,7 +1300,7 @@ thrown on failure.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#setnymph">$setNymph</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:296</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:303</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="testbind"><span>$test<wbr/>Bind</span><a href="#testbind" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1358,7 +1366,7 @@ then it will return the entity.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#toreference">$toReference</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:345</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:352</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="updatedataprotection"><span>$update<wbr/>Data<wbr/>Protection</span><a href="#updatedataprotection" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1387,7 +1395,7 @@ then it will return the entity.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#useskipac">$useSkipAc</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:346</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:353</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="validate"><span>$validate</span><a href="#validate" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1409,7 +1417,7 @@ then it will return the entity.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#wake">$wake</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:340</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:347</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="wakeall"><span>$wake<wbr/>All</span><a href="#wakeall" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1428,7 +1436,7 @@ then it will return the entity.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#wakeall">$wakeAll</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:341</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:348</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="wakeskipac"><span>$wake<wbr/>Skip<wbr/>Ac</span><a href="#wakeskipac" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1447,7 +1455,7 @@ then it will return the entity.</p>
 <h4 class="tsd-returns-title">Returns <a href="../types/_nymphjs_nymph.EntityJson.html" class="tsd-signature-type tsd-kind-type-alias">EntityJson</a> <span class="tsd-signature-symbol">|</span> <a href="../types/_nymphjs_nymph.EntityReference.html" class="tsd-signature-type tsd-kind-type-alias">EntityReference</a></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#tojson">toJSON</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:295</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:302</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="alteroptions"><code class="tsd-tag">Static</code> <code class="tsd-tag">Optional</code><span>alter<wbr/>Options</span><a href="#alteroptions" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1470,7 +1478,7 @@ then it will return the entity.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#alteroptions">alterOptions</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:222</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:229</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="entrytorawldapentry"><code class="tsd-tag">Static</code><span>entry<wbr/>To<wbr/>Raw<wbr/>LDAP<wbr/>Entry</span><a href="#entrytorawldapentry" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1507,7 +1515,7 @@ then it will return the entity.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a class="tsd-signature-type tsd-kind-type-parameter" href="_nymphjs_tilmeld.AbleObject.html#factorye">E</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#factory">factory</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:236</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:243</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="factoryreference"><code class="tsd-tag">Static</code><span>factory<wbr/>Reference</span><a href="#factoryreference" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1533,7 +1541,7 @@ are readied with <code>$wake()</code> or a parent's <code>$wakeAll()</code>.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#factoryreference">factoryReference</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:254</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:261</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="factorysync"><code class="tsd-tag">Static</code><span>factory<wbr/>Sync</span><a href="#factorysync" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1553,7 +1561,7 @@ are readied with <code>$wake()</code> or a parent's <code>$wakeAll()</code>.</p>
 <h4 class="tsd-returns-title">Returns <a class="tsd-signature-type tsd-kind-type-parameter" href="_nymphjs_tilmeld.AbleObject.html#factorysynce">E</a></h4><aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#factorysync">factorySync</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:242</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:249</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getftstext"><code class="tsd-tag">Static</code><span>get<wbr/>FTS<wbr/>Text</span><a href="#getftstext" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1577,7 +1585,7 @@ tags.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#getftstext">getFTSText</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:294</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:301</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getmappablegroups"><code class="tsd-tag">Static</code><span>get<wbr/>Mappable<wbr/>Groups</span><a href="#getmappablegroups" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1623,7 +1631,7 @@ that would be returned by <code>$getUniques</code>.</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="_nymphjs_nymph.Entity.html">Entity</a>.<a href="_nymphjs_nymph.Entity.html#getuniques-2">getUniques</a></p>
 <ul>
-<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:272</li></ul></aside></div></li></ul></section>
+<li>Defined in repos/nymphjs/packages/nymph/dist/Entity.d.ts:279</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="off"><code class="tsd-tag">Static</code><span>off</span><a href="#off" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1682,7 +1690,7 @@ that would be returned by <code>$getUniques</code>.</p>
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Methods</summary>
 <div><a href="#addtag"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$add<wbr/>Tag</span></a><a href="#arraysearch"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$array<wbr/>Search</span></a><a href="#asleep"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$asleep</span></a><a href="#authenticate"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$authenticate</span></a><a href="#check" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$check</span></a><a href="#clearcache"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$clear<wbr/>Cache</span></a><a href="#delete"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$delete</span></a><a href="#equals"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$equals</span></a><a href="#filluser"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$fill<wbr/>User</span></a><a href="#formatdata"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$format<wbr/>Data</span></a><a href="#getacfullids"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$get<wbr/>Ac<wbr/>Full<wbr/>Ids</span></a><a href="#getacgid"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$get<wbr/>Ac<wbr/>Gid</span></a><a href="#getacreadids"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$get<wbr/>Ac<wbr/>Read<wbr/>Ids</span></a><a href="#getacuid"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$get<wbr/>Ac<wbr/>Uid</span></a><a href="#getacwriteids"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$get<wbr/>Ac<wbr/>Write<wbr/>Ids</span></a><a href="#getclient"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$get<wbr/>Client</span></a><a href="#getclientenabledmethods"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$get<wbr/>Client<wbr/>Enabled<wbr/>Methods</span></a><a href="#getcurrentacvalues"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$get<wbr/>Current<wbr/>Ac<wbr/>Values</span></a><a href="#getdata"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$get<wbr/>Data</span></a><a href="#getguaranteedguid"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$get<wbr/>Guaranteed<wbr/>GUID</span></a><a href="#getoriginalacvalues"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$get<wbr/>Original<wbr/>Ac<wbr/>Values</span></a><a href="#getsdata"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$get<wbr/>S<wbr/>Data</span></a><a href="#gettags"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$get<wbr/>Tags</span></a><a href="#getuniques"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$get<wbr/>Uniques</span></a><a href="#getusers"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$get<wbr/>Users</span></a><a href="#getvalidatable"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$get<wbr/>Validatable</span></a><a href="#hastag"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$has<wbr/>Tag</span></a><a href="#inarray"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$in<wbr/>Array</span></a><a href="#is"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$is</span></a><a href="#jsonacceptdata"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$json<wbr/>Accept<wbr/>Data</span></a><a href="#jsonacceptpatch"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$json<wbr/>Accept<wbr/>Patch</span></a><a href="#proxy" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$proxy</span></a><a href="#putdata"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$put<wbr/>Data</span></a><a href="#referencesleep" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$reference<wbr/>Sleep</span></a><a href="#refresh"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$refresh</span></a><a href="#removetag"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$remove<wbr/>Tag</span></a><a href="#save"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$save</span></a><a href="#search"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$search</span></a><a href="#setnymph"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$set<wbr/>Nymph</span></a><a href="#testbind"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$test<wbr/>Bind</span></a><a href="#testlist"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$test<wbr/>List</span></a><a href="#testmapping"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$test<wbr/>Mapping</span></a><a href="#testsearch"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$test<wbr/>Search</span></a><a href="#toreference"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$to<wbr/>Reference</span></a><a href="#updatedataprotection"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$update<wbr/>Data<wbr/>Protection</span></a><a href="#useskipac"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$use<wbr/>Skip<wbr/>Ac</span></a><a href="#validate"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$validate</span></a><a href="#wake"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$wake</span></a><a href="#wakeall"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$wake<wbr/>All</span></a><a href="#wakeskipac"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>$wake<wbr/>Skip<wbr/>Ac</span></a><a href="#tojson"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>to<wbr/>JSON</span></a><a href="#alteroptions"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>alter<wbr/>Options</span></a><a href="#entrytorawldapentry"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>entry<wbr/>To<wbr/>Raw<wbr/>LDAP<wbr/>Entry</span></a><a href="#factory"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>factory</span></a><a href="#factoryreference"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>factory<wbr/>Reference</span></a><a href="#factorysync"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>factory<wbr/>Sync</span></a><a href="#getftstext"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>FTS<wbr/>Text</span></a><a href="#getmappablegroups"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Mappable<wbr/>Groups</span></a><a href="#getuniques-2"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Uniques</span></a><a href="#off"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>off</span></a><a href="#on"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>on</span></a></div></details></div></details></div>
 <div class="site-menu">
-<nav class="tsd-navigation"><a href="../modules.html">Nymph.js 1.0.0-rc.1</a>
+<nav class="tsd-navigation"><a href="../modules.html">Nymph.js</a>
 <ul class="tsd-small-nested-navigation" id="tsd-nav-container">
 <li>Loading...</li></ul></nav></div></div></div><footer>
 <p class="tsd-generator">Generated using <a href="https://typedoc.org/" target="_blank">TypeDoc</a></p></footer>
