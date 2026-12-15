@@ -3,13 +3,14 @@ import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { mdsvex } from 'mdsvex';
 import { code_blocks } from '@mdsvex/plugin-code-blocks';
+import { diagram } from '@mdsvex/plugin-diagram';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
   plugins: [
     mdsvex({
       extensions: ['.svx', '.md'],
-      plugins: [code_blocks({ css: false })],
+      plugins: [diagram({ theme: 'default' }), code_blocks({ css: false })],
       templates: {
         default: '#lib/templates/Guide.svelte'
       }

@@ -202,6 +202,12 @@
     class="mermaid"
     style="display: flex; justify-content: center;"
     title="Example Object Graph">
+---
+config:
+  flowchart:
+    look: neo
+    theme: redux-color
+---
 flowchart TB
     subgraph projectGraph["Project"]
       Project1@{`{ shape: rect, label: "<b>Project Entity #1</b><br />name: 'Website Redesign'<br />status: 'active'<br />tags: ['q4']" }`}

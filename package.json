@@ -16,6 +16,7 @@
   "devDependencies": {
     "@mdi/js": "^7.4.47",
     "@mdsvex/plugin-code-blocks": "^0.1.1",
+    "@mdsvex/plugin-diagram": "^0.1.1",
     "@sveltejs/adapter-static": "^4.0.1",
     "@sveltejs/kit": "^3.5.0",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
